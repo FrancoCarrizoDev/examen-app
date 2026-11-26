@@ -239,6 +239,7 @@ function renderQuestion(question, index) {
         <div>
           <p class="text-xs font-bold uppercase tracking-widest text-cyan-300">Pregunta ${index + 1} · ${escapeHtml(question.module)} · ${escapeHtml(typeLabel(question))}</p>
           <h2 class="mt-2 text-lg font-bold leading-7 text-white">${escapeHtml(question.question)}</h2>
+          ${question.code ? `<pre class="mt-3 overflow-x-auto rounded-2xl border border-slate-700 bg-slate-950 p-4 text-sm leading-6 text-slate-100"><code>${escapeHtml(question.code)}</code></pre>` : ""}
         </div>
         <span class="rounded-full border border-slate-700 px-3 py-1 text-xs font-semibold text-slate-300">${escapeHtml(question.topic)}</span>
       </div>

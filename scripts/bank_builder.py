@@ -16,6 +16,8 @@ Formato de q(src, topic, question, correct, wrong, just):
 - wrong="VF": verdadero/falso, con correct = "Verdadero" o "Falso".
 - El módulo se toma de los dos primeros caracteres de src ("M3L1" -> "M3").
 - La app mezcla las opciones, así que da igual el orden en que se cargan.
+- code (opcional, keyword): fragmento de código que la app muestra en un bloque aparte,
+  respetando saltos de línea e indentación.
 
 Áreas: si existe data/areas/<bank_id>.json ({área: [temas]}), build() le agrega "area" a cada
 pregunta (agrupa temas chicos para las estadísticas). Todo tema tiene que tener área.
@@ -56,14 +58,14 @@ class Bank:
         self.distractors = distractors or {}
         self.items = []
 
-    def q(self, src, topic, question, correct, wrong, just):
+    def q(self, src, topic, question, correct, wrong, just, code=None):
         assert src in self.sources, f"Fuente desconocida: {src}"
-        self.items.append((src, topic, question, correct, wrong, just))
+        self.items.append((src, topic, question, correct, wrong, just, code))
 
     def _questions(self):
         used = set()
         out = []
-        for i, (src, topic, question, correct, wrong, just) in enumerate(self.items, 1):
+        for i, (src, topic, question, correct, wrong, just, code) in enumerate(self.items, 1):
             if wrong != "VF" and isinstance(correct, str) and correct in self.distractors:
                 used.add(correct)
                 new, wrong = self.distractors[correct]
@@ -94,6 +96,8 @@ class Bank:
             }
             if len(ck) > 1:
                 item["correctKeys"] = ck
+            if code:
+                item["code"] = code.strip("\n")
             out.append(item)
 
         unused = set(self.distractors) - used

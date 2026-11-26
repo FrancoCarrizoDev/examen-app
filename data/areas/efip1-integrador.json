@@ -1,0 +1,11 @@
+{
+  "T1 · PUD": ["PUD"],
+  "T1 · Requerimientos (RF/RNF)": ["RF y RNF", "Clasificación de RNF", "Calidad de requerimientos", "Ingeniería de requerimientos", "Redacción de RF"],
+  "T1 · Casos de uso": ["Actores", "Casos de uso", "Include", "Extend", "Include vs extend", "Generalización de CU", "Relaciones entre CU", "Diagrama de CU", "Extender un caso"],
+  "T2 · Modelo OO y diagrama de clases": ["Modelo de objetos", "Visibilidad", "Relaciones entre clases", "Clases abstractas en UML", "Polimorfismo en el modelo", "Clases de análisis", "Modelo de diseño"],
+  "T3 · Java: abstracta, herencia, interfaz": ["Clase abstracta", "Herencia", "Abstracta vs interfaz", "Interfaces", "Encapsulamiento", "Modificadores de acceso", "static", "Comparar objetos", "ArrayList", "Excepciones"],
+  "T4 · Polimorfismo": ["Polimorfismo", "Sobrecarga vs sobrescritura"],
+  "T5 · Modelo relacional y DER": ["Modelo relacional", "Claves", "DER", "Diseño de datos", "Integridad referencial"],
+  "T6 · SQL": ["SQL SELECT", "SQL JOIN", "SQL DDL", "SQL DML"],
+  "T8 · Comunicaciones y estructuras de datos": ["Modelo OSI", "Transporte", "Redes", "Dispositivos", "Pilas y colas"]
+}

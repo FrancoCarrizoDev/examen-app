@@ -1,0 +1,3736 @@
+{
+  "version": 1,
+  "description": "Banco para repasar los conceptos del EFIP I: Análisis y Diseño, POO en Java, Base de Datos y Comunicaciones.",
+  "totalQuestions": 124,
+  "stats": {
+    "byModule": {
+      "M1": 61,
+      "M2": 31,
+      "M3": 27,
+      "M4": 5
+    },
+    "byType": {
+      "choice": 123,
+      "true-false": 1
+    }
+  },
+  "questions": [
+    {
+      "id": "efip-001",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "¿Cuáles son las tres características que definen al Proceso Unificado de Desarrollo?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental."
+        },
+        {
+          "key": "B",
+          "text": "Dirigido por datos, centrado en el usuario final y secuencial en cascada, sin vuelta atrás."
+        },
+        {
+          "key": "C",
+          "text": "Dirigido por pruebas, centrado en el código, con una entrega final única."
+        },
+        {
+          "key": "D",
+          "text": "Dirigido por riesgos, centrado en la documentación, sin iteraciones."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura resume el PUD en tres frases clave: dirigido por casos de uso, centrado en la arquitectura e iterativo e incremental.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-002",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "¿En qué fase del PUD se especifican en detalle la mayoría de los casos de uso y se crea la línea base de la arquitectura?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Elaboración."
+        },
+        {
+          "key": "B",
+          "text": "Inicio."
+        },
+        {
+          "key": "C",
+          "text": "Construcción."
+        },
+        {
+          "key": "D",
+          "text": "Transición."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En Elaboración se detallan la mayoría de los CU y se diseña la arquitectura, que queda como línea base.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-003",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "En la fase de Inicio del PUD, ¿qué pasa con los casos de uso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Se hace un modelo simplificado con los casos de uso más críticos."
+        },
+        {
+          "key": "B",
+          "text": "Se especifican todos los casos de uso con su flujo completo."
+        },
+        {
+          "key": "C",
+          "text": "No se trabaja con casos de uso: recién aparecen en Construcción."
+        },
+        {
+          "key": "D",
+          "text": "Se implementan y prueban los casos de uso principales."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Inicio responde qué funciones principales tendrá el sistema: modelo de CU simplificado, esbozo de arquitectura, riesgos priorizados y estimación.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-004",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "¿En qué fase del PUD el producto pasa a versión beta y un grupo reducido de usuarios informa defectos?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Transición."
+        },
+        {
+          "key": "B",
+          "text": "Construcción."
+        },
+        {
+          "key": "C",
+          "text": "Elaboración."
+        },
+        {
+          "key": "D",
+          "text": "Inicio."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En Transición el producto se convierte en beta; además se capacita al cliente y se da asistencia.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-005",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "¿Cuáles son los cinco flujos de trabajo fundamentales que se recorren en cada iteración del PUD?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Requisitos, análisis, diseño, implementación y prueba."
+        },
+        {
+          "key": "B",
+          "text": "Inicio, elaboración, construcción, transición y cierre."
+        },
+        {
+          "key": "C",
+          "text": "Negocio, requisitos, prototipos, despliegue y mantenimiento."
+        },
+        {
+          "key": "D",
+          "text": "Planificación, codificación, integración, prueba y entrega."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Inicio/Elaboración/Construcción/Transición son fases, no flujos. Los flujos fundamentales son requisitos, análisis, diseño, implementación y prueba.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-006",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "En el PUD, ¿qué diferencia hay entre una iteración y un incremento?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La iteración es un miniproyecto; el incremento es el crecimiento del producto que resulta."
+        },
+        {
+          "key": "B",
+          "text": "Son sinónimos: ambos nombran una fase completa del ciclo de vida del producto."
+        },
+        {
+          "key": "C",
+          "text": "El incremento es el miniproyecto planificado y la iteración es lo que se le entrega al cliente."
+        },
+        {
+          "key": "D",
+          "text": "La iteración solo ocurre en Construcción y el incremento solo en Transición, al liberar versiones."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cada miniproyecto es una iteración que resulta en un incremento: iteración = pasos del flujo de trabajo; incremento = crecimiento del producto.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-007",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "¿Con qué dos criterios se elige qué se implementa en una iteración del PUD?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Un grupo de casos de uso que amplía la utilidad del producto y los riesgos más importantes."
+        },
+        {
+          "key": "B",
+          "text": "Los casos de uso más fáciles de programar y los que requieren menos clases nuevas."
+        },
+        {
+          "key": "C",
+          "text": "Lo que el cliente pida en cada reunión y lo que alcance a cubrir el presupuesto restante."
+        },
+        {
+          "key": "D",
+          "text": "Los requerimientos no funcionales pendientes y la documentación atrasada del proyecto."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura dice que la iteración trata un grupo de CU que amplía la utilidad de lo desarrollado y los riesgos más importantes.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-008",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "En el PUD, ¿qué es un artefacto?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cualquier información que los trabajadores crean, cambian o usan: diagramas, código, ejecutables."
+        },
+        {
+          "key": "B",
+          "text": "Un puesto de trabajo (rol) que se asigna a una persona del proyecto, como arquitecto o analista."
+        },
+        {
+          "key": "C",
+          "text": "Un conjunto de actividades que determina cómo fluye el trabajo de un trabajador a otro."
+        },
+        {
+          "key": "D",
+          "text": "Un defecto detectado durante las pruebas de una iteración que debe corregirse antes del hito."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Trabajador = rol (especificador de CU, arquitecto...); flujo de trabajo = conjunto de actividades; artefacto = información producida o usada.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-009",
+      "type": "choice",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "Según la lectura, la arquitectura y los casos de uso se equilibran como 'función' y 'forma'. ¿Qué corresponde a cada uno?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La función son los casos de uso y la forma es la arquitectura."
+        },
+        {
+          "key": "B",
+          "text": "La función es la arquitectura y la forma son los casos de uso."
+        },
+        {
+          "key": "C",
+          "text": "Ambas son los casos de uso; la arquitectura recién aparece en el diseño."
+        },
+        {
+          "key": "D",
+          "text": "La función es el código y la forma es la base de datos."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cada producto tiene función y forma: la función corresponde a los CU y la forma a la arquitectura; deben estar equilibradas.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-010",
+      "type": "true-false",
+      "module": "M1",
+      "topic": "PUD",
+      "question": "El PUD solo puede usarse con UML y UML solo puede usarse con el PUD.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "UML es bastante independiente del proceso: puede usarse con distintos procesos. El PUD es uno que se adapta especialmente bien a UML.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 4 (El Proceso Unificado y sus fases)",
+      "sourceLine": "",
+      "area": "T1 · PUD"
+    },
+    {
+      "id": "efip-011",
+      "type": "choice",
+      "module": "M1",
+      "topic": "RF y RNF",
+      "question": "¿Qué define un requerimiento funcional (RF)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Las funciones que el sistema será capaz de realizar y cómo se comporta ante un estímulo."
+        },
+        {
+          "key": "B",
+          "text": "Las restricciones de calidad del sistema, como rendimiento, seguridad o portabilidad."
+        },
+        {
+          "key": "C",
+          "text": "El lenguaje de programación, el motor de base de datos y la plataforma a utilizar."
+        },
+        {
+          "key": "D",
+          "text": "Las normas legales y éticas que el sistema debe cumplir para poder operar."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los RF describen los servicios del sistema y las transformaciones de entradas en salidas. Lo demás son RNF.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-012",
+      "type": "choice",
+      "module": "M1",
+      "topic": "RF y RNF",
+      "question": "¿Cuál de estos enunciados es un requerimiento FUNCIONAL?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El sistema deberá emitir un reporte de ventas en un rango de fechas dado."
+        },
+        {
+          "key": "B",
+          "text": "La consulta de disponibilidad deberá responder en menos de 20 segundos."
+        },
+        {
+          "key": "C",
+          "text": "El sistema deberá almacenar los datos en una base de datos relacional."
+        },
+        {
+          "key": "D",
+          "text": "El sistema deberá funcionar en Chrome y Firefox en sus últimas versiones."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Emitir un reporte es un servicio del sistema (RF). Los otros son desempeño, implementación y portabilidad: RNF.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-013",
+      "type": "choice",
+      "module": "M1",
+      "topic": "RF y RNF",
+      "question": "¿Cuál de estos enunciados es un requerimiento NO funcional?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Solo los usuarios autenticados podrán acceder; cada nivel tendrá permisos distintos."
+        },
+        {
+          "key": "B",
+          "text": "El operador podrá registrar un incidente indicando dispositivo, ubicación y nivel de severidad."
+        },
+        {
+          "key": "C",
+          "text": "El sistema deberá generar la factura de una venta confirmada."
+        },
+        {
+          "key": "D",
+          "text": "El sistema deberá registrar los movimientos de stock de cada producto."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Definir niveles de usuario y permisos de acceso es un ejemplo de RNF de la lectura (seguridad). Los otros son servicios: RF.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-014",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clasificación de RNF",
+      "question": "Según Sommerville, 'El motor de base de datos deberá ser SQL Server, el que usan los otros aplicativos de la organización' es un RNF...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Organizacional (de implementación)."
+        },
+        {
+          "key": "B",
+          "text": "Del producto (de desempeño y eficiencia)."
+        },
+        {
+          "key": "C",
+          "text": "Externo (legal)."
+        },
+        {
+          "key": "D",
+          "text": "Externo (de interoperabilidad)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los RNF organizacionales derivan de políticas del cliente o del desarrollador: estándares, implementación (lenguaje, motor) y entrega.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-015",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clasificación de RNF",
+      "question": "Según Sommerville, 'Las facturas deben cumplir las reglamentaciones de AFIP y la ley de facturación vigente' es un RNF...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Externo (legal)."
+        },
+        {
+          "key": "B",
+          "text": "Del producto (fiabilidad)."
+        },
+        {
+          "key": "C",
+          "text": "Organizacional (de entrega)."
+        },
+        {
+          "key": "D",
+          "text": "Del producto (portabilidad)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los RNF externos derivan de factores ajenos al sistema: interoperabilidad, legales y éticos.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-016",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clasificación de RNF",
+      "question": "Según Sommerville, 'Se deberá generar un archivo de acreditaciones con el formato del Banco Provincia de Córdoba' es un RNF...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Externo (de interoperabilidad)."
+        },
+        {
+          "key": "B",
+          "text": "Organizacional (de estándares)."
+        },
+        {
+          "key": "C",
+          "text": "Del producto (de eficiencia)."
+        },
+        {
+          "key": "D",
+          "text": "Externo (ético)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La interoperabilidad define cómo el sistema interactúa con otros sistemas: es un RNF externo.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-017",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clasificación de RNF",
+      "question": "Según Sommerville, ¿cuáles son los tres grandes grupos de requerimientos no funcionales?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Del producto, organizacionales y externos."
+        },
+        {
+          "key": "B",
+          "text": "Funcionales, de dominio y de usuario."
+        },
+        {
+          "key": "C",
+          "text": "Obligatorios, muy deseables y opcionales (descartables)."
+        },
+        {
+          "key": "D",
+          "text": "De análisis, de diseño y de prueba."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Obligatorios/deseables/opcionales es la priorización de Pfleeger, no la clasificación de RNF de Sommerville.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-018",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Calidad de requerimientos",
+      "question": "'Habrá un máximo de 10 puestos simultáneos' y 'en vencimientos se trabajará con 12 puestos simultáneos'. ¿Qué propiedad violan?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Consistencia."
+        },
+        {
+          "key": "B",
+          "text": "Rastreabilidad."
+        },
+        {
+          "key": "C",
+          "text": "Realismo."
+        },
+        {
+          "key": "D",
+          "text": "Necesidad."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Un requerimiento es consistente si no contradice a otro. Es el ejemplo literal de la lectura (Pfleeger).",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-019",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Calidad de requerimientos",
+      "question": "'El sistema debe ser rápido y amigable.' ¿Qué propiedad de un buen requerimiento NO cumple?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verificable."
+        },
+        {
+          "key": "B",
+          "text": "Consistente."
+        },
+        {
+          "key": "C",
+          "text": "Rastreable."
+        },
+        {
+          "key": "D",
+          "text": "Completo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Verificable = cuantificable para poder probarlo. 'Rápido' o 'amigable' no se pueden medir: hay que dar una métrica (por ejemplo, menos de 2 s).",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-020",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Calidad de requerimientos",
+      "question": "¿Cuál de estas NO es una de las características de un buen requerimiento según Pfleeger?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Ambiguo."
+        },
+        {
+          "key": "B",
+          "text": "Correcto."
+        },
+        {
+          "key": "C",
+          "text": "Rastreable."
+        },
+        {
+          "key": "D",
+          "text": "Necesario."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las 7 características son: correcto, consistente, completo, realista, necesario, verificable y rastreable.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-021",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Calidad de requerimientos",
+      "question": "¿Qué significa que un requerimiento sea rastreable?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Que cada función del sistema puede rastrearse hasta el requerimiento que la establece."
+        },
+        {
+          "key": "B",
+          "text": "Que puede cuantificarse para preparar pruebas objetivas que demuestren su cumplimiento."
+        },
+        {
+          "key": "C",
+          "text": "Que no contradice a ningún otro requerimiento del mismo documento de especificación."
+        },
+        {
+          "key": "D",
+          "text": "Que el sistema puede cumplirlo con la tecnología y el presupuesto disponibles hoy."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Rastreable = trazabilidad función ↔ requerimiento. Medible es verificable, sin contradicciones es consistente y factible es realista.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-022",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Ingeniería de requerimientos",
+      "question": "¿Cuáles son las tres etapas de la ingeniería de requerimientos según la lectura?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Elicitación, especificación y validación."
+        },
+        {
+          "key": "B",
+          "text": "Análisis, diseño e implementación."
+        },
+        {
+          "key": "C",
+          "text": "Inicio, elaboración, construcción y transición."
+        },
+        {
+          "key": "D",
+          "text": "Entrevista, prototipo y prueba."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Elicitación (adquirir conocimiento), especificación (documento ERS, IEEE 830) y validación (certificar que se ataca el problema correcto).",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-023",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Ingeniería de requerimientos",
+      "question": "¿En qué etapa se produce el documento ERS, según la norma IEEE 830?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Especificación."
+        },
+        {
+          "key": "B",
+          "text": "Elicitación."
+        },
+        {
+          "key": "C",
+          "text": "Validación."
+        },
+        {
+          "key": "D",
+          "text": "Implementación."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La especificación produce el ERS: un contrato que define qué debe hacer el software sin decir cómo.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-024",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Ingeniería de requerimientos",
+      "question": "¿Cuál de estas técnicas pertenece a la etapa de ELICITACIÓN?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Entrevistas, cuestionarios, observación y JAD."
+        },
+        {
+          "key": "B",
+          "text": "Revisiones de requerimientos y análisis de consistencia."
+        },
+        {
+          "key": "C",
+          "text": "Generación de casos de prueba automáticos."
+        },
+        {
+          "key": "D",
+          "text": "Diagramas de secuencia y de colaboración."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las revisiones, los prototipos y los casos de prueba son técnicas de validación. Elicitar es relevar: entrevistas, cuestionarios, observación, análisis de documentos, JAD.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-025",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Ingeniería de requerimientos",
+      "question": "Pfleeger separa los requerimientos en tres categorías. Si el proyecto se ajusta, ¿cuáles se eliminan primero?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Los posibles que podrían eliminarse (categoría 3)."
+        },
+        {
+          "key": "B",
+          "text": "Los que deben satisfacerse absolutamente (categoría 1)."
+        },
+        {
+          "key": "C",
+          "text": "Los muy deseables pero no indispensables (categoría 2)."
+        },
+        {
+          "key": "D",
+          "text": "Los no funcionales, siempre antes que los funcionales."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La categoría 1 es obligatoria; la 2 puede postergarse; la 3 es la primera que se elimina.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 1 (Captura de requisitos: RF y RNF)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-026",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Redacción de RF",
+      "question": "En el EFIP corrigieron RF 'genéricos'. ¿Cuál está redactado como pide el tribunal?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El operador registra un incidente con dispositivo, fecha y descripción, y queda Pendiente."
+        },
+        {
+          "key": "B",
+          "text": "El sistema gestiona los incidentes de manera eficiente, rápida y segura para todos."
+        },
+        {
+          "key": "C",
+          "text": "El sistema permite administrar todo lo relacionado con dispositivos, usuarios y reportes."
+        },
+        {
+          "key": "D",
+          "text": "El sistema debe ser completo y cubrir todas las necesidades del negocio del municipio."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La corrección del grupo: RF concretos (quién hace qué y con qué resultado), no genéricos tipo 'gestiona' o 'administra todo'.",
+      "sourceFile": "Experiencias de examen EFIP I (recopilación del grupo)",
+      "sourceLine": "",
+      "area": "T1 · Requerimientos (RF/RNF)"
+    },
+    {
+      "id": "efip-027",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Actores",
+      "question": "Según la lectura, ¿qué es un actor?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El rol que juega un usuario (persona, hardware u otro sistema) al interactuar con el sistema."
+        },
+        {
+          "key": "B",
+          "text": "Una persona concreta del negocio, identificada por su nombre, que usa el sistema a diario."
+        },
+        {
+          "key": "C",
+          "text": "Un módulo interno del sistema que ejecuta los pasos de un caso de uso determinado."
+        },
+        {
+          "key": "D",
+          "text": "Una clase de entidad que guarda los datos del usuario y sus permisos de acceso."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Un actor es un rol, no un individuo; puede ser una persona, un dispositivo o un sistema externo. El nombre debe reflejar el rol.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-028",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Actores",
+      "question": "¿Qué diferencia hay entre actor primario y actor secundario?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El primario tiene el objetivo; el secundario ayuda al sistema a cumplirlo."
+        },
+        {
+          "key": "B",
+          "text": "El primario es siempre una persona; el secundario es siempre un sistema externo o un dispositivo."
+        },
+        {
+          "key": "C",
+          "text": "El primario inicia todos los casos de uso del sistema y el secundario solo puede consultarlos."
+        },
+        {
+          "key": "D",
+          "text": "El primario está dentro del límite del sistema y el secundario queda afuera del rectángulo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Definición de la lectura: primario = tiene un objetivo claro; secundario = colabora para que el primario lo logre. Ambos son externos al sistema.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-029",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Actores",
+      "question": "Si un caso de uso es iniciado por un actor 'padre' en una generalización de actores, ¿quién más puede iniciarlo?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cualquiera de sus actores hijos."
+        },
+        {
+          "key": "B",
+          "text": "Solo el actor padre."
+        },
+        {
+          "key": "C",
+          "text": "Ningún otro actor."
+        },
+        {
+          "key": "D",
+          "text": "Solo los actores secundarios."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los actores especializados heredan el comportamiento del padre: si el padre instancia un CU, cualquiera de sus hijos también puede.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-030",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Casos de uso",
+      "question": "¿Cómo se aconseja nombrar un caso de uso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Con un verbo en infinitivo que describa el comportamiento: 'Registrar incidente'."
+        },
+        {
+          "key": "B",
+          "text": "Con un sustantivo que describa la pantalla o el formulario que usa: 'Pantalla de incidentes'."
+        },
+        {
+          "key": "C",
+          "text": "Con el nombre del actor que lo ejecuta: 'Operador'."
+        },
+        {
+          "key": "D",
+          "text": "Con el nombre de la tabla que modifica: 'tbl_incidente'."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los nombres de CU son expresiones verbales; se aconseja que comiencen con un verbo en infinitivo.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-031",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Casos de uso",
+      "question": "¿Qué es un caso de uso ABSTRACTO?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Uno que nunca inicia un actor: solo lo instancia otro caso de uso."
+        },
+        {
+          "key": "B",
+          "text": "Uno que todavía no se especificó en detalle y queda para otra iteración."
+        },
+        {
+          "key": "C",
+          "text": "Uno que queda fuera del alcance actual y se modela para una versión futura."
+        },
+        {
+          "key": "D",
+          "text": "Uno que solo tiene actores secundarios asociados y ningún actor primario."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Concreto = lo inicia un actor y es un flujo completo. Abstracto = solo lo instancia otro CU.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-032",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Casos de uso",
+      "question": "Según la lectura, ¿qué son los casos de uso 'de soporte'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Los necesarios para que funcionen los esenciales, como administrar usuarios y permisos."
+        },
+        {
+          "key": "B",
+          "text": "Los que cubren la funcionalidad principal del negocio, como registrar ventas o pedidos."
+        },
+        {
+          "key": "C",
+          "text": "Los que solo se ejecutan cuando ocurre un error en otro caso de uso del sistema."
+        },
+        {
+          "key": "D",
+          "text": "Los que pertenecen a sistemas externos y se modelan fuera del límite del sistema."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Esenciales = procesos principales del negocio. De soporte = lo que se necesita para que esos funcionen (usuarios, permisos, ABM).",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-033",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Include",
+      "question": "¿Qué significa una relación «include» entre casos de uso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El caso base incorpora explícitamente al incluido y siempre lo ejecuta: sin él no está completo."
+        },
+        {
+          "key": "B",
+          "text": "El caso base puede ejecutarse solo y, bajo ciertas condiciones, se amplía con el caso incluido."
+        },
+        {
+          "key": "C",
+          "text": "El caso incluido hereda todo el comportamiento del base y puede modificar sus pasos."
+        },
+        {
+          "key": "D",
+          "text": "El caso incluido lo inicia directamente un actor, sin pasar por el caso de uso base."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Inclusión: el base siempre invoca al incluido para completar su objetivo. El incluido es siempre abstracto.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-034",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Include",
+      "question": "¿Hacia dónde apunta la flecha de un «include»?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Desde el caso de uso base hacia el caso de uso incluido."
+        },
+        {
+          "key": "B",
+          "text": "Desde el caso de uso incluido hacia el caso de uso base."
+        },
+        {
+          "key": "C",
+          "text": "Desde el actor hacia el caso de uso incluido."
+        },
+        {
+          "key": "D",
+          "text": "No tiene dirección: es una línea continua sin flecha."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La inclusión es una dependencia estereotipada «include» dirigida del base al incluido.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-035",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Extend",
+      "question": "¿Hacia dónde apunta la flecha de un «extend»?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Desde el caso de uso de extensión hacia el caso de uso base."
+        },
+        {
+          "key": "B",
+          "text": "Desde el caso de uso base hacia el de extensión."
+        },
+        {
+          "key": "C",
+          "text": "Desde el actor hacia el caso de uso de extensión."
+        },
+        {
+          "key": "D",
+          "text": "Desde el caso de uso hijo hacia el padre, con triángulo vacío."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es el error que más corrigen en el EFIP: el extend va del opcional al base. Línea discontinua con estereotipo «extend».",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-036",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Extend",
+      "question": "¿Qué significa una relación «extend»?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El caso base es completo por sí mismo y, bajo ciertas condiciones, se amplía con el de extensión."
+        },
+        {
+          "key": "B",
+          "text": "El caso base no puede terminar su objetivo si no ejecuta siempre, en cada flujo, el de extensión."
+        },
+        {
+          "key": "C",
+          "text": "El caso de extensión factoriza pasos que se repiten en varios casos base del sistema."
+        },
+        {
+          "key": "D",
+          "text": "El caso de extensión es una especialización del base y hereda su comportamiento completo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Extensión = comportamiento opcional o condicional. El base funciona aisladamente; el extend se ejecuta solo si se cumple la condición del punto de extensión.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-037",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Include vs extend",
+      "question": "'Registrar préstamo' SIEMPRE debe validar al socio antes de terminar. ¿Cómo se modela?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Registrar préstamo «include» Validar socio (flecha de Registrar a Validar)."
+        },
+        {
+          "key": "B",
+          "text": "Validar socio «extend» Registrar préstamo (flecha de Validar a Registrar)."
+        },
+        {
+          "key": "C",
+          "text": "Registrar préstamo «extend» Validar socio (flecha de Registrar a Validar)."
+        },
+        {
+          "key": "D",
+          "text": "Validar socio es un actor secundario asociado a Registrar préstamo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Siempre ocurre → include, del base al incluido.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-038",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Include vs extend",
+      "question": "'Consultar préstamos' permite, solo si el usuario lo pide, imprimir el listado. ¿Cómo se modela?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Imprimir listado «extend» Consultar préstamos (flecha de Imprimir a Consultar)."
+        },
+        {
+          "key": "B",
+          "text": "Consultar préstamos «include» Imprimir listado (flecha de Consultar a Imprimir)."
+        },
+        {
+          "key": "C",
+          "text": "Consultar préstamos «extend» Imprimir listado (flecha de Consultar a Imprimir)."
+        },
+        {
+          "key": "D",
+          "text": "Imprimir listado «include» Consultar préstamos (flecha de Imprimir a Consultar)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Opcional → extend, y la flecha sale del CU de extensión hacia el base.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-039",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Include vs extend",
+      "question": "En un caso de ciudad inteligente, 'Enviar notificación' ocurre solo si el clima es adverso al 'Verificar clima'. ¿Qué relación corresponde?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Enviar notificación «extend» Verificar clima."
+        },
+        {
+          "key": "B",
+          "text": "Verificar clima «include» Enviar notificación."
+        },
+        {
+          "key": "C",
+          "text": "Verificar clima «extend» Enviar notificación."
+        },
+        {
+          "key": "D",
+          "text": "Enviar notificación «include» Verificar clima."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es el ejemplo que circuló en el grupo: la notificación es opcional, así que extiende al caso base y la flecha va hacia Verificar clima.",
+      "sourceFile": "Experiencias de examen EFIP I (recopilación del grupo)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-040",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Extend",
+      "question": "¿Qué es un punto de extensión?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El lugar del caso base donde, si se cumple una condición, entra el extend."
+        },
+        {
+          "key": "B",
+          "text": "El último paso de un caso de uso incluido, donde el control vuelve al base."
+        },
+        {
+          "key": "C",
+          "text": "La línea de asociación que une al actor primario con el caso de uso base."
+        },
+        {
+          "key": "D",
+          "text": "El nombre del paquete que agrupa los casos de uso de un mismo actor."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El extend se dispara en un punto de extensión del caso base, bajo una condición explícita.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-041",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Generalización de CU",
+      "question": "¿Cómo se grafica la generalización entre casos de uso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Línea continua con punta de flecha vacía, del caso hijo hacia el padre."
+        },
+        {
+          "key": "B",
+          "text": "Línea discontinua con estereotipo «include», dirigida del caso padre al hijo."
+        },
+        {
+          "key": "C",
+          "text": "Línea discontinua con estereotipo «extend», del hijo al padre."
+        },
+        {
+          "key": "D",
+          "text": "Línea continua sin flecha entre ambos casos."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Igual que la herencia entre clases: el hijo hereda el comportamiento del padre y puede modificarlo o agregarle pasos.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-042",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre CU",
+      "question": "¿Para qué se usan las relaciones entre casos de uso, según la lectura?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Para factorizar lo común, factorizar variantes y simplificar casos complejos."
+        },
+        {
+          "key": "B",
+          "text": "Para indicar qué tablas de la base de datos lee o modifica cada uno de los casos de uso."
+        },
+        {
+          "key": "C",
+          "text": "Para mostrar el orden temporal en que el actor ejecuta los casos de uso durante el día."
+        },
+        {
+          "key": "D",
+          "text": "Para asignar cada caso de uso a un desarrollador del equipo y estimar su duración."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Include factoriza lo común, extend factoriza variantes; las dos sirven además para simplificar un caso complejo.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-043",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de CU",
+      "question": "¿Qué representa el rectángulo que encierra los casos de uso en el diagrama?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El límite del sistema: lo que está dentro del alcance; los actores quedan afuera."
+        },
+        {
+          "key": "B",
+          "text": "La base de datos del sistema, donde se guardan los datos que usan los casos de uso."
+        },
+        {
+          "key": "C",
+          "text": "El conjunto de actores secundarios que colaboran con los casos de uso del sistema."
+        },
+        {
+          "key": "D",
+          "text": "Un paquete de clases de diseño que implementan los casos de uso encerrados."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El límite separa lo que construimos de lo externo (actores, otros sistemas). Lo que el caso deja 'para el futuro' no entra en el rectángulo.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-044",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de CU",
+      "question": "¿Qué indica la asociación (línea continua) entre un actor y un caso de uso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Que actor y caso de uso se comunican; se dibuja cuando el actor lo inicia."
+        },
+        {
+          "key": "B",
+          "text": "Que el caso de uso hereda los atributos y el comportamiento del actor que lo usa."
+        },
+        {
+          "key": "C",
+          "text": "Que el actor forma parte de la base de datos del sistema y queda dentro del límite."
+        },
+        {
+          "key": "D",
+          "text": "Que el caso de uso es opcional para ese actor y solo se ejecuta bajo una condición."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Definición citada de Booch: asociación = comunicación actor–CU; se grafica cuando el actor instancia el caso de uso.",
+      "sourceFile": "Análisis y Diseño · M2 Lectura 3 (El modelo de casos de uso)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-045",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Extender un caso",
+      "question": "En el escrito te piden agregar una funcionalidad nueva a un sistema ya modelado. ¿Qué conviene entregar?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Solo el fragmento del diagrama afectado, con include/extend bien dirigidos y justificados."
+        },
+        {
+          "key": "B",
+          "text": "El diagrama de casos de uso completo, redibujado desde cero con la funcionalidad nueva."
+        },
+        {
+          "key": "C",
+          "text": "Solo el código Java de la funcionalidad nueva, porque los diagramas ya están resueltos."
+        },
+        {
+          "key": "D",
+          "text": "Una lista de RNF nuevos, sin tocar el diagrama de casos de uso que ya entregaron."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La experiencia del grupo: dibujar solo la parte que cambia y fundamentar cada decisión fue suficiente y estuvo bien.",
+      "sourceFile": "Experiencias de examen EFIP I (recopilación del grupo)",
+      "sourceLine": "",
+      "area": "T1 · Casos de uso"
+    },
+    {
+      "id": "efip-046",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de objetos",
+      "question": "Según Booch, ¿cuáles son los cuatro elementos fundamentales del modelo de objetos?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Abstracción, encapsulamiento, modularidad y jerarquía."
+        },
+        {
+          "key": "B",
+          "text": "Clases, objetos, mensajes y métodos."
+        },
+        {
+          "key": "C",
+          "text": "Herencia, polimorfismo, sobrecarga de métodos e interfaces."
+        },
+        {
+          "key": "D",
+          "text": "Atributos, operaciones, relaciones y paquetes."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Sin alguno de esos cuatro, el modelo no se considera orientado a objetos.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-047",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de objetos",
+      "question": "¿Qué diferencia hay entre abstracción y encapsulamiento?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La abstracción muestra qué hace el objeto; el encapsulamiento oculta cómo lo hace."
+        },
+        {
+          "key": "B",
+          "text": "Son lo mismo: ambos significan declarar los atributos de la clase como privados."
+        },
+        {
+          "key": "C",
+          "text": "La abstracción oculta los datos y el encapsulamiento define la jerarquía de herencia."
+        },
+        {
+          "key": "D",
+          "text": "La abstracción es propia del código Java y el encapsulamiento de los diagramas UML."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Son complementarios: abstracción = vista externa (qué hace); encapsulamiento = ocultar cómo lo hace.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-048",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de objetos",
+      "question": "¿Cuáles son las tres características de todo objeto?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Estado, comportamiento e identidad."
+        },
+        {
+          "key": "B",
+          "text": "Clase, método y atributo."
+        },
+        {
+          "key": "C",
+          "text": "Nombre, tipo y valor."
+        },
+        {
+          "key": "D",
+          "text": "Interfaz, implementación y paquete."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Un objeto tiene estado (valores de sus propiedades), comportamiento (cómo actúa y reacciona) e identidad (lo distingue de los demás).",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-049",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de objetos",
+      "question": "Dos objetos Persona tienen exactamente los mismos valores en todos sus atributos. Según el paradigma OO...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Siguen siendo dos objetos distintos, porque cada uno tiene su propia identidad."
+        },
+        {
+          "key": "B",
+          "text": "Son el mismo objeto, porque su estado es idéntico en todos los atributos."
+        },
+        {
+          "key": "C",
+          "text": "Uno de los dos es inválido y el sistema debe eliminarlo para evitar duplicados."
+        },
+        {
+          "key": "D",
+          "text": "Comparten la misma referencia en memoria porque Java reutiliza objetos iguales."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La identidad no depende de los valores. Por eso, al persistir en una BD relacional, hace falta una clave (por ejemplo, el DNI).",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-050",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de objetos",
+      "question": "Una operación que accede al estado de un objeto sin modificarlo, como mostrarSaldo(), es de tipo...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Selector."
+        },
+        {
+          "key": "B",
+          "text": "Modificador."
+        },
+        {
+          "key": "C",
+          "text": "Constructor."
+        },
+        {
+          "key": "D",
+          "text": "Destructor."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Modificador altera el estado (depositar); selector lo consulta sin alterarlo; iterador recorre partes; constructor y destructor crean y destruyen.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-051",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Visibilidad",
+      "question": "En UML, ¿quién puede acceder a un miembro con visibilidad PROTEGIDA?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La propia clase y sus subclases."
+        },
+        {
+          "key": "B",
+          "text": "Cualquier clase del sistema."
+        },
+        {
+          "key": "C",
+          "text": "Solo la propia clase."
+        },
+        {
+          "key": "D",
+          "text": "Solo las clases de otro paquete."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pública = todos; protegida = la clase y sus subclases; privada = solo la clase. (En Java, protected además da acceso dentro del paquete.)",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-052",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre clases",
+      "question": "¿Qué relación UML denota 'es un' entre clases?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Generalización."
+        },
+        {
+          "key": "B",
+          "text": "Asociación."
+        },
+        {
+          "key": "C",
+          "text": "Dependencia."
+        },
+        {
+          "key": "D",
+          "text": "Agregación."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Generalización/especialización = 'es un', padre/hijo. Se dibuja con línea continua y triángulo vacío apuntando al padre.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-053",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre clases",
+      "question": "Un Pedido se compone de DetallePedido: si se elimina el pedido, sus detalles dejan de existir. ¿Qué relación es?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Composición."
+        },
+        {
+          "key": "B",
+          "text": "Agregación por referencia."
+        },
+        {
+          "key": "C",
+          "text": "Dependencia."
+        },
+        {
+          "key": "D",
+          "text": "Generalización."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En la composición la vida de la parte depende del todo. En la agregación por referencia la parte vive independientemente (accionista–acciones).",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-054",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre clases",
+      "question": "La clase Cuota recibe un objeto CondicionPago como parámetro de calcularRecargo(), pero no lo guarda. ¿Qué relación es?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Dependencia (relación de uso)."
+        },
+        {
+          "key": "B",
+          "text": "Asociación navegable de Cuota a CondicionPago."
+        },
+        {
+          "key": "C",
+          "text": "Composición entre Cuota y CondicionPago."
+        },
+        {
+          "key": "D",
+          "text": "Generalización de Cuota hacia CondicionPago."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es el ejemplo de la lectura: la dependencia modela la visibilidad de parámetro; si la clase usada cambia, la que depende puede verse afectada.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-055",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre clases",
+      "question": "En una asociación, ¿qué indica la navegabilidad?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Quién conoce a quién: qué clase guarda la referencia a la otra."
+        },
+        {
+          "key": "B",
+          "text": "Cuántos objetos de cada clase pueden participar en la relación."
+        },
+        {
+          "key": "C",
+          "text": "Qué clase hereda la estructura y el comportamiento de la otra."
+        },
+        {
+          "key": "D",
+          "text": "En qué orden se crean y se destruyen los objetos relacionados."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La navegación determina quién conoce a quién; la multiplicidad indica cuántos objetos participan.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-056",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Relaciones entre clases",
+      "question": "En un diagrama de clases, Cliente 1 —— 0..* Factura significa que...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Un cliente tiene 0 o más facturas, y cada factura es de un solo cliente."
+        },
+        {
+          "key": "B",
+          "text": "Cada cliente tiene exactamente una factura y cada factura un cliente."
+        },
+        {
+          "key": "C",
+          "text": "Una factura puede pertenecer a varios clientes a la vez."
+        },
+        {
+          "key": "D",
+          "text": "Cliente hereda de Factura y agrega la multiplicidad 0..*."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La multiplicidad se lee en el extremo opuesto: para cada cliente hay 0..* facturas; para cada factura hay 1 cliente.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-057",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clases abstractas en UML",
+      "question": "Según la lectura de modelos OO, ¿qué es una clase abstracta?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Una clase sin instancias, para que las subclases la completen."
+        },
+        {
+          "key": "B",
+          "text": "Una clase hoja de la jerarquía, de la que se crean los objetos del sistema."
+        },
+        {
+          "key": "C",
+          "text": "Una clase que no tiene atributos propios, solo operaciones públicas heredadas."
+        },
+        {
+          "key": "D",
+          "text": "Una clase que no tiene relaciones con otras clases del diagrama de clases."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las clases hoja suelen ser concretas (tienen instancias). Nunca existen objetos de una clase abstracta. En UML su nombre va en cursiva.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-058",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Polimorfismo en el modelo",
+      "question": "Según la lectura de A&D, ¿cuándo una operación de una subclase redefine la del padre (polimorfismo)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cuando tiene la misma signatura: nombre, parámetros y valor de retorno."
+        },
+        {
+          "key": "B",
+          "text": "Cuando tiene el mismo nombre que la del padre pero distinta lista de parámetros."
+        },
+        {
+          "key": "C",
+          "text": "Cuando es privada en el padre y se vuelve a declarar pública en la clase hija."
+        },
+        {
+          "key": "D",
+          "text": "Cuando el hijo agrega un atributo con el mismo nombre que un atributo del padre."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Misma signatura en el hijo = redefinición (sobrescritura). Mismo nombre con distintos parámetros es sobrecarga.",
+      "sourceFile": "Análisis y Diseño · M1 Lectura 2 (Modelos orientados a objetos)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-059",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clases de análisis",
+      "question": "En el modelo de análisis del PUD, ¿qué responsabilidad tienen las clases de CONTROL?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Controlar la ejecución del caso de uso y coordinar el flujo de eventos."
+        },
+        {
+          "key": "B",
+          "text": "Interactuar con el actor: pedirle datos, mostrarle información y solicitar confirmaciones."
+        },
+        {
+          "key": "C",
+          "text": "Representar la información persistente del dominio."
+        },
+        {
+          "key": "D",
+          "text": "Definir la estructura de las tablas de la base de datos."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Interfaz = interacción con el actor; entidad = información del dominio (¿qué conozco?); control = secuencia y coordinación del CU.",
+      "sourceFile": "Análisis y Diseño · M3 Lectura 2 (Diagramas del modelo de análisis)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-060",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Clases de análisis",
+      "question": "Una clase que pide un ingreso de datos al actor y le presenta información es una clase de...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Interfaz."
+        },
+        {
+          "key": "B",
+          "text": "Entidad."
+        },
+        {
+          "key": "C",
+          "text": "Control."
+        },
+        {
+          "key": "D",
+          "text": "Paquete."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las clases de interfaz modelan la interacción con el actor: solicitar datos, mostrar información, pedir una confirmación.",
+      "sourceFile": "Análisis y Diseño · M3 Lectura 2 (Diagramas del modelo de análisis)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-061",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Modelo de diseño",
+      "question": "Al pasar al modelo de diseño, ¿qué suelen implicar las clases de ENTIDAD del análisis?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Tecnología de base de datos, porque representan información persistente."
+        },
+        {
+          "key": "B",
+          "text": "Formularios o ventanas que heredan de Frame o de Applet en la interfaz."
+        },
+        {
+          "key": "C",
+          "text": "Hilos de ejecución para manejar la concurrencia de los casos de uso."
+        },
+        {
+          "key": "D",
+          "text": "Componentes de red y protocolos para comunicar las capas del sistema."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En diseño: interfaz → tecnología de UI (forms, Frame); entidad → persistencia en BD; control → lógica de negocio y coordinación.",
+      "sourceFile": "Análisis y Diseño · M3 Lectura 3 (Modelo de diseño)",
+      "sourceLine": "",
+      "area": "T2 · Modelo OO y diagrama de clases"
+    },
+    {
+      "id": "efip-062",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Clase abstracta",
+      "question": "¿Cuál de estas afirmaciones sobre una clase abstracta en Java es correcta?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "No se instancia con new, pero puede tener constructor, atributos y métodos con cuerpo."
+        },
+        {
+          "key": "B",
+          "text": "Solo puede tener métodos abstractos, sin cuerpo; todos los métodos concretos van en las hijas."
+        },
+        {
+          "key": "C",
+          "text": "Puede instanciarse con new siempre que todos sus métodos tengan cuerpo definido."
+        },
+        {
+          "key": "D",
+          "text": "No puede tener constructores, porque nunca se crean objetos de esa clase."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura: la clase abstracta Empleado tiene campos, métodos y constructor, pero 'new Empleado(...)' da error. Las hijas usan su constructor con super(...).",
+      "sourceFile": "POO · M2 Lectura 3 (Abstracción y polimorfismo)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-063",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Clase abstracta",
+      "question": "Si una clase tiene al menos un método abstracto, entonces...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La clase debe declararse abstract."
+        },
+        {
+          "key": "B",
+          "text": "La clase debe declararse final."
+        },
+        {
+          "key": "C",
+          "text": "El método debe ser static."
+        },
+        {
+          "key": "D",
+          "text": "La clase debe implementar una interfaz."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Regla de la lectura: con un método abstracto, la clase tiene que ser abstracta.",
+      "sourceFile": "POO · M2 Lectura 3 (Abstracción y polimorfismo)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-064",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Clase abstracta",
+      "question": "Una clase concreta extiende una clase abstracta con dos métodos abstractos y solo implementa uno. ¿Qué pasa?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "No compila: debe implementar todos los métodos abstractos o declararse abstracta."
+        },
+        {
+          "key": "B",
+          "text": "Compila, y el método no implementado devuelve null cuando se lo invoca."
+        },
+        {
+          "key": "C",
+          "text": "Compila, pero lanza una excepción en tiempo de ejecución al llamar al método que falta."
+        },
+        {
+          "key": "D",
+          "text": "Compila, porque el método faltante se hereda con un cuerpo vacío por defecto."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Toda subclase concreta debe proporcionar implementación a todos los métodos abstractos que hereda.",
+      "sourceFile": "POO · M3 Lectura 3 (Clases abstractas)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-065",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Clase abstracta",
+      "question": "¿A qué NO se le puede aplicar el modificador abstract en Java?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A constructores ni a métodos static."
+        },
+        {
+          "key": "B",
+          "text": "A métodos de instancia públicos o protegidos."
+        },
+        {
+          "key": "C",
+          "text": "A clases."
+        },
+        {
+          "key": "D",
+          "text": "A métodos que devuelven void."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura: abstract solo se usa en métodos normales; no se aplica a métodos estáticos ni a constructores.",
+      "sourceFile": "POO · M3 Lectura 3 (Clases abstractas)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-066",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Clase abstracta",
+      "question": "¿Qué ventaja tiene declarar area() como método abstracto en Figura2D en lugar de darle un cuerpo vacío?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Obliga a cada subclase a implementarlo y evita instanciar una Figura2D sin sentido."
+        },
+        {
+          "key": "B",
+          "text": "Hace que el método se ejecute más rápido porque no tiene cuerpo en la superclase."
+        },
+        {
+          "key": "C",
+          "text": "Permite crear objetos Figura2D directamente y llamar a area() desde ellos."
+        },
+        {
+          "key": "D",
+          "text": "Hace que el método quede privado para las subclases y no puedan modificarlo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con un cuerpo vacío la subclase podría olvidarse de sobrescribirlo y se podría instanciar la superclase. El método abstracto lo vuelve obligatorio.",
+      "sourceFile": "POO · M3 Lectura 3 (Clases abstractas)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-067",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Herencia",
+      "question": "¿Qué hace super(nombre, direccion, numero) en el constructor de la clase hija Salario?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Llama al constructor de la superclase Empleado para inicializar los atributos heredados."
+        },
+        {
+          "key": "B",
+          "text": "Crea un objeto Empleado separado del objeto Salario y lo guarda como atributo interno."
+        },
+        {
+          "key": "C",
+          "text": "Llama al método toString() del padre para mostrar los datos del empleado."
+        },
+        {
+          "key": "D",
+          "text": "Declara tres atributos nuevos en Salario con los mismos nombres que tienen en el padre."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "super(...) invoca al constructor del padre y debe ser la primera instrucción del constructor hijo. Así se inicializan los atributos privados del padre.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-068",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Herencia",
+      "question": "Empleado tiene private String nombre. ¿Cómo accede la subclase Salario a ese valor?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Con el getter heredado getNombre(): lo private no se accede directo desde la hija."
+        },
+        {
+          "key": "B",
+          "text": "Escribiendo this.nombre directamente, porque los atributos privados se heredan visibles."
+        },
+        {
+          "key": "C",
+          "text": "Declarando otra vez String nombre en Salario para que tome el valor del padre."
+        },
+        {
+          "key": "D",
+          "text": "No puede acceder de ninguna forma, ni siquiera con los métodos públicos del padre."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es lo que hace la lectura: Salario usa getNombre(). Con protected podría accederlo directamente, pero se pierde encapsulamiento.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-069",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Herencia",
+      "question": "¿Para qué sirve la anotación @Override sobre un método de la clase hija?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Para que el compilador verifique que realmente sobrescribe un método del padre."
+        },
+        {
+          "key": "B",
+          "text": "Para que el método de la hija se ejecute antes que el del padre en cada llamada."
+        },
+        {
+          "key": "C",
+          "text": "Para convertir el método en abstracto y obligar a las nietas a implementarlo."
+        },
+        {
+          "key": "D",
+          "text": "Para permitir que el método de la hija tenga un tipo de retorno diferente."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "@Override no cambia el comportamiento: hace que el compilador avise si, por ejemplo, escribiste mal el nombre o los parámetros.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-070",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Herencia",
+      "question": "En Java, ¿cuántas clases puede extender una clase y cuántas interfaces puede implementar?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Una sola clase y varias interfaces."
+        },
+        {
+          "key": "B",
+          "text": "Varias clases y una sola interfaz."
+        },
+        {
+          "key": "C",
+          "text": "Varias clases y varias interfaces."
+        },
+        {
+          "key": "D",
+          "text": "Una sola clase y ninguna interfaz."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Java tiene herencia simple de clases; la herencia 'múltiple' de tipos se logra implementando varias interfaces.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-071",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Abstracta vs interfaz",
+      "question": "¿Cuándo conviene una clase abstracta en lugar de una interfaz?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cuando las subclases comparten atributos y código, y cada una implementa algo a su manera."
+        },
+        {
+          "key": "B",
+          "text": "Cuando se necesita que una misma clase herede de varios tipos base a la vez."
+        },
+        {
+          "key": "C",
+          "text": "Cuando las clases no comparten ningún atributo ni código, solo un contrato de métodos."
+        },
+        {
+          "key": "D",
+          "text": "Cuando se quiere poder instanciar el tipo base directamente con new."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Abstracta = base común con estado y comportamiento compartido (relación 'es un'). Interfaz = contrato de capacidades que pueden cumplir clases no relacionadas.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-072",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Abstracta vs interfaz",
+      "question": "¿Cuál es una diferencia correcta entre interfaz y clase abstracta en Java?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Una interfaz no tiene atributos de instancia ni constructores; una abstracta sí."
+        },
+        {
+          "key": "B",
+          "text": "Una interfaz puede instanciarse con new y una clase abstracta no puede."
+        },
+        {
+          "key": "C",
+          "text": "Una clase abstracta no puede tener métodos con cuerpo; una interfaz sí puede tenerlos."
+        },
+        {
+          "key": "D",
+          "text": "Una interfaz solo puede ser implementada por una única clase del sistema."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las interfaces solo declaran constantes y métodos (abstractos, default o static); el estado y los constructores son propios de las clases.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-073",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Interfaces",
+      "question": "Una clase declara 'implements Notificable'. ¿Qué está obligada a hacer?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Implementar todos los métodos abstractos de la interfaz (o ser abstracta)."
+        },
+        {
+          "key": "B",
+          "text": "Llamar a super() en su constructor para inicializar la interfaz."
+        },
+        {
+          "key": "C",
+          "text": "Extender también una clase abstracta que ya implemente Notificable."
+        },
+        {
+          "key": "D",
+          "text": "Declarar todos sus atributos como públicos para cumplir con el contrato de la interfaz."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Implementar una interfaz es cumplir su contrato: dar cuerpo a sus métodos abstractos.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-074",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Polimorfismo",
+      "question": "Según la lectura, ¿cuándo un objeto es polimórfico con otro?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cuando ambos responden a un mismo mensaje de formas distintas."
+        },
+        {
+          "key": "B",
+          "text": "Cuando ambos tienen los mismos atributos con los mismos valores."
+        },
+        {
+          "key": "C",
+          "text": "Cuando uno es una copia del otro."
+        },
+        {
+          "key": "D",
+          "text": "Cuando ambos pertenecen a la misma clase concreta."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cita de Vivona en la lectura. En el EFIP lo preguntan sobre el código del caso: la hija implementa a su manera el método abstracto del padre.",
+      "sourceFile": "POO · M2 Lectura 3 (Abstracción y polimorfismo)",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-075",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Polimorfismo",
+      "question": "¿Qué imprime este código?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Delivery 300 / Local 0"
+        },
+        {
+          "key": "B",
+          "text": "Pedido 0 / Pedido 0"
+        },
+        {
+          "key": "C",
+          "text": "Delivery 300 / Delivery 300"
+        },
+        {
+          "key": "D",
+          "text": "No compila: no se puede crear una List<Pedido>."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Enlace dinámico: aunque la variable sea de tipo Pedido, se ejecuta la implementación de la clase real de cada objeto (Delivery, Local).",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "code": "abstract class Pedido {\n    abstract String costoExtra();\n}\nclass Delivery extends Pedido {\n    String costoExtra() { return \"Delivery 300\"; }\n}\nclass Local extends Pedido {\n    String costoExtra() { return \"Local 0\"; }\n}\n// ...\nList<Pedido> pedidos = List.of(new Delivery(), new Local());\nfor (Pedido p : pedidos) System.out.println(p.costoExtra());",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-076",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Polimorfismo",
+      "question": "En el bucle 'for (Dispositivo d : dispositivos) d.procesar();', ¿cómo decide Java qué procesar() ejecutar?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Al ejecutar, según la clase real del objeto al que apunta d (enlace dinámico)."
+        },
+        {
+          "key": "B",
+          "text": "En tiempo de compilación, según el tipo declarado de la variable d en el bucle."
+        },
+        {
+          "key": "C",
+          "text": "Siempre ejecuta la versión definida en la clase Dispositivo, la del padre."
+        },
+        {
+          "key": "D",
+          "text": "Ejecuta todas las versiones de procesar() de la jerarquía, en orden de herencia."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es la pregunta típica del oral: el tipo declarado (Dispositivo) define qué métodos se pueden llamar; la clase real define qué implementación corre.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-077",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Polimorfismo",
+      "question": "¿Qué imprime este código?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Guau"
+        },
+        {
+          "key": "B",
+          "text": "..."
+        },
+        {
+          "key": "C",
+          "text": "No compila: un Animal no puede guardar un Perro."
+        },
+        {
+          "key": "D",
+          "text": "Guau y después ..."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La referencia es de tipo Animal pero el objeto es un Perro: se ejecuta el método sobrescrito de Perro.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "code": "class Animal { void sonido() { System.out.println(\"...\"); } }\nclass Perro extends Animal {\n    @Override void sonido() { System.out.println(\"Guau\"); }\n}\nAnimal a = new Perro();\na.sonido();",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-078",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Polimorfismo",
+      "question": "¿Qué pasa con este código?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "No compila: Animal no declara ladrar(), aunque el objeto sea un Perro."
+        },
+        {
+          "key": "B",
+          "text": "Imprime 'Guau' porque el objeto real al que apunta la variable a es un Perro."
+        },
+        {
+          "key": "C",
+          "text": "Compila, pero lanza una ClassCastException al ejecutar a.ladrar()."
+        },
+        {
+          "key": "D",
+          "text": "Imprime vacío porque Animal no tiene implementación de ladrar()."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El compilador solo deja llamar a los métodos del tipo declarado. Para usar ladrar() habría que castear: ((Perro) a).ladrar().",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "code": "class Animal { }\nclass Perro extends Animal { void ladrar() { System.out.println(\"Guau\"); } }\nAnimal a = new Perro();\na.ladrar();",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-079",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Sobrecarga vs sobrescritura",
+      "question": "¿Qué es la SOBRECARGA de métodos?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Varios métodos con el mismo nombre y distintos parámetros en la misma clase."
+        },
+        {
+          "key": "B",
+          "text": "Redefinir en la subclase un método del padre con exactamente la misma firma."
+        },
+        {
+          "key": "C",
+          "text": "Declarar un método sin cuerpo en una clase abstracta para que lo completen las hijas."
+        },
+        {
+          "key": "D",
+          "text": "Llamar desde la clase hija a un método del padre usando la palabra super."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Sobrecarga = mismo nombre, distinta firma (número, tipo u orden de parámetros); se resuelve al compilar. Sobrescritura = misma firma en la subclase; se resuelve al ejecutar.",
+      "sourceFile": "POO · M3 Lectura 1 (Aplicando polimorfismo en Java: sobrecarga)",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-080",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Sobrecarga vs sobrescritura",
+      "question": "¿Se pueden sobrecargar dos métodos que solo difieren en el tipo de retorno: int calcular(int x) y double calcular(int x)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "No: el tipo de retorno no forma parte de la firma."
+        },
+        {
+          "key": "B",
+          "text": "Sí, porque tienen distinto tipo de retorno y el compilador los distingue."
+        },
+        {
+          "key": "C",
+          "text": "Sí, siempre que uno de los dos métodos se declare static."
+        },
+        {
+          "key": "D",
+          "text": "Sí, si están en clases distintas pero dentro del mismo paquete."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La firma no incluye el tipo de retorno: el compilador no sabría cuál llamar.",
+      "sourceFile": "POO · M3 Lectura 1 (Aplicando polimorfismo en Java: sobrecarga)",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-081",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Sobrecarga vs sobrescritura",
+      "question": "La clase Persona tiene Persona() y Persona(String nombre). ¿Qué concepto aplica?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Sobrecarga de constructores."
+        },
+        {
+          "key": "B",
+          "text": "Sobrescritura de constructores."
+        },
+        {
+          "key": "C",
+          "text": "Herencia múltiple."
+        },
+        {
+          "key": "D",
+          "text": "Método abstracto."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es el uso más típico de la sobrecarga: varias formas de inicializar objetos. Los constructores no se heredan ni se sobrescriben.",
+      "sourceFile": "POO · M3 Lectura 1 (Aplicando polimorfismo en Java: sobrecarga)",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-082",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Sobrecarga vs sobrescritura",
+      "question": "Una subclase redefine calcularPrecio() con exactamente la misma firma que el padre. ¿Cómo se llama eso?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Sobrescritura (override)."
+        },
+        {
+          "key": "B",
+          "text": "Sobrecarga (overload)."
+        },
+        {
+          "key": "C",
+          "text": "Encapsulamiento."
+        },
+        {
+          "key": "D",
+          "text": "Ocultamiento de atributos."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Misma firma en una subclase = sobrescritura; es la base del polimorfismo con enlace dinámico.",
+      "sourceFile": "POO · M3 Lectura 1 (Aplicando polimorfismo en Java: sobrecarga)",
+      "sourceLine": "",
+      "area": "T4 · Polimorfismo"
+    },
+    {
+      "id": "efip-083",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Encapsulamiento",
+      "question": "¿Cuál es la forma correcta de encapsular el saldo de una cuenta?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "private double saldo; y métodos públicos que validan antes de cambiarlo."
+        },
+        {
+          "key": "B",
+          "text": "public double saldo; para que cualquier clase pueda actualizarlo directamente."
+        },
+        {
+          "key": "C",
+          "text": "protected double saldo; sin ningún método público de acceso."
+        },
+        {
+          "key": "D",
+          "text": "static double saldo; compartido por todas las cuentas del banco."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Encapsular = ocultar el estado (private) y exponer operaciones que mantienen el objeto consistente (por ejemplo, no permitir saldo negativo).",
+      "sourceFile": "POO · M3 Lectura 2 (Encapsulamiento)",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-084",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Modificadores de acceso",
+      "question": "¿Cuáles son los niveles de acceso que existen en Java?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "public, protected, de paquete y private."
+        },
+        {
+          "key": "B",
+          "text": "public, restricted, protected y private."
+        },
+        {
+          "key": "C",
+          "text": "public, internal, protected y private."
+        },
+        {
+          "key": "D",
+          "text": "global, protected, friend y local."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Ojo: la lectura de POO menciona 'restricted', que no existe en Java. Los cuatro niveles reales son public, protected, paquete y private.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-085",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Modificadores de acceso",
+      "question": "Un atributo declarado sin modificador de acceso (int stock;) es visible...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Para las clases del mismo paquete."
+        },
+        {
+          "key": "B",
+          "text": "Para todas las clases del proyecto."
+        },
+        {
+          "key": "C",
+          "text": "Solo para la propia clase."
+        },
+        {
+          "key": "D",
+          "text": "Solo para las subclases de otros paquetes."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Sin modificador = acceso de paquete (package-private).",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-086",
+      "type": "choice",
+      "module": "M2",
+      "topic": "static",
+      "question": "¿Qué significa que un método sea static?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Que pertenece a la clase y se llama sin crear un objeto."
+        },
+        {
+          "key": "B",
+          "text": "Que su código no puede modificarse en tiempo de ejecución."
+        },
+        {
+          "key": "C",
+          "text": "Que solo puede llamarse desde una subclase de la clase."
+        },
+        {
+          "key": "D",
+          "text": "Que debe sobrescribirse obligatoriamente en las clases hijas."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura: los métodos static realizan tareas que no requieren un objeto; se invocan con el nombre de la clase. Por eso no pueden ser abstractos.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-087",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Comparar objetos",
+      "question": "Dos String con el mismo texto, creados con new. ¿Qué devuelve s1 == s2 y qué devuelve s1.equals(s2)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "== da false (compara referencias); equals da true (compara contenido)."
+        },
+        {
+          "key": "B",
+          "text": "Ambos dan true, porque los dos String tienen el mismo texto."
+        },
+        {
+          "key": "C",
+          "text": "Ambos dan false, porque son dos objetos creados con new."
+        },
+        {
+          "key": "D",
+          "text": "== da true (compara contenido); equals da false (compara referencias)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "== compara si son el mismo objeto en memoria; equals compara el contenido. Para String siempre se usa equals.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "code": "String s1 = new String(\"hola\");\nString s2 = new String(\"hola\");",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-088",
+      "type": "choice",
+      "module": "M2",
+      "topic": "ArrayList",
+      "question": "¿Qué ventaja tiene ArrayList<Incidente> frente a un arreglo Incidente[]?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Su tamaño crece dinámicamente y trae métodos como add, remove, get y size."
+        },
+        {
+          "key": "B",
+          "text": "Siempre es más rápido que un arreglo para acceder a un elemento por índice."
+        },
+        {
+          "key": "C",
+          "text": "Puede guardar tipos primitivos como int directamente, sin usar Integer."
+        },
+        {
+          "key": "D",
+          "text": "No necesita indicar el tipo de los elementos que va a contener."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El arreglo tiene tamaño fijo; el ArrayList se redimensiona solo. Con genéricos se indica el tipo y para primitivos se usan wrappers (Integer).",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-089",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Excepciones",
+      "question": "¿Qué bloque se ejecuta siempre, haya o no excepción en el try?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "finally."
+        },
+        {
+          "key": "B",
+          "text": "catch."
+        },
+        {
+          "key": "C",
+          "text": "throw."
+        },
+        {
+          "key": "D",
+          "text": "throws."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "catch solo se ejecuta si hay una excepción de ese tipo; throw la lanza; throws la declara en la firma; finally corre siempre.",
+      "sourceFile": "Java (reglas del lenguaje) — complemento de las lecturas de POO",
+      "sourceLine": "",
+      "area": "T3 · Java: abstracta, herencia, interfaz"
+    },
+    {
+      "id": "efip-090",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Pilas y colas",
+      "question": "¿Qué política sigue una COLA y cuál una PILA?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cola: FIFO. Pila: LIFO."
+        },
+        {
+          "key": "B",
+          "text": "Cola: LIFO. Pila: FIFO."
+        },
+        {
+          "key": "C",
+          "text": "Ambas: FIFO."
+        },
+        {
+          "key": "D",
+          "text": "Ambas: LIFO."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Error frecuente en apuntes que circulan: invertirlas. Cola = turnos por orden de llegada; pila = deshacer, llamadas a funciones.",
+      "sourceFile": "Estructuras de datos (Taller de Algoritmos y Estructuras de Datos I)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-091",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Pilas y colas",
+      "question": "Los incidentes deben atenderse en el orden en que llegaron. ¿Qué estructura conviene?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Una cola (FIFO)."
+        },
+        {
+          "key": "B",
+          "text": "Una pila (LIFO)."
+        },
+        {
+          "key": "C",
+          "text": "Un árbol binario de búsqueda."
+        },
+        {
+          "key": "D",
+          "text": "Una tabla hash sin orden."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "FIFO garantiza que no se saltee ningún incidente antiguo: se inserta al final y se atiende desde el frente.",
+      "sourceFile": "Estructuras de datos (Taller de Algoritmos y Estructuras de Datos I)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-092",
+      "type": "choice",
+      "module": "M2",
+      "topic": "Pilas y colas",
+      "question": "Se apilan A, B y C (push) y después se hace pop dos veces. ¿Qué elemento queda en la pila?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A."
+        },
+        {
+          "key": "B",
+          "text": "C."
+        },
+        {
+          "key": "C",
+          "text": "B."
+        },
+        {
+          "key": "D",
+          "text": "La pila queda vacía."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "LIFO: el primer pop saca C y el segundo saca B. Queda A.",
+      "sourceFile": "Estructuras de datos (Taller de Algoritmos y Estructuras de Datos I)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-093",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Modelo relacional",
+      "question": "En el modelo relacional, ¿cómo se llaman formalmente la tabla, la fila y la columna?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Relación, tupla y atributo."
+        },
+        {
+          "key": "B",
+          "text": "Entidad, registro y campo."
+        },
+        {
+          "key": "C",
+          "text": "Esquema, instancia y dominio."
+        },
+        {
+          "key": "D",
+          "text": "Archivo, línea y dato."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La relación es la estructura de filas (tuplas) y columnas (atributos); en la práctica se le dice tabla.",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-094",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Modelo relacional",
+      "question": "¿Qué es el GRADO de una relación y qué es su CARDINALIDAD?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Grado = cantidad de columnas; cardinalidad = cantidad de filas."
+        },
+        {
+          "key": "B",
+          "text": "Grado = cantidad de filas; cardinalidad = cantidad de columnas."
+        },
+        {
+          "key": "C",
+          "text": "Grado = cantidad de claves; cardinalidad = cantidad de tablas."
+        },
+        {
+          "key": "D",
+          "text": "Grado = cantidad de tablas; cardinalidad = cantidad de claves."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En la relación 'estudiantes' de la lectura: grado 7 (columnas) y cardinalidad 2 (filas).",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-095",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Modelo relacional",
+      "question": "¿Qué es el DOMINIO de un atributo?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Los valores posibles que puede tomar."
+        },
+        {
+          "key": "B",
+          "text": "La tabla a la que pertenece."
+        },
+        {
+          "key": "C",
+          "text": "Su valor actual en una fila."
+        },
+        {
+          "key": "D",
+          "text": "La clave primaria de su tabla de origen."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Por ejemplo, legajo: enteros positivos sin el cero.",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-096",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Modelo relacional",
+      "question": "En una relación, ¿pueden existir dos tuplas idénticas?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "No: las tuplas no se repiten; la PK garantiza la unicidad."
+        },
+        {
+          "key": "B",
+          "text": "Sí, siempre que tengan distinto número de fila interno."
+        },
+        {
+          "key": "C",
+          "text": "Sí, si la tabla no tiene índices ni restricciones."
+        },
+        {
+          "key": "D",
+          "text": "Solo si se insertaron en transacciones distintas."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las tuplas no se repiten dentro de la misma relación. La PK garantiza esa unicidad en la implementación.",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-097",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Claves",
+      "question": "¿Qué es una clave primaria (PK)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Atributos que identifican cada fila de forma única y no admiten NULL."
+        },
+        {
+          "key": "B",
+          "text": "Un atributo que referencia a la clave primaria de otra tabla."
+        },
+        {
+          "key": "C",
+          "text": "Cualquier atributo que se usa con frecuencia en las condiciones WHERE."
+        },
+        {
+          "key": "D",
+          "text": "Un índice que ordena la tabla alfabéticamente por nombre."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "PK = unicidad + no nulo. La que referencia a otra tabla es la clave foránea.",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-098",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Claves",
+      "question": "¿Qué es una clave foránea (FK)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Un atributo que referencia a la PK de otra tabla (integridad referencial)."
+        },
+        {
+          "key": "B",
+          "text": "El atributo que identifica de forma única cada fila de su propia tabla."
+        },
+        {
+          "key": "C",
+          "text": "Un atributo calculado a partir de otros atributos de la misma tabla."
+        },
+        {
+          "key": "D",
+          "text": "Una clave que solo existe en el DER y no se implementa en las tablas."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La FK solo puede tomar valores que existan en la PK referenciada (o NULL, si se permite).",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-099",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Claves",
+      "question": "En una relación 1:N entre Estado e Incidente (un estado tiene muchos incidentes), ¿dónde va la FK?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "En Incidente (el lado 'muchos')."
+        },
+        {
+          "key": "B",
+          "text": "En Estado (el lado 'uno')."
+        },
+        {
+          "key": "C",
+          "text": "En una tabla intermedia obligatoria."
+        },
+        {
+          "key": "D",
+          "text": "En ambas tablas, una apuntando a la otra."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura: la FK siempre va del lado del 'mucho' (del tridente o pata de gallo).",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-100",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "Alumno y Materia tienen una relación N:M (un alumno cursa muchas materias y una materia tiene muchos alumnos). ¿Cómo se pasa a tablas?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Con una tabla intermedia con FK a Alumno y a Materia."
+        },
+        {
+          "key": "B",
+          "text": "Agregando id_materia como FK en la tabla Alumno."
+        },
+        {
+          "key": "C",
+          "text": "Agregando id_alumno como FK en la tabla Materia."
+        },
+        {
+          "key": "D",
+          "text": "Uniendo Alumno y Materia en una sola tabla con todos los atributos."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "N:M no se resuelve con una FK suelta: necesita una tabla asociativa, que además puede tener atributos propios (fecha, nota).",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-101",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "En la notación de Chen del DER, ¿qué representan el rectángulo, la elipse y el rombo?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Entidad, atributo y relación."
+        },
+        {
+          "key": "B",
+          "text": "Tabla, clave y vista."
+        },
+        {
+          "key": "C",
+          "text": "Relación, entidad y atributo."
+        },
+        {
+          "key": "D",
+          "text": "Clase, método y asociación."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Además: elipse doble = atributo multivaluado, elipse discontinua = derivado, rectángulo doble = entidad débil.",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-102",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "¿Qué es una entidad DÉBIL?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Una que no tiene clave primaria propia y depende de una entidad identificadora."
+        },
+        {
+          "key": "B",
+          "text": "Una entidad con pocos registros cargados en comparación con las demás entidades del modelo."
+        },
+        {
+          "key": "C",
+          "text": "Una entidad que no participa en ninguna relación del diagrama."
+        },
+        {
+          "key": "D",
+          "text": "Una entidad cuyos atributos admiten valores NULL en su mayoría."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Ejemplo de la lectura: Pago depende de Préstamo; su PK es {numero_prestamo, numero_pago}.",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-103",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "En un DER, el atributo 'edad' se calcula a partir de la fecha de nacimiento. ¿Qué tipo de atributo es?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Derivado (elipse discontinua)."
+        },
+        {
+          "key": "B",
+          "text": "Multivaluado (elipse doble)."
+        },
+        {
+          "key": "C",
+          "text": "Compuesto."
+        },
+        {
+          "key": "D",
+          "text": "Clave (subrayado)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Derivado = se calcula; multivaluado = varios valores (teléfonos); compuesto = tiene partes (dirección: calle, ciudad).",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-104",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "En la notación pata de gallo (crow's foot), ¿qué indica el tridente en un extremo de la relación?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Que de ese lado participan 'muchos'."
+        },
+        {
+          "key": "B",
+          "text": "Que ese lado es la clave primaria."
+        },
+        {
+          "key": "C",
+          "text": "Que la relación es opcional en ambos lados."
+        },
+        {
+          "key": "D",
+          "text": "Que la entidad es débil."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El tridente marca el lado N; ahí va la FK al pasar a tablas.",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-105",
+      "type": "choice",
+      "module": "M3",
+      "topic": "DER",
+      "question": "Una cardinalidad 0..* en el segmento de Cliente a Préstamo indica que...",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Un cliente puede tener ninguno o varios préstamos."
+        },
+        {
+          "key": "B",
+          "text": "Un cliente tiene exactamente un préstamo."
+        },
+        {
+          "key": "C",
+          "text": "Un préstamo puede tener varios clientes a la vez."
+        },
+        {
+          "key": "D",
+          "text": "Un cliente debe tener al menos un préstamo activo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "mín..máx: mínimo 0 = participación parcial; máximo * = sin límite.",
+      "sourceFile": "BD I · M2 Lectura 4 (Diagrama entidad-relación)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-106",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Diseño de datos",
+      "question": "El caso pide 'registrar quién resolvió cada incidente y cuándo'. ¿Qué cambio en las tablas es el más adecuado?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Agregar a Incidente una FK id_tecnico hacia Tecnico y una columna fecha_resolucion."
+        },
+        {
+          "key": "B",
+          "text": "Agregar a Tecnico una columna con la lista de incidentes resueltos separados por coma."
+        },
+        {
+          "key": "C",
+          "text": "Crear una tabla nueva por cada técnico."
+        },
+        {
+          "key": "D",
+          "text": "Guardar el nombre del técnico como texto en cada incidente y en Tecnico."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Un incidente lo resuelve un técnico (N:1): FK en Incidente. Las listas dentro de una columna y los datos duplicados rompen el modelo relacional.",
+      "sourceFile": "BD I · M2 Lectura 1 (Análisis y diseño de un modelo de datos relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-107",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Diseño de datos",
+      "question": "¿Qué problema tiene guardar en la tabla Cliente una columna 'telefonos' con '351111, 351222, 351333'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Rompe la 1FN (atributo no atómico): los teléfonos van en otra tabla con FK."
+        },
+        {
+          "key": "B",
+          "text": "Ninguno: es la forma recomendada de guardar varios teléfonos por cliente."
+        },
+        {
+          "key": "C",
+          "text": "Solo ocupa más espacio en disco, pero respeta la primera forma normal."
+        },
+        {
+          "key": "D",
+          "text": "Rompe la 2FN porque la tabla Cliente no tiene una clave compuesta."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cada dato debe ser atómico (la mínima unidad indivisible). Los valores repetidos van en otra tabla relacionada.",
+      "sourceFile": "BD I · M2 Lectura 1 (Análisis y diseño de un modelo de datos relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-108",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL SELECT",
+      "question": "¿Cuál es el orden correcto de las cláusulas de una consulta SELECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY …"
+        },
+        {
+          "key": "B",
+          "text": "SELECT … WHERE … FROM … ORDER BY … GROUP BY … HAVING …"
+        },
+        {
+          "key": "C",
+          "text": "FROM … SELECT … GROUP BY … WHERE … HAVING …"
+        },
+        {
+          "key": "D",
+          "text": "SELECT … FROM … HAVING … WHERE … ORDER BY …"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es la sintaxis de la lectura. Las cláusulas obligatorias son SELECT y FROM.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-109",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL SELECT",
+      "question": "¿Qué diferencia hay entre WHERE y HAVING?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "WHERE filtra filas antes de agrupar; HAVING filtra grupos."
+        },
+        {
+          "key": "B",
+          "text": "Son equivalentes y siempre pueden intercambiarse sin cambiar el resultado."
+        },
+        {
+          "key": "C",
+          "text": "HAVING filtra filas y WHERE filtra columnas."
+        },
+        {
+          "key": "D",
+          "text": "WHERE se usa con JOIN y HAVING sin JOIN."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La lectura: el valor de una función de grupo se conoce después del WHERE; por eso se filtra en HAVING.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-110",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL SELECT",
+      "question": "¿Qué devuelve esta consulta?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Cuántos incidentes tiene cada estado, solo si son más de 5."
+        },
+        {
+          "key": "B",
+          "text": "Los primeros 5 incidentes de cada uno de los estados."
+        },
+        {
+          "key": "C",
+          "text": "Los estados que tienen exactamente 5 incidentes."
+        },
+        {
+          "key": "D",
+          "text": "Un error, porque COUNT(*) no puede usarse dentro de HAVING."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "GROUP BY arma un grupo por estado; COUNT(*) cuenta filas por grupo; HAVING filtra los grupos con más de 5.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "code": "SELECT id_estado, COUNT(*) AS cantidad\nFROM incidente\nGROUP BY id_estado\nHAVING COUNT(*) > 5;",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-111",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL JOIN",
+      "question": "¿Qué consulta lista cada incidente con el nombre de su estado?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "SELECT i.id, e.nombre FROM incidente i JOIN estado e ON i.id_estado = e.id;"
+        },
+        {
+          "key": "B",
+          "text": "SELECT i.id, e.nombre FROM incidente i, estado e;"
+        },
+        {
+          "key": "C",
+          "text": "SELECT i.id, e.nombre FROM incidente i JOIN estado e ON i.id = e.id ORDER BY 1;"
+        },
+        {
+          "key": "D",
+          "text": "SELECT id, nombre FROM incidente WHERE estado = nombre;"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El JOIN se hace por FK = PK. Sin condición (FROM a, b) sale el producto cartesiano; uniendo por id = id se mezclan claves que no tienen relación.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-112",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL JOIN",
+      "question": "¿Qué diferencia hay entre INNER JOIN y LEFT JOIN?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "INNER trae solo coincidencias; LEFT trae todas las filas de la izquierda."
+        },
+        {
+          "key": "B",
+          "text": "INNER trae todas las filas de ambas tablas; LEFT solo las coincidentes."
+        },
+        {
+          "key": "C",
+          "text": "Son iguales: LEFT es solo una forma abreviada de escribir INNER."
+        },
+        {
+          "key": "D",
+          "text": "LEFT ordena el resultado según las filas de la tabla izquierda."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Ejemplo: técnicos con sus incidentes; con LEFT JOIN aparecen también los técnicos sin incidentes asignados.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-113",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL SELECT",
+      "question": "¿Qué hace ORDER BY fecha DESC?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Ordena de la fecha más reciente a la más antigua."
+        },
+        {
+          "key": "B",
+          "text": "Filtra las filas con fecha nula."
+        },
+        {
+          "key": "C",
+          "text": "Agrupa las filas por fecha."
+        },
+        {
+          "key": "D",
+          "text": "Ordena de la fecha más antigua a la más reciente."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "ASC es ascendente (por defecto) y DESC descendente.",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-114",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL SELECT",
+      "question": "¿Qué consulta trae los incidentes con severidad 'Crítica' registrados en 2026?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "SELECT * FROM incidente WHERE severidad = 'Crítica' AND YEAR(fecha) = 2026;"
+        },
+        {
+          "key": "B",
+          "text": "SELECT * FROM incidente WHERE severidad = 'Crítica' OR YEAR(fecha) = 2026;"
+        },
+        {
+          "key": "C",
+          "text": "SELECT * FROM incidente HAVING severidad = 'Crítica' AND YEAR(fecha) = 2026;"
+        },
+        {
+          "key": "D",
+          "text": "SELECT * FROM incidente GROUP BY severidad = 'Crítica', YEAR(fecha) = 2026;"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las dos condiciones se tienen que cumplir: AND. Para filtrar filas se usa WHERE (HAVING es para grupos).",
+      "sourceFile": "BD I · M3 Lectura 1 (El lenguaje SQL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-115",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL DDL",
+      "question": "¿A qué sublenguaje de SQL pertenecen CREATE, ALTER y DROP?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "DDL (lenguaje de definición de datos)."
+        },
+        {
+          "key": "B",
+          "text": "DML (lenguaje de manipulación de datos)."
+        },
+        {
+          "key": "C",
+          "text": "DCL (lenguaje de control de datos)."
+        },
+        {
+          "key": "D",
+          "text": "TCL (control de transacciones)."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "DDL define estructuras; DML manipula datos (INSERT, UPDATE, DELETE, SELECT); DCL maneja permisos (GRANT, REVOKE).",
+      "sourceFile": "BD I · M3 Lectura 3 (Sentencias DDL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-116",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL DML",
+      "question": "¿Qué pasa si se ejecuta UPDATE incidente SET id_estado = 3; sin WHERE?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Se actualizan todas las filas de la tabla."
+        },
+        {
+          "key": "B",
+          "text": "No se actualiza ninguna fila."
+        },
+        {
+          "key": "C",
+          "text": "Da error de sintaxis por falta de WHERE."
+        },
+        {
+          "key": "D",
+          "text": "Se actualiza solo la primera fila de la tabla."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Sin WHERE, UPDATE y DELETE afectan a toda la tabla: siempre hay que filtrar.",
+      "sourceFile": "BD I · M3 Lectura 2 (Sentencias DML)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-117",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL DDL",
+      "question": "¿Cuál es la definición correcta de la tabla incidente con su PK y la FK hacia estado?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "CREATE TABLE incidente (id INT PRIMARY KEY, id_estado INT, FOREIGN KEY (id_estado) REFERENCES estado(id));"
+        },
+        {
+          "key": "B",
+          "text": "CREATE TABLE incidente (id INT, descripcion VARCHAR(200), id_estado INT PRIMARY KEY REFERENCES estado(id));"
+        },
+        {
+          "key": "C",
+          "text": "CREATE TABLE incidente (id INT FOREIGN KEY, descripcion VARCHAR(200), id_estado INT PRIMARY KEY (estado));"
+        },
+        {
+          "key": "D",
+          "text": "CREATE TABLE incidente (id INT PRIMARY KEY, descripcion VARCHAR(200), FOREIGN KEY estado(id) REFERENCES id);"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La PK es id; la FK es la columna id_estado y REFERENCES apunta a la PK de estado.",
+      "sourceFile": "BD I · M3 Lectura 3 (Sentencias DDL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-118",
+      "type": "choice",
+      "module": "M3",
+      "topic": "SQL DDL",
+      "question": "Hay que agregar la columna fecha_resolucion a una tabla que ya existe. ¿Qué sentencia corresponde?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "ALTER TABLE incidente ADD fecha_resolucion DATE;"
+        },
+        {
+          "key": "B",
+          "text": "UPDATE incidente ADD fecha_resolucion DATE;"
+        },
+        {
+          "key": "C",
+          "text": "INSERT INTO incidente (fecha_resolucion DATE);"
+        },
+        {
+          "key": "D",
+          "text": "CREATE TABLE incidente ADD fecha_resolucion DATE;"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cambiar la estructura es DDL (ALTER TABLE); UPDATE e INSERT trabajan sobre los datos.",
+      "sourceFile": "BD I · M3 Lectura 3 (Sentencias DDL)",
+      "sourceLine": "",
+      "area": "T6 · SQL"
+    },
+    {
+      "id": "efip-119",
+      "type": "choice",
+      "module": "M3",
+      "topic": "Integridad referencial",
+      "question": "La tabla incidente tiene una FK a estado. ¿Qué pasa si se inserta un incidente con id_estado = 99 y ese estado no existe?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Se rechaza el INSERT (integridad referencial)."
+        },
+        {
+          "key": "B",
+          "text": "Se inserta y se crea automáticamente el estado 99."
+        },
+        {
+          "key": "C",
+          "text": "Se inserta con id_estado en NULL."
+        },
+        {
+          "key": "D",
+          "text": "Se inserta y el error aparece recién al consultar."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La FK obliga a que el valor exista en la PK referenciada.",
+      "sourceFile": "BD I · M1 Lectura 3 (Componentes del modelo relacional)",
+      "sourceLine": "",
+      "area": "T5 · Modelo relacional y DER"
+    },
+    {
+      "id": "efip-120",
+      "type": "choice",
+      "module": "M4",
+      "topic": "Modelo OSI",
+      "question": "¿Cuántas capas tiene el modelo OSI y cuántas el modelo TCP/IP (como se lo suele presentar)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "OSI tiene 7 capas y TCP/IP, 4."
+        },
+        {
+          "key": "B",
+          "text": "OSI tiene 4 capas y TCP/IP, 7."
+        },
+        {
+          "key": "C",
+          "text": "Ambos tienen 7 capas."
+        },
+        {
+          "key": "D",
+          "text": "OSI tiene 5 capas y TCP/IP, 3."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "OSI: física, enlace, red, transporte, sesión, presentación y aplicación. TCP/IP: acceso a red, internet, transporte y aplicación.",
+      "sourceFile": "Comunicaciones · Guía conceptual (Stallings / Tanenbaum)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-121",
+      "type": "choice",
+      "module": "M4",
+      "topic": "Modelo OSI",
+      "question": "¿En qué capa del modelo OSI trabajan el enrutamiento y el direccionamiento IP?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Capa 3, red."
+        },
+        {
+          "key": "B",
+          "text": "Capa 2, enlace de datos."
+        },
+        {
+          "key": "C",
+          "text": "Capa 4, transporte."
+        },
+        {
+          "key": "D",
+          "text": "Capa 7, aplicación."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Enlace (2) maneja tramas y direcciones MAC; red (3), paquetes y rutas; transporte (4), TCP/UDP.",
+      "sourceFile": "Comunicaciones · Guía conceptual (Stallings / Tanenbaum)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-122",
+      "type": "choice",
+      "module": "M4",
+      "topic": "Transporte",
+      "question": "¿Qué diferencia principal hay entre TCP y UDP?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "TCP es orientado a conexión y confiable; UDP no garantiza la entrega."
+        },
+        {
+          "key": "B",
+          "text": "UDP es orientado a conexión y TCP no establece conexión previa con el destino."
+        },
+        {
+          "key": "C",
+          "text": "Ambos garantizan la entrega de los datos en orden."
+        },
+        {
+          "key": "D",
+          "text": "TCP trabaja en la capa de red y UDP en la de enlace."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "TCP sirve para datos que no pueden perderse (web, BD); UDP, para tiempo real (voz, video, DNS).",
+      "sourceFile": "Comunicaciones · Guía conceptual (Stallings / Tanenbaum)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-123",
+      "type": "choice",
+      "module": "M4",
+      "topic": "Redes",
+      "question": "¿Qué diferencia hay entre una LAN y una WAN?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La LAN cubre un área local; la WAN une redes a gran distancia."
+        },
+        {
+          "key": "B",
+          "text": "La LAN es inalámbrica y la WAN es siempre cableada, con fibra óptica."
+        },
+        {
+          "key": "C",
+          "text": "La WAN es más rápida porque usa menos dispositivos."
+        },
+        {
+          "key": "D",
+          "text": "Son lo mismo: solo cambia el fabricante del equipo."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La LAN es de alcance limitado y alta velocidad; la WAN une sedes o ciudades (por ejemplo, a través de un proveedor o MPLS).",
+      "sourceFile": "Comunicaciones · Guía conceptual (Stallings / Tanenbaum)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    },
+    {
+      "id": "efip-124",
+      "type": "choice",
+      "module": "M4",
+      "topic": "Dispositivos",
+      "question": "¿Qué dispositivo interconecta redes distintas y decide la ruta de los paquetes?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El router."
+        },
+        {
+          "key": "B",
+          "text": "El switch."
+        },
+        {
+          "key": "C",
+          "text": "El repetidor."
+        },
+        {
+          "key": "D",
+          "text": "El hub."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El switch trabaja en capa 2 dentro de una LAN; el router trabaja en capa 3 y separa dominios de difusión.",
+      "sourceFile": "Comunicaciones · Guía conceptual (Stallings / Tanenbaum)",
+      "sourceLine": "",
+      "area": "T8 · Comunicaciones y estructuras de datos"
+    }
+  ]
+}

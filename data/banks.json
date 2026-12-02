@@ -2,10 +2,11 @@
   "banks": [
     {
       "id": "efip1-integrador",
-      "title": "EFIP I – Integrador",
+      "title": "EFIP I – Casos prácticos",
       "subject": "EFIP I",
-      "exam": "Simulador EFIP I (conceptos)",
-      "description": "20 preguntas al azar de los 4 módulos del EFIP I: PUD, RF/RNF y casos de uso (include/extend), diagrama de clases, POO en Java (abstracta, interfaz, polimorfismo, con código), modelo relacional, DER, SQL y lo básico de Comunicaciones.",
+      "exam": "Simulador EFIP I (casos)",
+      "description": "20 ejercicios al azar sobre casos inventados, como las consignas del EFIP I: RF/RNF, include/extend, diagrama de clases, POO en Java con código, DER en pata de gallo, SQL y diseño para el oral.",
+      "config": { "size": 20, "mix": { "simple": [16, 17], "trueFalse": [1, 2] } },
       "file": "data/banks/efip1-integrador.json"
     },
     {

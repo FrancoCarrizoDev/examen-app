@@ -41,7 +41,7 @@ La primera vez el script crea el entorno, importa los bancos y registra el servi
 
 | Banco | Origen |
 | --- | --- |
-| `efip1-integrador` | Lecturas del SAM de las materias del EFIP I (A&D, POO, BD I, Comunicaciones) + recopilación del grupo; fuente en `facu/EFIP1/efip-quiz/scripts/`. 124 preguntas, varias con código Java/SQL (campo `code`). |
+| `efip1-integrador` | Escenarios inventados al estilo de las consignas del EFIP I (RF/RNF, casos de uso, clases, POO en Java, DER, SQL, oral); fuente en `facu/EFIP1/efip-quiz/scripts/` (`--check` compila el Java y corre el SQL). 129 preguntas. |
 | `ingenieria-software-parcial2` | Microsoft Forms curados con `scripts/ingenieria_software/` y `knowledge/ingenieria_software/`. 175 preguntas (M3: 88, M4: 87). |
 | `auditoria-parcial2` | Lecturas M3 y M4 de Auditoría + preguntero de Studocu; fuente en `facu/auditoria_de_sistemas/parcial2-quiz/scripts/`. |
 | `bd2-parcial2` | Lecturas M3 y M4 de Bases de Datos II + 3 pregunteros de Studocu; fuente en `facu/base_de_datos_2/parcial2-quiz/scripts/`. 366 preguntas (M3: 184, M4: 182). |

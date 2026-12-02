@@ -6,5 +6,6 @@
   "T4 · Polimorfismo": ["Polimorfismo", "Recorrer una lista"],
   "T5 · Modelo relacional y DER": ["Conceptos", "PK y FK", "DER pata de gallo", "Agregar campos"],
   "T6 · SQL": ["SELECT y WHERE", "INNER JOIN"],
-  "T7 · Diseño (oral)": ["Diseño (oral)"]
+  "T7 · Diseño (oral)": ["Diseño (oral)"],
+  "T8 · Diagrama de red": ["Diagrama de red"]
 }

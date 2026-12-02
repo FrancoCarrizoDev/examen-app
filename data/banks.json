@@ -5,7 +5,7 @@
       "title": "EFIP I – Casos prácticos",
       "subject": "EFIP I",
       "exam": "Simulador EFIP I (casos)",
-      "description": "20 ejercicios al azar sobre casos inventados, como las consignas del EFIP I: RF/RNF, include/extend, diagrama de clases, POO en Java con código, DER en pata de gallo, SQL y diseño para el oral.",
+      "description": "20 ejercicios al azar sobre casos inventados, como las consignas del EFIP I: RF/RNF, include/extend, diagrama de clases, POO en Java con código, DER en pata de gallo, SQL, diseño para el oral y algo de diagrama de red.",
       "config": { "size": 20, "mix": { "simple": [16, 17], "trueFalse": [1, 2] } },
       "file": "data/banks/efip1-integrador.json"
     },

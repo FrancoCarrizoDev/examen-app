@@ -1,16 +1,16 @@
 {
   "version": 1,
   "description": "Escenarios inventados con consignas al estilo EFIP I.",
-  "totalQuestions": 129,
+  "totalQuestions": 137,
   "stats": {
     "byModule": {
-      "M1": 48,
+      "M1": 56,
       "M2": 43,
       "M3": 38
     },
     "byType": {
-      "choice": 103,
-      "multiple": 12,
+      "choice": 110,
+      "multiple": 13,
       "true-false": 14
     }
   },
@@ -3947,6 +3947,259 @@
       "sourceFile": "Para repasar: Base de Datos M3L1 (SELECT)",
       "sourceLine": "",
       "area": "T6 · SQL"
+    },
+    {
+      "id": "caso-130",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "HOTEL. ¿Qué función cumple el firewall en este diagrama?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Filtra el tráfico entre Internet y la red interna según reglas."
+        },
+        {
+          "key": "B",
+          "text": "Conecta entre sí las PC y los servidores de la red interna."
+        },
+        {
+          "key": "C",
+          "text": "Guarda las reservas y responde las consultas SQL del sistema."
+        },
+        {
+          "key": "D",
+          "text": "Da señal Wi-Fi a los huéspedes en todas las habitaciones."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El switch conecta los equipos de la LAN, el servidor de base de datos guarda los datos y el access point da Wi-Fi.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "code": "Internet\n   |\n[Router]\n   |\n[Firewall]\n   |\n[Switch] ---- [Servidor de aplicaciones]\n   |  |\n   |  +------ [Servidor de base de datos]\n   |\n   +--------- [PC recepción 1] [PC recepción 2]",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-131",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "HOTEL. ¿Qué diferencia hay entre el router y el switch?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "El router une redes distintas; el switch conecta equipos de una misma LAN."
+        },
+        {
+          "key": "B",
+          "text": "El router conecta equipos de una misma LAN; el switch une redes distintas."
+        },
+        {
+          "key": "C",
+          "text": "El router bloquea ataques; el switch guarda los datos de la red interna."
+        },
+        {
+          "key": "D",
+          "text": "Ninguna: son dos nombres para el mismo equipo de conexión a Internet."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acá el router une la LAN del hotel con Internet.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "code": "Internet\n   |\n[Router]\n   |\n[Firewall]\n   |\n[Switch] ---- [Servidor de aplicaciones]\n   |  |\n   |  +------ [Servidor de base de datos]\n   |\n   +--------- [PC recepción 1] [PC recepción 2]",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-132",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "HOTEL. Se agrega una PC para el gerente. ¿Dónde la conectás?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Al switch, como las demás PC"
+        },
+        {
+          "key": "B",
+          "text": "Directo a Internet, antes del router"
+        },
+        {
+          "key": "C",
+          "text": "Al servidor de base de datos"
+        },
+        {
+          "key": "D",
+          "text": "Entre el router y el firewall"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es un puesto más de la LAN y queda protegido detrás del firewall.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "code": "Internet\n   |\n[Router]\n   |\n[Firewall]\n   |\n[Switch] ---- [Servidor de aplicaciones]\n   |  |\n   |  +------ [Servidor de base de datos]\n   |\n   +--------- [PC recepción 1] [PC recepción 2]",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-133",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "HOTEL. Se agregan tablets para las mucamas, que se mueven por los pisos. ¿Qué equipo sumás al diagrama?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Un access point conectado al switch"
+        },
+        {
+          "key": "B",
+          "text": "Un firewall en cada tablet"
+        },
+        {
+          "key": "C",
+          "text": "Un segundo servidor de base de datos"
+        },
+        {
+          "key": "D",
+          "text": "Un router entre el switch y la base de datos"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El access point permite que los equipos inalámbricos entren a la LAN.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "code": "Internet\n   |\n[Router]\n   |\n[Firewall]\n   |\n[Switch] ---- [Servidor de aplicaciones]\n   |  |\n   |  +------ [Servidor de base de datos]\n   |\n   +--------- [PC recepción 1] [PC recepción 2]",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-134",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "CINE. Los clientes compran desde una app en su celular. ¿Por dónde pasa el pedido?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Celular → Internet → router → firewall → servidor de aplicaciones → base de datos"
+        },
+        {
+          "key": "B",
+          "text": "Celular → base de datos → Internet → servidor de aplicaciones"
+        },
+        {
+          "key": "C",
+          "text": "Celular → switch → Internet → base de datos → firewall"
+        },
+        {
+          "key": "D",
+          "text": "Celular → Internet → base de datos, sin pasar por otro equipo"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El celular nunca habla directo con la base: lo hace el servidor de aplicaciones.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "code": "[Celular] -- Internet -- [Router] -- [Firewall] -- [Switch] -- [Servidor de aplicaciones]\n                                                      |\n                                                      +------ [Servidor de base de datos]",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-135",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "FARMACIA. ¿Por qué la base de datos no debe quedar accesible directamente desde Internet?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Por seguridad: solo el servidor de aplicaciones debe consultarla."
+        },
+        {
+          "key": "B",
+          "text": "Por portabilidad: las bases de datos no funcionan con Internet."
+        },
+        {
+          "key": "C",
+          "text": "Por usabilidad: los clientes no saben escribir consultas SQL."
+        },
+        {
+          "key": "D",
+          "text": "Por costo: cada conexión desde Internet exige otro router."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Va detrás del firewall y se accede solo desde la aplicación. Se conecta con un RNF de seguridad.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-136",
+      "type": "choice",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "VIVERO. Se abre una sucursal en otra ciudad que debe usar el mismo sistema. ¿Qué agregás?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "La LAN de la sucursal, con su router, unida a la central por VPN"
+        },
+        {
+          "key": "B",
+          "text": "Un cable de red directo desde el switch central hasta la sucursal"
+        },
+        {
+          "key": "C",
+          "text": "Un access point en la central, para que la señal llegue a la sucursal"
+        },
+        {
+          "key": "D",
+          "text": "Solo PC nuevas en la sucursal, sin ningún equipo de conexión"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cada sede es una LAN. Se unen a distancia (WAN), y la VPN cifra el tráfico que viaja por Internet.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "area": "T8 · Diagrama de red"
+    },
+    {
+      "id": "caso-137",
+      "type": "multiple",
+      "module": "M1",
+      "topic": "Diagrama de red",
+      "question": "ESTACIONAMIENTO. Se agregan sensores que avisan si una cochera está libre. ¿Qué mostrarías en el diagrama de red? (2 correctas)",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Los sensores conectados a la LAN mediante un gateway o access point"
+        },
+        {
+          "key": "B",
+          "text": "El camino desde los sensores hasta el servidor de aplicaciones"
+        },
+        {
+          "key": "C",
+          "text": "La clase Sensor con sus atributos y métodos"
+        },
+        {
+          "key": "D",
+          "text": "La tabla sensor con su PK y su FK"
+        },
+        {
+          "key": "E",
+          "text": "Los sensores conectados directo a la base de datos"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El diagrama de red muestra equipos y conexiones. Las clases y las tablas van en sus propios diagramas.",
+      "sourceFile": "Para repasar: Comunicaciones, guía conceptual (dispositivos y LAN/WAN)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "T8 · Diagrama de red"
     }
   ],
   "config": {

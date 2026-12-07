@@ -46,7 +46,7 @@ La primera vez el script crea el entorno, importa los bancos y registra el servi
 | `auditoria-parcial2` | Lecturas M3 y M4 de Auditoría + preguntero de Studocu; fuente en `facu/auditoria_de_sistemas/parcial2-quiz/scripts/`. |
 | `bd2-parcial2` | Lecturas M3 y M4 de Bases de Datos II + 3 pregunteros de Studocu; fuente en `facu/base_de_datos_2/parcial2-quiz/scripts/`. 366 preguntas (M3: 184, M4: 182). |
 | `soa-parcial2` | Lecturas de SOA; fuente en `facu/sistemas_operativos_avanzados/parcial2-quiz/scripts/`. |
-| `ingles-final` | 5 pregunteros de Studocu del final de Inglés (Siglo 21); fuente en `facu/ingles/examen-app-banco/build_bank.py`. 422 preguntas en 7 módulos (U1–U5, VO vocabulario, RC reading). Examen de 50 con pesos por módulo. |
+| `ingles-final` | 6 pregunteros de Studocu del final de Inglés (Siglo 21); fuente en `facu/ingles/examen-app-banco/build_bank.py`. 434 preguntas en 7 módulos (U1–U5, VO vocabulario, RC reading). Examen de 50 con pesos por módulo. |
 
 ### Agregar una materia
 

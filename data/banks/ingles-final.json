@@ -1,20 +1,20 @@
 {
   "version": 1,
   "description": "Banco del final de Inglés (Siglo 21) armado con exámenes reales de Studocu: tiempos verbales, sustantivos y adjetivos, modales e infinitivos, cláusulas y condicionales, pasiva y reported speech, vocabulario y reading comprehension. Simple, múltiple (select N) y verdadero/falso.",
-  "totalQuestions": 422,
+  "totalQuestions": 434,
   "stats": {
     "byModule": {
-      "U1": 81,
+      "U1": 85,
       "U2": 58,
       "U3": 57,
-      "U4": 31,
-      "U5": 28,
-      "VO": 95,
-      "RC": 72
+      "U4": 32,
+      "U5": 29,
+      "VO": 99,
+      "RC": 74
     },
     "byType": {
-      "choice": 337,
-      "multiple": 66,
+      "choice": 346,
+      "multiple": 69,
       "true-false": 19
     }
   },
@@ -14485,6 +14485,430 @@
       ],
       "correctKey": "A",
       "justification": "Es soprano de ópera, con una voz increíble y famosa.",
+      "sourceFile": "Reading comprehension (exámenes reales Studocu)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "area": "Reading comprehension"
+    },
+    {
+      "id": "ing-423",
+      "type": "choice",
+      "module": "VO",
+      "topic": "Viajes y turismo",
+      "question": "Choose the right option for the blank. \"When people travel on vacation, they want to _____ at a nice, comfortable hotel.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "stay"
+        },
+        {
+          "key": "B",
+          "text": "spend"
+        },
+        {
+          "key": "C",
+          "text": "keep"
+        },
+        {
+          "key": "D",
+          "text": "visit"
+        },
+        {
+          "key": "E",
+          "text": "book"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Stay at a hotel' = alojarse en un hotel. 'Spend' y 'book' necesitan objeto (spend a night, book a room) y 'visit' no lleva 'at'.",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Vocabulario: trabajo, viajes y sociedad"
+    },
+    {
+      "id": "ing-424",
+      "type": "choice",
+      "module": "VO",
+      "topic": "Trabajo",
+      "question": "Choose the right option for the blank. \"Because John quit his job without giving notice, the rest of us have to work _____ this week to cover for his work.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "overtime"
+        },
+        {
+          "key": "B",
+          "text": "a shift"
+        },
+        {
+          "key": "C",
+          "text": "a raise"
+        },
+        {
+          "key": "D",
+          "text": "full-board"
+        },
+        {
+          "key": "E",
+          "text": "a resignation"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Work overtime' = hacer horas extra, que es lo que hay que hacer para cubrir el trabajo de John.",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Vocabulario: trabajo, viajes y sociedad"
+    },
+    {
+      "id": "ing-425",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present simple",
+      "question": "Which of the following options refer to the use of simple present tense?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Habits and repeated actions"
+        },
+        {
+          "key": "B",
+          "text": "Actions completed at a specific time in the past"
+        },
+        {
+          "key": "C",
+          "text": "Actions in progress at a moment in the past"
+        },
+        {
+          "key": "D",
+          "text": "Actions happening at the moment of speaking"
+        },
+        {
+          "key": "E",
+          "text": "Predictions without evidence"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El presente simple se usa para rutinas y acciones habituales. Las demás opciones describen el pasado simple, el pasado continuo, el presente continuo y el futuro con will.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Presente (be, simple, progressive)"
+    },
+    {
+      "id": "ing-426",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past progressive",
+      "question": "Read the following phrase and choose the best option to answer the question that follows: \"The man was running in the park when the storm started.\" QUESTION: What tenses are combined in this sentence?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "simple past vs past progressive"
+        },
+        {
+          "key": "B",
+          "text": "present progressive vs simple past"
+        },
+        {
+          "key": "C",
+          "text": "past perfect vs past progressive"
+        },
+        {
+          "key": "D",
+          "text": "simple present vs simple past"
+        },
+        {
+          "key": "E",
+          "text": "past progressive vs present perfect"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Was running' es past progressive (acción en curso) y 'started' es simple past (la acción que la interrumpe).",
+      "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Pasado (simple y progressive)"
+    },
+    {
+      "id": "ing-427",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech",
+      "question": "Which of the following options is the correct reported speech adverb for the word \"tomorrow\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "the day after"
+        },
+        {
+          "key": "B",
+          "text": "the day before"
+        },
+        {
+          "key": "C",
+          "text": "that day"
+        },
+        {
+          "key": "D",
+          "text": "now"
+        },
+        {
+          "key": "E",
+          "text": "the previous week"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En reported speech 'tomorrow' pasa a 'the day after' (o 'the next/following day'). 'The day before' es el cambio de 'yesterday' y 'that day' el de 'today'.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Reported speech y conectores"
+    },
+    {
+      "id": "ing-428",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Condicionales",
+      "question": "Read the mixed conditional sentence below and choose the option that best explains its use: \"If I were more diligent, I would've finished my degree at university.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "present condition – past result"
+        },
+        {
+          "key": "B",
+          "text": "past condition – present result"
+        },
+        {
+          "key": "C",
+          "text": "present condition – present result"
+        },
+        {
+          "key": "D",
+          "text": "past condition – past result"
+        },
+        {
+          "key": "E",
+          "text": "future condition – present result"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'If I were more diligent' es una condición presente (un rasgo general de la persona) y 'would've finished' es un resultado pasado. Ojo: es el mixto 'al revés' del típico 'If I had..., I would be...'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Condicionales"
+    },
+    {
+      "id": "ing-429",
+      "type": "multiple",
+      "module": "VO",
+      "topic": "Familia y personas",
+      "question": "Which THREE options below are appropriate words to talk about relationships?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "leave the nest"
+        },
+        {
+          "key": "B",
+          "text": "close connection"
+        },
+        {
+          "key": "C",
+          "text": "had it with"
+        },
+        {
+          "key": "D",
+          "text": "get a raise"
+        },
+        {
+          "key": "E",
+          "text": "go sightseeing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Leave the nest' (irse de la casa de los padres), 'close connection' (relación cercana) y 'had it with' (estar harto de alguien, cortar una relación) son del campo de las relaciones. 'Get a raise' es de trabajo y 'go sightseeing' de viajes.",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "area": "Vocabulario: vida diaria"
+    },
+    {
+      "id": "ing-430",
+      "type": "multiple",
+      "module": "VO",
+      "topic": "Expresiones cotidianas",
+      "question": "Which FOUR of the following options are great tips for solving everyday problems?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Establish short term goals"
+        },
+        {
+          "key": "B",
+          "text": "Focus on the problem itself"
+        },
+        {
+          "key": "C",
+          "text": "Be realistic"
+        },
+        {
+          "key": "D",
+          "text": "Have a variety of solutions"
+        },
+        {
+          "key": "E",
+          "text": "Save some money"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las cuatro son estrategias para resolver problemas. 'Save some money' (ahorrar) no es un consejo para resolver problemas cotidianos.",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Vocabulario: vida diaria"
+    },
+    {
+      "id": "ing-431",
+      "type": "choice",
+      "module": "RC",
+      "topic": "Lectura: comprensión de detalles",
+      "question": "Read the text and choose the best option to complete the blank below. \"Hurling is a very popular game in Ireland. If you are unfamiliar with it, it looks like there are no rules! But that's not the case; it is a very fast game and you need a lot of skill to play it properly, and if you take just a bit of time to learn the rules, you'll enjoy it much more. Hurling is played all over Ireland. There is a big competition every September called the All Ireland Final. Over 70,000 people go to the stadium to watch the match.\" Hurling is played _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "in all parts of Ireland"
+        },
+        {
+          "key": "B",
+          "text": "in one part of Ireland"
+        },
+        {
+          "key": "C",
+          "text": "only in September"
+        },
+        {
+          "key": "D",
+          "text": "without any rules"
+        },
+        {
+          "key": "E",
+          "text": "only by 70,000 people"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El texto dice 'Hurling is played all over Ireland'. Septiembre es solo la fecha de la final, y 'parece' que no tiene reglas, pero sí las tiene.",
+      "sourceFile": "Reading comprehension (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Reading comprehension"
+    },
+    {
+      "id": "ing-432",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present progressive",
+      "question": "Which of the options best answers the question that follows? \"Where are you working this year?\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I am working in a software company."
+        },
+        {
+          "key": "B",
+          "text": "I work in a software company yesterday."
+        },
+        {
+          "key": "C",
+          "text": "I'm worked in a software company."
+        },
+        {
+          "key": "D",
+          "text": "I was work in a software company."
+        },
+        {
+          "key": "E",
+          "text": "I am work in a software company."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La pregunta está en present progressive (temporal: 'this year'), así que se responde con am + verbo-ing.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Presente (be, simple, progressive)"
+    },
+    {
+      "id": "ing-433",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present progressive",
+      "question": "Choose the right option for the blank. \"Lisa is not home. She _____ a friend.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "'s visiting"
+        },
+        {
+          "key": "B",
+          "text": "is visit"
+        },
+        {
+          "key": "C",
+          "text": "visits"
+        },
+        {
+          "key": "D",
+          "text": "visiting"
+        },
+        {
+          "key": "E",
+          "text": "'s visit"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acción en curso ahora (no está en casa porque está visitando a alguien): is/'s + visiting. 'Visiting' solo no tiene verbo auxiliar.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
+      "sourceLine": "",
+      "area": "Presente (be, simple, progressive)"
+    },
+    {
+      "id": "ing-434",
+      "type": "multiple",
+      "module": "RC",
+      "topic": "Lectura: selección múltiple",
+      "question": "Read the text. Select the THREE (3) instructions that are given in the text when sending a package. \"STEPS FOR PREPARING A PACKAGE. If you are sending an object that could be easily damaged, you should pack it in a box with enough room for cushioning material around the contents. If you are reusing an old box, make sure that you cover all the previous labels and addresses with heavy black pen or sticky labels. Next, place soft material all around the object. You can use old newspaper, packing paper or bubble wrap. Then, seal the box with special packing adhesive tape, which is stronger than regular tape. Using string is not recommended as it can get stuck in the processing machines of the post office. Finally, write the addressee's name and address clearly on the front of the package and your own name and address on the back. Remember to include the correct postal code.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Seal the package with special adhesive tape instead of using string."
+        },
+        {
+          "key": "B",
+          "text": "Cushion the contents with enough cushioning material all around."
+        },
+        {
+          "key": "C",
+          "text": "Write the addressor's and addressee's information on the package."
+        },
+        {
+          "key": "D",
+          "text": "Stick the right number of stamps according to the parcel's weight."
+        },
+        {
+          "key": "E",
+          "text": "Tie the box with string so that it doesn't open."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El texto no menciona las estampillas y desaconseja el hilo ('Using string is not recommended'). Trampa típica: 'stamps' suena lógico para un paquete, pero no está en el texto.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [

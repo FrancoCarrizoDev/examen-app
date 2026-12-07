@@ -6,7 +6,11 @@
       "subject": "Idioma Inglés",
       "exam": "Simulador Final (Siglo 21)",
       "description": "Examen de 50 preguntas, como el final real, sacadas de exámenes finales reales (Studocu): tiempos verbales, sustantivos y adjetivos, modales, gerundios, condicionales, pasiva, reported speech, vocabulario y reading. Mezcla de opción simple, select N y verdadero/falso como en el examen.",
-      "config": { "size": 50, "mix": { "simple": [35, 37], "trueFalse": [2, 4] } },
+      "config": {
+        "size": 50,
+        "mix": { "simple": [35, 37], "trueFalse": [2, 4] },
+        "weights": { "U1": 15, "U2": 10, "U3": 12, "U4": 9, "U5": 9, "VO": 20, "RC": 25 }
+      },
       "file": "data/banks/ingles-final.json"
     },
     {

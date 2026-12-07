@@ -47,6 +47,28 @@ def validate(questions: list[dict]) -> list[str]:
     return problems
 
 
+def validate_config(config: dict, questions: list[dict]) -> list[str]:
+    """Revisa config.weights ({módulo: peso}): módulos existentes y pesos no negativos."""
+    weights = config.get("weights")
+    if weights is None:
+        return []
+    if not isinstance(weights, dict) or not weights:
+        return ["config.weights: tiene que ser un objeto {módulo: peso} no vacío"]
+    modules = {q.get("module", "") for q in questions}
+    problems = [f"config.weights: el módulo '{m}' no existe en el banco" for m in weights if m not in modules]
+    problems += [
+        f"config.weights: el peso de '{m}' tiene que ser un número >= 0"
+        for m, w in weights.items()
+        if not isinstance(w, (int, float)) or isinstance(w, bool) or w < 0
+    ]
+    if not problems and not any(weights.values()):
+        problems.append("config.weights: al menos un peso tiene que ser mayor que 0")
+    missing = sorted(modules - set(weights))
+    if missing and not problems:
+        print(f"  aviso: módulos sin peso (no entran en el examen salvo para completar): {missing}", file=sys.stderr)
+    return problems
+
+
 def ensure_profile(conn, name: str | None) -> int | None:
     if not name:
         return None
@@ -91,7 +113,7 @@ def main(argv: list[str] | None = None) -> int:
         owner_id = ensure_profile(conn, args.owner)
         for meta, path in jobs:
             questions = load_questions(path)
-            problems = validate(questions)
+            problems = validate(questions) + validate_config(meta.get("config", {}), questions)
             if problems:
                 failed = True
                 print(f"✗ {meta['id']}: {len(problems)} problema(s), no se importó", file=sys.stderr)

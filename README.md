@@ -46,6 +46,7 @@ La primera vez el script crea el entorno, importa los bancos y registra el servi
 | `auditoria-parcial2` | Lecturas M3 y M4 de Auditoría + preguntero de Studocu; fuente en `facu/auditoria_de_sistemas/parcial2-quiz/scripts/`. |
 | `bd2-parcial2` | Lecturas M3 y M4 de Bases de Datos II + 3 pregunteros de Studocu; fuente en `facu/base_de_datos_2/parcial2-quiz/scripts/`. 366 preguntas (M3: 184, M4: 182). |
 | `soa-parcial2` | Lecturas de SOA; fuente en `facu/sistemas_operativos_avanzados/parcial2-quiz/scripts/`. |
+| `ingles-final` | 5 pregunteros de Studocu del final de Inglés (Siglo 21); fuente en `facu/ingles/examen-app-banco/build_bank.py`. 422 preguntas en 7 módulos (U1–U5, VO vocabulario, RC reading). Examen de 50 con pesos por módulo. |
 
 ### Agregar una materia
 
@@ -60,7 +61,10 @@ La primera vez el script crea el entorno, importa los bancos y registra el servi
    bank.build("auditoria-parcial1", "Banco para practicar ...")
    ```
 
-2. Agregar la entrada en `data/banks.json`.
+2. Agregar la entrada en `data/banks.json`. `config` es opcional y pisa el default (`size: 20`, `mix: {simple: [10, 12], trueFalse: [2, 3]}`):
+   - `size`: cantidad de preguntas del examen.
+   - `mix`: rangos `[mín, máx]` de opción simple y de V/F; el resto son de opción múltiple.
+   - `weights` (opcional): `{módulo: peso}` para repartir el examen en proporción en vez de parejo entre módulos, por ejemplo `{"U1": 15, "RC": 25}`. Un módulo sin peso solo entra para completar si los demás no alcanzan. El importador rechaza módulos que no existen o pesos negativos.
 3. Al generar, `build()` avisa si la respuesta correcta suele ser la opción más larga o la más corta (señal de que se delata por el largo).
 
 a `Opción 1`.

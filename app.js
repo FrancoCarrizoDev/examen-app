@@ -736,12 +736,42 @@ function splitEvenly(total, caps) {
   return result;
 }
 
-// Arma el examen: mitad y mitad entre módulos (M3/M4) y, dentro de cada módulo,
-// la mezcla de tipos de EXAM_MIX. Si falta algo de un tipo se rellena con simples
+// Reparte `total` en proporción a `weights` (restos mayores primero, empates al azar), sin pasar
+// de la capacidad de cada módulo: lo que uno no puede dar se reparte entre los demás según
+// sus pesos. Un módulo con peso 0 no recibe nada acá.
+function splitWeighted(total, caps, weights) {
+  const result = Array(caps.length).fill(0);
+  let left = total;
+  while (left > 0) {
+    const open = [...caps.keys()].filter((i) => result[i] < caps[i] && weights[i] > 0);
+    if (!open.length) break;
+    const sum = open.reduce((acc, i) => acc + weights[i], 0);
+    const shares = open.map((i) => ({ i, exact: (left * weights[i]) / sum }));
+    let given = 0;
+    for (const { i, exact } of shares) {
+      const n = Math.min(Math.floor(exact), caps[i] - result[i]);
+      result[i] += n;
+      given += n;
+    }
+    for (const { i } of shuffle(shares).sort((a, b) => (b.exact % 1) - (a.exact % 1))) {
+      if (given >= left) break;
+      if (result[i] < caps[i]) {
+        result[i]++;
+        given++;
+      }
+    }
+    if (!given) break;
+    left -= given;
+  }
+  return result;
+}
+
+// Arma el examen: reparte el tamaño entre módulos (parejo, o según config.weights si el banco
+// lo define: {módulo: peso}) y, dentro de cada módulo, la mezcla de tipos de config.mix. Si falta algo de un tipo se rellena con simples
 // del mismo módulo; si el módulo se queda corto, con lo que sobre de los demás.
 // Las preguntas de `seen` (ya corregidas en exámenes anteriores) van al final de cada grupo,
 // así solo se repiten cuando no quedan nuevas de ese módulo/tipo.
-function buildExam(bank, { size, mix } = DEFAULT_CONFIG, seen = new Set()) {
+function buildExam(bank, { size, mix, weights } = DEFAULT_CONFIG, seen = new Set()) {
   const moduleIds = [...new Set(bank.map((q) => q.module ?? ""))];
   const pools = Object.fromEntries(
     moduleIds.map((id) => [id, { simple: [], multiple: [], trueFalse: [] }])
@@ -752,7 +782,10 @@ function buildExam(bank, { size, mix } = DEFAULT_CONFIG, seen = new Set()) {
   const wantSimple = randomInt(mix.simple);
   const wantTrueFalse = randomInt(mix.trueFalse);
   const wantMultiple = Math.max(0, size - wantSimple - wantTrueFalse);
-  const quotas = splitEvenly(size, moduleIds.map((id) => Object.values(pools[id]).flat().length));
+  const caps = moduleIds.map((id) => Object.values(pools[id]).flat().length);
+  const quotas = weights
+    ? splitWeighted(size, caps, moduleIds.map((id) => weights[id] ?? 0))
+    : splitEvenly(size, caps);
   const trueFalses = splitEvenly(
     wantTrueFalse,
     moduleIds.map((id, i) => Math.min(pools[id].trueFalse.length, quotas[i]))

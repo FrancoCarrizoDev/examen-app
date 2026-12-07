@@ -11936,7 +11936,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: idea principal y título",
-      "question": "Read the text and choose the best title: a summer camp where children spend the day drawing, painting, making crafts and doing other creative activities outdoors.",
+      "question": "Read the text and choose the best title: \"This summer, children aged 8 to 14 can spend two weeks in the mountains drawing, painting, making crafts and writing stories. Every afternoon there are art workshops outdoors, and at night campers share their work around the campfire.\"",
       "choices": [
         {
           "key": "A",
@@ -11970,7 +11970,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: idea principal y título",
-      "question": "Read a text that explains how Thanksgiving started with the Pilgrims and Native Americans and how the celebration developed over time. What is the best title?",
+      "question": "Read the text and choose the best title: \"In 1621, the Pilgrims and the Wampanoag people shared a three-day feast to celebrate the first harvest in Plymouth. Over the next two centuries the custom spread across the colonies, and in 1863 President Lincoln made Thanksgiving a national holiday, celebrated on the fourth Thursday of November.\"",
       "choices": [
         {
           "key": "A",
@@ -12910,7 +12910,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: comprensión de detalles",
-      "question": "Read the dialogue. What is the situation? (In an office, an employee is eating ice cream at the desk; the boss says food is not allowed in the office.)",
+      "question": "Read the dialogue. What is the situation? BOSS: Excuse me, Tom. Is that ice cream? TOM: Yes, it's so hot today! BOSS: I'm sorry, but you can't eat at your desk. Food isn't allowed in the office. You can have it in the kitchen. TOM: Oh, sorry. I didn't know.",
       "choices": [
         {
           "key": "A",
@@ -12944,7 +12944,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: comprensión de detalles",
-      "question": "Read the conversation about trying running shoes on and asking for a different size. Where is it taking place?",
+      "question": "Read the conversation. Where is it taking place? A: Can I help you? B: Yes, I'm looking for running shoes. A: These are very popular with marathon runners. What size are you? B: Nine. Can I try them on? A: Sure. How do they feel? B: A bit small. Do you have them in a nine and a half?",
       "choices": [
         {
           "key": "A",
@@ -13250,7 +13250,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: comprensión de detalles",
-      "question": "Read the text about Anna Netrebko and the magazine Musical America. Which option is true for the text?",
+      "question": "Read the text: \"Anna Netrebko is an opera star. She is an incredible soprano with a beautiful voice. The magazine Musical America loves her. It says she is 'a genuine superstar for the 21st century'.\" Which option is true for the text?",
       "choices": [
         {
           "key": "A",
@@ -13362,7 +13362,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: comprensión de detalles",
-      "question": "Read the text about dreams and goals. Which option is true?",
+      "question": "Read the text: \"Dreams are more than wishes. When we imagine the life we want, we feel motivated to work for it. A dream gives us the energy to keep going when things get difficult, and it helps us turn our goals into real plans.\" Which option is true?",
       "choices": [
         {
           "key": "A",
@@ -13396,7 +13396,7 @@
       "type": "choice",
       "module": "RC",
       "topic": "Lectura: comprensión de detalles",
-      "question": "Read the text about an artwork made of scrap metal shaped like an elephant. What inspired the artist?",
+      "question": "Read the text: \"This life-size elephant is made of scrap metal from old cars and machines. The artist wanted people to see what human action, from the illegal ivory trade to the destruction of forests, is doing to elephants. 'Every piece of metal was thrown away by someone,' she says.\" What does the artwork reflect?",
       "choices": [
         {
           "key": "A",
@@ -13420,7 +13420,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "La obra denuncia el efecto de la acción humana (comercio de marfil) sobre los elefantes. Trampa real: el documental fue el medio, no el tema.",
+      "justification": "El texto lo dice: muestra lo que la acción humana (comercio de marfil, destrucción de bosques) le hace a los elefantes. El texto no menciona ningún documental: es la trampa del examen real.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reading comprehension"

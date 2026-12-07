@@ -4332,7 +4332,7 @@
       "type": "choice",
       "module": "U2",
       "topic": "Comparativos y superlativos",
-      "question": "Look at the picture of a family. \"Their son is _____ in the family.\"",
+      "question": "[Picture, not shown: a family with three children; the son is the smallest of them.] \"Their son is _____ in the family.\"",
       "choices": [
         {
           "key": "A",
@@ -5538,7 +5538,7 @@
       "type": "choice",
       "module": "U3",
       "topic": "Modales en pasado",
-      "question": "Look at the picture. \"There's too much traffic. She _____ for work earlier today.\"",
+      "question": "[Picture, not shown: a woman stuck in a traffic jam, late for work.] \"There's too much traffic. She _____ for work earlier today.\"",
       "choices": [
         {
           "key": "A",
@@ -10566,7 +10566,7 @@
       "type": "choice",
       "module": "VO",
       "topic": "Hobbies, deportes y salud",
-      "question": "Look at the picture of a woman smiling while using a sewing machine. \"My passion is _____. It brings me joy and fulfillment.\"",
+      "question": "[Picture, not shown: a woman smiling while using a sewing machine.] \"My passion is _____. It brings me joy and fulfillment.\"",
       "choices": [
         {
           "key": "A",
@@ -10782,7 +10782,7 @@
       "type": "multiple",
       "module": "VO",
       "topic": "Hobbies, deportes y salud",
-      "question": "Look at the picture of a woman resting peacefully. Select 2 options that describe how she feels.",
+      "question": "[Picture, not shown: a woman with her eyes closed, resting peacefully on a sofa.] Select 2 options that describe how she feels.",
       "choices": [
         {
           "key": "A",
@@ -14460,7 +14460,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Look at the picture of a woman singing on stage. \"Anna Netrebko is an opera star. She is an incredible soprano with a beautiful voice.\" Select the 3 options that are true.",
+      "question": "[Picture, not shown: a woman singing on stage.] \"Anna Netrebko is an opera star. She is an incredible soprano with a beautiful voice.\" Select the 3 options that are true.",
       "choices": [
         {
           "key": "A",

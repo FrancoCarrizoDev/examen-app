@@ -1,6 +1,15 @@
 {
   "banks": [
     {
+      "id": "ingles-final",
+      "title": "Inglés – Final",
+      "subject": "Idioma Inglés",
+      "exam": "Simulador Final (Siglo 21)",
+      "description": "20 preguntas al azar de exámenes finales reales (Studocu): tiempos verbales, sustantivos y adjetivos, modales, gerundios, condicionales, pasiva, reported speech, vocabulario y reading. Mezcla de opción simple, select N y verdadero/falso como en el examen.",
+      "config": { "size": 20, "mix": { "simple": [13, 15], "trueFalse": [1, 2] } },
+      "file": "data/banks/ingles-final.json"
+    },
+    {
       "id": "efip1-integrador",
       "title": "EFIP I – Casos prácticos",
       "subject": "EFIP I",

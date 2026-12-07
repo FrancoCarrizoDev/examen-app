@@ -1,0 +1,18 @@
+{
+  "Presente (be, simple, progressive)": ["Verb to be", "Present simple", "Present progressive", "Imperativo"],
+  "Pasado (simple y progressive)": ["Past simple", "Past progressive"],
+  "Perfectos": ["Present perfect", "Present perfect progressive", "Past perfect"],
+  "Futuro": ["Futuro"],
+  "Sustantivos, cuantificadores y artículos": ["Sustantivos y plurales", "Contables e incontables", "There is / there are", "Artículos y demostrativos"],
+  "Pronombres, adjetivos y adverbios": ["Pronombres y posesivos", "Comparativos y superlativos", "Adjetivos y adverbios", "Preposiciones de lugar"],
+  "Modales": ["Modales", "Modales en pasado"],
+  "Infinitivo, gerundio y preguntas": ["Infinitivo y gerundio", "Phrasal verbs y verbos", "Preguntas y tag questions"],
+  "Cláusulas relativas": ["Cláusulas relativas"],
+  "Condicionales": ["Condicionales"],
+  "Pasiva y causativos": ["Voz pasiva", "Causativos y permisivos", "Impersonales"],
+  "Reported speech y conectores": ["Reported speech", "Conectores y conjunciones"],
+  "Vocabulario: vida diaria": ["Comida y restaurantes", "Compras", "Casa y estudios", "Familia y personas", "Expresiones cotidianas"],
+  "Vocabulario: trabajo, viajes y sociedad": ["Trabajo", "Viajes y turismo", "Sociedad y política", "Clima y medio ambiente"],
+  "Vocabulario: ocio y emociones": ["Hobbies, deportes y salud", "Entretenimiento", "Sentimientos"],
+  "Reading comprehension": ["Lectura: idea principal y título", "Lectura: comprensión de detalles", "Lectura: selección múltiple"]
+}

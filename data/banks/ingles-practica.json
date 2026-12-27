@@ -1,18 +1,834 @@
 {
   "version": 1,
   "description": "Práctica de gramática por tema (preguntas escritas a partir de las guías de estudio).",
-  "totalQuestions": 49,
+  "totalQuestions": 253,
   "stats": {
     "byModule": {
+      "U1": 31,
       "U2": 25,
-      "U4": 24
+      "U3": 60,
+      "U4": 76,
+      "U5": 61
     },
     "byArea": {
+      "U1 · Tiempos verbales": 31,
       "U2 · Sustantivos, adjetivos y pronombres": 25,
-      "U4-A · Condicionales": 24
+      "U3-A · Modales y past modals": 29,
+      "U3-B · Infinitivo y gerundio": 31,
+      "U4-A · Condicionales": 24,
+      "U4-B · Cláusulas relativas": 26,
+      "U4-C · Cláusulas, resultado y subjuntivo": 26,
+      "U5-A · Pasiva y causativos": 29,
+      "U5-B · Reported speech y conectores": 32
     }
   },
   "questions": [
+    {
+      "id": "pu1-001",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present simple vs continuous",
+      "question": "Choose the right option for the blank. Please be quiet! The baby _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is sleeping"
+        },
+        {
+          "key": "B",
+          "text": "sleeps"
+        },
+        {
+          "key": "C",
+          "text": "sleep"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Please be quiet!' indica una acción que ocurre ahora: present continuous. 'Sleeps' es hábito o hecho general y 'sleep' no lleva -s para el bebé (he/she/it).",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-002",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present simple vs continuous",
+      "question": "Choose the right option for the blank. My father _____ the news every evening.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "watches"
+        },
+        {
+          "key": "B",
+          "text": "is watching"
+        },
+        {
+          "key": "C",
+          "text": "watch"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Every evening' marca una rutina: present simple, con -es en tercera persona (watches).",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-003",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present simple vs continuous",
+      "question": "Choose the right option for the blank. I'm sorry, I can't talk now. We _____ dinner.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "are having"
+        },
+        {
+          "key": "B",
+          "text": "have"
+        },
+        {
+          "key": "C",
+          "text": "having"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acá 'have' significa comer (acción en curso): present continuous. 'Having' solo no es un verbo conjugado.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-004",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Verbos de estado (sin -ing)",
+      "question": "Choose the right option for the blank. I _____ the answer right now.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "know"
+        },
+        {
+          "key": "B",
+          "text": "am knowing"
+        },
+        {
+          "key": "C",
+          "text": "knowing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Know es un verbo de estado: no se usa en continuous, ni siquiera con 'right now'. Present simple.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-005",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Verbos de estado (sin -ing)",
+      "question": "Choose the right option for the blank. She _____ a new car. She is looking at red ones.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "wants"
+        },
+        {
+          "key": "B",
+          "text": "is wanting"
+        },
+        {
+          "key": "C",
+          "text": "want"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Want es un verbo de estado: present simple, y con she lleva -s.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-006",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Verbos de estado (sin -ing)",
+      "question": "Choose the right option for the blank. I _____ two brothers and a sister.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "am having"
+        },
+        {
+          "key": "C",
+          "text": "having"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Have = poseer/tener es un verbo de estado: no se usa en continuous. (Have = comer sí puede: 'I'm having lunch').",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-007",
+      "type": "true-false",
+      "module": "U1",
+      "topic": "Verbos de estado (sin -ing)",
+      "question": "True or false: 'I am knowing the answer' is correct English.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Know, want, like, understand, see (ver) y have (tener) son verbos de estado y no se usan en -ing.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-008",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past simple vs past continuous",
+      "question": "Choose the right option for the blank. I _____ TV when the phone rang.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "was watching"
+        },
+        {
+          "key": "B",
+          "text": "watched"
+        },
+        {
+          "key": "C",
+          "text": "have watched"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acción larga en progreso (watching) interrumpida por otra corta (rang): past continuous. Past simple + past simple indicaría acciones consecutivas.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-009",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past simple vs past continuous",
+      "question": "Choose the right option for the blank. While she _____ dinner, the lights went out.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "was cooking"
+        },
+        {
+          "key": "B",
+          "text": "cooked"
+        },
+        {
+          "key": "C",
+          "text": "cooks"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'While' introduce la acción larga en progreso: past continuous. Se usa past simple para la acción puntual (went out).",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-010",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past simple vs past continuous",
+      "question": "Choose the right option for the blank. He _____ the exam yesterday.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "passed"
+        },
+        {
+          "key": "B",
+          "text": "has passed"
+        },
+        {
+          "key": "C",
+          "text": "was passing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Yesterday' es un tiempo terminado: past simple. Con 'yesterday' no se usa present perfect.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-011",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past simple vs past continuous",
+      "question": "Choose the right option for the blank. She _____ come to the party last night because she was ill.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "didn't"
+        },
+        {
+          "key": "B",
+          "text": "doesn't"
+        },
+        {
+          "key": "C",
+          "text": "hasn't"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Last night' = past simple. La negación lleva didn't + verbo base.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-012",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past simple vs past continuous",
+      "question": "Choose the right option for the blank. Did you _____ the news yesterday?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "see"
+        },
+        {
+          "key": "B",
+          "text": "saw"
+        },
+        {
+          "key": "C",
+          "text": "seen"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de 'did' el verbo va en forma base: see. No se pone dos veces el pasado.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-013",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past perfect",
+      "question": "Choose the right option for the blank. When I arrived at the cinema, the film _____ already started.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had"
+        },
+        {
+          "key": "B",
+          "text": "has"
+        },
+        {
+          "key": "C",
+          "text": "was"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Past perfect = had + participio: la película empezó ANTES de que yo llegara.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-014",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Past perfect",
+      "question": "Choose the right option for the blank. By the time we got to the station, the train _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had left"
+        },
+        {
+          "key": "B",
+          "text": "has left"
+        },
+        {
+          "key": "C",
+          "text": "was leaving"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acción anterior a otra acción pasada (got): past perfect. 'Has left' es presente y 'was leaving' sugiere que estaba en proceso.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-015",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect: for / since / yet / already",
+      "question": "Choose the right option for the blank. I have lived in this city _____ 2015.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "since"
+        },
+        {
+          "key": "B",
+          "text": "for"
+        },
+        {
+          "key": "C",
+          "text": "ago"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Since + punto de inicio (2015, Monday, last year). For + duración (ten years). 'Ago' va con past simple.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-016",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect: for / since / yet / already",
+      "question": "Choose the right option for the blank. She has been a teacher _____ ten years.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "for"
+        },
+        {
+          "key": "B",
+          "text": "since"
+        },
+        {
+          "key": "C",
+          "text": "ago"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "For + período de tiempo (ten years). Since necesita un punto de partida.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-017",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect: for / since / yet / already",
+      "question": "Choose the right option for the blank. I haven't finished the report _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "yet"
+        },
+        {
+          "key": "B",
+          "text": "already"
+        },
+        {
+          "key": "C",
+          "text": "ago"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Yet va en negaciones y preguntas, al final. Already va en afirmaciones: 'I've already finished it'.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-018",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect: for / since / yet / already",
+      "question": "Choose the right option for the blank. Don't worry, I've _____ sent the email.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "already"
+        },
+        {
+          "key": "B",
+          "text": "yet"
+        },
+        {
+          "key": "C",
+          "text": "ago"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Already va en afirmaciones (entre have y el participio). Yet iría en negaciones o preguntas.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-019",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect vs past simple",
+      "question": "Choose the right option for the blank. I _____ to Paris in 2019.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "went"
+        },
+        {
+          "key": "B",
+          "text": "have been"
+        },
+        {
+          "key": "C",
+          "text": "have gone"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con un año concreto (2019) se usa past simple, nunca present perfect.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-020",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect vs past simple",
+      "question": "Choose the right option for the blank. I _____ to Paris twice so far.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "have been"
+        },
+        {
+          "key": "B",
+          "text": "went"
+        },
+        {
+          "key": "C",
+          "text": "was"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'So far' habla de un período que llega hasta ahora: present perfect (have been = fui y volví).",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-021",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect vs past simple",
+      "question": "Choose the right option for the blank. She _____ here since last month.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "has worked"
+        },
+        {
+          "key": "B",
+          "text": "worked"
+        },
+        {
+          "key": "C",
+          "text": "is working"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Since + punto de inicio en el pasado y la acción continúa: present perfect. Past simple no se usa con since.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-022",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Present perfect vs past simple",
+      "question": "Choose the right option for the blank. What time _____ the film start last night?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "did"
+        },
+        {
+          "key": "B",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "text": "has"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Last night' = pasado terminado: past simple, con did + verbo base.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-023",
+      "type": "true-false",
+      "module": "U1",
+      "topic": "Present perfect vs past simple",
+      "question": "True or false: 'I have seen him yesterday' is a correct sentence.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Con 'yesterday' (tiempo terminado) se usa past simple: 'I saw him yesterday'. Present perfect no admite expresiones de tiempo pasado concreto.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-024",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Futuro: will / going to / presente",
+      "question": "Choose the right option for the blank. Look at the sky! It _____ rain.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is going to"
+        },
+        {
+          "key": "B",
+          "text": "goes to"
+        },
+        {
+          "key": "C",
+          "text": "will to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Hay evidencia en el presente (el cielo): be going to. 'Goes to' y 'will to' no forman un futuro.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-025",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Futuro: will / going to / presente",
+      "question": "Choose the right option for the blank. I _____ my cousins next weekend. I bought the tickets yesterday.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "am visiting"
+        },
+        {
+          "key": "B",
+          "text": "visit"
+        },
+        {
+          "key": "C",
+          "text": "visited"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Plan ya arreglado: present continuous con sentido de futuro. 'Visited' es pasado.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-026",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Futuro: will / going to / presente",
+      "question": "Choose the right option for the blank. The train _____ at 6:30 tomorrow morning.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "leaves"
+        },
+        {
+          "key": "B",
+          "text": "will leaving"
+        },
+        {
+          "key": "C",
+          "text": "is leave"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Horarios de transporte: present simple con sentido de futuro. Las otras dos están mal formadas.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-027",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Participios irregulares",
+      "question": "Choose the right option for the blank. Have you ever _____ sushi?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "eaten"
+        },
+        {
+          "key": "B",
+          "text": "ate"
+        },
+        {
+          "key": "C",
+          "text": "eat"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Present perfect = have + participio. Eat – ate – EATEN. 'Ate' es pasado simple.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-028",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Participios irregulares",
+      "question": "Choose the right option for the blank. She has _____ her keys, so she can't get in.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "lost"
+        },
+        {
+          "key": "B",
+          "text": "lose"
+        },
+        {
+          "key": "C",
+          "text": "losed"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Participio de lose: lost (lose – lost – lost). 'Losed' no existe.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-029",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Participios irregulares",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He has written three emails today."
+        },
+        {
+          "key": "B",
+          "text": "He has wrote three emails today."
+        },
+        {
+          "key": "C",
+          "text": "He has writed three emails today."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Write – wrote – WRITTEN. Después de has/have va el participio (3ª columna); 'writed' no existe.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-030",
+      "type": "choice",
+      "module": "U1",
+      "topic": "Participios irregulares",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I have saw that film."
+        },
+        {
+          "key": "B",
+          "text": "She has gone home."
+        },
+        {
+          "key": "C",
+          "text": "We have bought a house."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de have va el participio: 'I have SEEN' (see – saw – seen). Gone y bought están bien.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U1 · Tiempos verbales"
+    },
+    {
+      "id": "pu1-031",
+      "type": "multiple",
+      "module": "U1",
+      "topic": "Mezcla de tiempos",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I have known her since 2010."
+        },
+        {
+          "key": "B",
+          "text": "While I was walking home, it started to rain."
+        },
+        {
+          "key": "C",
+          "text": "I am wanting a coffee."
+        },
+        {
+          "key": "D",
+          "text": "She has lived here since five years."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Know + since → present perfect, y while + past continuous con past simple para la interrupción. Want no va en -ing y 'since five years' debería ser 'for five years'.",
+      "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U1 · Tiempos verbales"
+    },
     {
       "id": "pu2-001",
       "type": "choice",
@@ -664,6 +1480,1578 @@
       "area": "U2 · Sustantivos, adjetivos y pronombres"
     },
     {
+      "id": "pu3a-001",
+      "type": "choice",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "Choose the right option for the blank. You _____ park here. It's a no-parking zone.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "mustn't"
+        },
+        {
+          "key": "B",
+          "text": "don't have to"
+        },
+        {
+          "key": "C",
+          "text": "can"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Hay una prohibición ('no-parking zone'): mustn't = está prohibido. 'Don't have to' significa 'no es necesario', y 'can' diría lo contrario.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-002",
+      "type": "choice",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "Choose the right option for the blank. You _____ wear a tie to the party. It's very informal.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "don't have to"
+        },
+        {
+          "key": "B",
+          "text": "mustn't"
+        },
+        {
+          "key": "C",
+          "text": "must"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Very informal' indica que no es necesario (opcional): don't have to. 'Mustn't' prohibiría la corbata y 'must' la exigiría.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-003",
+      "type": "choice",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "Choose the right option for the blank. Visitors _____ feed the animals. The sign says it is forbidden.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "mustn't"
+        },
+        {
+          "key": "B",
+          "text": "don't have to"
+        },
+        {
+          "key": "C",
+          "text": "haven't to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Forbidden' = prohibido → mustn't. 'Don't have to' = no es obligatorio (permitiría hacerlo), y 'haven't to' no es una forma correcta.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-004",
+      "type": "choice",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "Choose the right option for the blank. Tomorrow is Sunday, so we _____ get up early.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "don't have to"
+        },
+        {
+          "key": "B",
+          "text": "mustn't"
+        },
+        {
+          "key": "C",
+          "text": "have not to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El sentido es 'no hace falta' levantarse temprano: don't have to. 'Mustn't' sería una prohibición, y 'have not to' no se usa.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-005",
+      "type": "true-false",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "True or false: 'You mustn't come' and 'You don't have to come' mean the same.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Mustn't = está prohibido. Don't have to = no es necesario, pero podés venir si querés. Pregunta segura de examen.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-006",
+      "type": "multiple",
+      "module": "U3",
+      "topic": "mustn't vs don't have to",
+      "question": "Select the TWO sentences that express a PROHIBITION.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "You mustn't use your phone during the exam."
+        },
+        {
+          "key": "B",
+          "text": "Passengers must not smoke on the plane."
+        },
+        {
+          "key": "C",
+          "text": "You don't have to pay now."
+        },
+        {
+          "key": "D",
+          "text": "You can leave whenever you want."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must not / mustn't expresa prohibición. 'Don't have to' = no es necesario y 'can leave whenever you want' = permiso.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-007",
+      "type": "choice",
+      "module": "U3",
+      "topic": "have to / be able to",
+      "question": "Choose the right option for the blank. I _____ work late yesterday, so I missed the party.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had to"
+        },
+        {
+          "key": "B",
+          "text": "must"
+        },
+        {
+          "key": "C",
+          "text": "have to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Yesterday' pide pasado, y must / have to en pasado es 'had to'. 'Must' no tiene pasado y 'have to' es presente.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-008",
+      "type": "choice",
+      "module": "U3",
+      "topic": "have to / be able to",
+      "question": "Choose the right option for the blank. I haven't _____ to sleep well this week.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "been able"
+        },
+        {
+          "key": "B",
+          "text": "could"
+        },
+        {
+          "key": "C",
+          "text": "be able"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Can' no tiene present perfect: se reemplaza por be able to → 'haven't BEEN able to'. 'Haven't could' no existe.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-009",
+      "type": "choice",
+      "module": "U3",
+      "topic": "have to / be able to",
+      "question": "Choose the right option for the blank. If you practice every day, you _____ play the guitar in six months.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "will be able to"
+        },
+        {
+          "key": "B",
+          "text": "will can"
+        },
+        {
+          "key": "C",
+          "text": "can to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los modales no se combinan con 'will'. Para el futuro de 'can' se usa will be able to.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-010",
+      "type": "choice",
+      "module": "U3",
+      "topic": "have to / be able to",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Do you have to work on Saturdays?"
+        },
+        {
+          "key": "B",
+          "text": "Do you must work on Saturdays?"
+        },
+        {
+          "key": "C",
+          "text": "Are you have to work on Saturdays?"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Have to es un verbo común y forma preguntas con do/does/did. Must es un modal: se invierte, nunca lleva 'do'.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-011",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Modales básicos",
+      "question": "Choose the right option for the blank. You look pale. You _____ see a doctor.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "should"
+        },
+        {
+          "key": "B",
+          "text": "should to"
+        },
+        {
+          "key": "C",
+          "text": "are should"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Consejo = should + verbo base, sin 'to' y sin be.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-012",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Modales básicos",
+      "question": "Choose the right option for the blank. She can _____ French and Italian.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "speak"
+        },
+        {
+          "key": "B",
+          "text": "speaks"
+        },
+        {
+          "key": "C",
+          "text": "to speak"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de un modal va el verbo base: sin -s y sin to.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-013",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Modales básicos",
+      "question": "Choose the right option for the blank. _____ I use your phone, please?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "May"
+        },
+        {
+          "key": "B",
+          "text": "Must"
+        },
+        {
+          "key": "C",
+          "text": "Should"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pedir permiso con cortesía: May I...? (o Can I...?). Must y should no sirven para pedir permiso.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-014",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Deducción en el presente",
+      "question": "Choose the right option for the blank. Peter has worked for fourteen hours today. He _____ be exhausted.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "must"
+        },
+        {
+          "key": "B",
+          "text": "can't"
+        },
+        {
+          "key": "C",
+          "text": "may not"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must expresa una deducción casi segura a partir de la evidencia. 'Can't' diría que es imposible y 'may not' que quizá no lo esté.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-015",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Deducción en el presente",
+      "question": "Choose the right option for the blank. That _____ be Maria's brother. She doesn't have any brothers.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "can't"
+        },
+        {
+          "key": "B",
+          "text": "must"
+        },
+        {
+          "key": "C",
+          "text": "should"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Deducción negativa: si María no tiene hermanos, es imposible → can't be. 'Must' afirmaría lo contrario.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-016",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. The exam was very hard and I failed. I _____ studied more.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "should have"
+        },
+        {
+          "key": "B",
+          "text": "should had"
+        },
+        {
+          "key": "C",
+          "text": "should be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Reproche por algo que no hiciste: should have + participio. Siempre 'have' (nunca had/has).",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-017",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. I ate too much cake and now I feel sick. I _____ so much.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "shouldn't have eaten"
+        },
+        {
+          "key": "B",
+          "text": "shouldn't eat"
+        },
+        {
+          "key": "C",
+          "text": "mustn't have eaten"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Lamentás algo que SÍ hiciste: shouldn't have + participio. 'Shouldn't eat' habla de ahora o futuro y 'mustn't have eaten' no expresa reproche.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-018",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. The ground is wet. It _____ last night.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "must have rained"
+        },
+        {
+          "key": "B",
+          "text": "must has rained"
+        },
+        {
+          "key": "C",
+          "text": "must rained"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Deducción sobre el pasado a partir de evidencia: must have + participio. Después del modal siempre va 'have' y el participio.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-019",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. He _____ the message. His phone was off all day.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "can't have received"
+        },
+        {
+          "key": "B",
+          "text": "must have received"
+        },
+        {
+          "key": "C",
+          "text": "can't received"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La evidencia (teléfono apagado) vuelve imposible que lo haya recibido: can't have + participio. 'Must have received' diría lo contrario.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-020",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. I'm not sure where Ann is. She _____ missed the bus.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "might have"
+        },
+        {
+          "key": "B",
+          "text": "might has"
+        },
+        {
+          "key": "C",
+          "text": "might had"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'I'm not sure' = posibilidad incierta en el pasado: might (o may) have + participio. Otra vez: 'have', nunca has/had.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-021",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Choose the right option for the blank. I had the chance to study abroad, but I didn't go. I _____ studied in Spain.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "could have"
+        },
+        {
+          "key": "B",
+          "text": "can have"
+        },
+        {
+          "key": "C",
+          "text": "could has"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Posibilidad que no se concretó: could have + participio. 'Can have' no se usa para el pasado.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-022",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She must have left early."
+        },
+        {
+          "key": "B",
+          "text": "She must has left early."
+        },
+        {
+          "key": "C",
+          "text": "She must left early."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Estructura fija de past modal: modal + HAVE + participio. Falta 'have' en una opción y está mal conjugado en la otra.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-023",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He couldn't has finished it."
+        },
+        {
+          "key": "B",
+          "text": "You should have told me."
+        },
+        {
+          "key": "C",
+          "text": "They must have arrived yesterday."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los past modals siempre llevan 'have' (nunca has): couldn't HAVE finished. Las otras dos están bien formadas.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-024",
+      "type": "multiple",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He should have called you."
+        },
+        {
+          "key": "B",
+          "text": "They can't have known the truth."
+        },
+        {
+          "key": "C",
+          "text": "She must has gone."
+        },
+        {
+          "key": "D",
+          "text": "We could of won."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Modal + have + participio. 'Must has' lleva has y 'could of' es un error de escritura por 'could have'.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-025",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "Which sentence means the same as 'It's possible that she forgot the meeting'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She might have forgotten the meeting."
+        },
+        {
+          "key": "B",
+          "text": "She must have forgotten the meeting."
+        },
+        {
+          "key": "C",
+          "text": "She should have forgotten the meeting."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Posibilidad incierta = might/may have + participio. 'Must have' expresa casi certeza y 'should have' un reproche.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-026",
+      "type": "true-false",
+      "module": "U3",
+      "topic": "Past modals",
+      "question": "True or false: In 'He must have been tired', 'must have been' expresses a deduction about the past.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must have + participio = deducción casi segura sobre el pasado (a partir de evidencia).",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-027",
+      "type": "choice",
+      "module": "U3",
+      "topic": "will vs would",
+      "question": "Choose the right option for the blank. When I was a child, we _____ play in the street every afternoon.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "would"
+        },
+        {
+          "key": "B",
+          "text": "will"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Would' + verbo base expresa un hábito del pasado (como used to). 'Will' y 'are' son presente.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-028",
+      "type": "choice",
+      "module": "U3",
+      "topic": "will vs would",
+      "question": "Choose the right option for the blank. The car _____ start this morning, so I took the bus.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "wouldn't"
+        },
+        {
+          "key": "B",
+          "text": "won't"
+        },
+        {
+          "key": "C",
+          "text": "can't"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'This morning' ya pasó: 'wouldn't' = se negaba a arrancar (rechazo en el pasado). 'Won't' es el rechazo en el presente.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3a-029",
+      "type": "choice",
+      "module": "U3",
+      "topic": "will vs would",
+      "question": "Which sentence uses 'would' for a PAST HABIT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "When I lived in Rosario, I would walk to work every day."
+        },
+        {
+          "key": "B",
+          "text": "I would like a coffee, please."
+        },
+        {
+          "key": "C",
+          "text": "If I won the lottery, I would travel."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Hábito pasado = would + verbo base (when I lived...). 'Would like' es un pedido cortés y 'would travel' es el resultado del segundo condicional.",
+      "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-A · Modales y past modals"
+    },
+    {
+      "id": "pu3b-001",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + to-infinitivo",
+      "question": "Choose the right option for the blank. She decided _____ the job and travel around the world.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to leave"
+        },
+        {
+          "key": "B",
+          "text": "leaving"
+        },
+        {
+          "key": "C",
+          "text": "leave"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Decide + to-infinitivo (igual que want, need, hope, plan, promise, refuse, manage). No admite gerundio ni verbo base.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-002",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + to-infinitivo",
+      "question": "Choose the right option for the blank. I can't afford _____ a new car this year.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to buy"
+        },
+        {
+          "key": "B",
+          "text": "buying"
+        },
+        {
+          "key": "C",
+          "text": "buy"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Afford + to-infinitivo. Ojo: 'can't' es modal, pero el modal rige a 'afford', no a 'buy'.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-003",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + -ing",
+      "question": "Choose the right option for the blank. I really enjoy _____ to music in the evening.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "listening"
+        },
+        {
+          "key": "B",
+          "text": "to listen"
+        },
+        {
+          "key": "C",
+          "text": "listen"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Enjoy + gerundio (también finish, avoid, suggest, mind, keep, practice, consider, miss).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-004",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + -ing",
+      "question": "Choose the right option for the blank. She avoided _____ his question.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "answering"
+        },
+        {
+          "key": "B",
+          "text": "to answer"
+        },
+        {
+          "key": "C",
+          "text": "answer"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Avoid + gerundio. Los verbos de evitar, terminar o sugerir piden -ing.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-005",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + -ing",
+      "question": "Choose the right option for the blank. Would you mind _____ the window, please?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "opening"
+        },
+        {
+          "key": "B",
+          "text": "to open"
+        },
+        {
+          "key": "C",
+          "text": "open"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Mind + gerundio ('Would you mind opening...?'). Es un pedido muy cortés.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-006",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + -ing",
+      "question": "Choose the right option for the blank. She suggested _____ to the cinema.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "going"
+        },
+        {
+          "key": "B",
+          "text": "to go"
+        },
+        {
+          "key": "C",
+          "text": "go"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Suggest + gerundio (o 'suggest that + sujeto + verbo base'). Nunca 'suggest to go'.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-007",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Después de preposición: siempre -ing",
+      "question": "Choose the right option for the blank. She is very good at _____ problems.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "solving"
+        },
+        {
+          "key": "B",
+          "text": "to solve"
+        },
+        {
+          "key": "C",
+          "text": "solve"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de una preposición (at, in, of, before, after, without...) siempre va gerundio.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-008",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Después de preposición: siempre -ing",
+      "question": "Choose the right option for the blank. Before _____ the house, turn off all the lights.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "leaving"
+        },
+        {
+          "key": "B",
+          "text": "to leave"
+        },
+        {
+          "key": "C",
+          "text": "leave"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Before' es preposición: va seguida de gerundio.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-009",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Después de preposición: siempre -ing",
+      "question": "Choose the right option for the blank. I'm interested in _____ a course in photography.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "taking"
+        },
+        {
+          "key": "B",
+          "text": "to take"
+        },
+        {
+          "key": "C",
+          "text": "take"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Interested IN + gerundio: la preposición exige -ing.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-010",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: stop",
+      "question": "Choose the right option for the blank. He stopped _____ because it was bad for his health.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "smoking"
+        },
+        {
+          "key": "B",
+          "text": "to smoke"
+        },
+        {
+          "key": "C",
+          "text": "smoke"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Stop + gerundio = dejar de hacer algo (abandonó el cigarrillo). Stop + to-infinitivo = detenerse para hacer otra cosa.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-011",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: stop",
+      "question": "Choose the right option for the blank. We had been driving for hours, so we stopped _____ a coffee.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to have"
+        },
+        {
+          "key": "B",
+          "text": "having"
+        },
+        {
+          "key": "C",
+          "text": "have"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Stop + to-infinitivo = nos detuvimos PARA tomar un café (propósito). 'Stopped having' significaría que dejaron de tomarlo.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-012",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: remember / forget",
+      "question": "Choose the right option for the blank. Remember _____ the door when you leave.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to lock"
+        },
+        {
+          "key": "B",
+          "text": "locking"
+        },
+        {
+          "key": "C",
+          "text": "lock"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Remember + to-infinitivo = acordarse de hacer algo (tarea pendiente). Con -ing sería recordar algo ya hecho.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-013",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: remember / forget",
+      "question": "Choose the right option for the blank. I remember _____ the door, but the thief got in anyway.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "locking"
+        },
+        {
+          "key": "B",
+          "text": "to lock"
+        },
+        {
+          "key": "C",
+          "text": "lock"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Remember + gerundio = recordar algo que ya hice (cerré la puerta). La acción es anterior al recuerdo.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-014",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: remember / forget",
+      "question": "Choose the right option for the blank. Don't forget _____ your mother tonight.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to call"
+        },
+        {
+          "key": "B",
+          "text": "calling"
+        },
+        {
+          "key": "C",
+          "text": "call"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Forget + to-infinitivo = olvidarse de hacer algo (pendiente). Forget + -ing sería olvidar algo ya hecho.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-015",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: remember / forget",
+      "question": "Choose the right option for the blank. I'll never forget _____ the Eiffel Tower for the first time.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "seeing"
+        },
+        {
+          "key": "B",
+          "text": "to see"
+        },
+        {
+          "key": "C",
+          "text": "see"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Forget + gerundio = olvidar una experiencia ya vivida. 'Never forget seeing' = nunca voy a olvidar haberla visto.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-016",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: try",
+      "question": "Which sentence means 'to do something as an EXPERIMENT, to see what happens'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Try adding more salt; maybe it will taste better."
+        },
+        {
+          "key": "B",
+          "text": "I tried to lift the box, but it was too heavy."
+        },
+        {
+          "key": "C",
+          "text": "He tried to call her, but she didn't answer."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Try + gerundio = probar algo como experimento. Try + to-infinitivo = intentar, hacer un esfuerzo (las otras dos).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-017",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: regret",
+      "question": "Choose the right option for the blank. We regret _____ you that your flight has been cancelled.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to inform"
+        },
+        {
+          "key": "B",
+          "text": "informing"
+        },
+        {
+          "key": "C",
+          "text": "inform"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Regret + to-infinitivo = lamento tener que decir algo (anuncio formal). Con -ing sería lamentar algo que ya hice.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-018",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Cambio de sentido: regret",
+      "question": "Choose the right option for the blank. I regret _____ him my secret. Now everyone knows it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "telling"
+        },
+        {
+          "key": "B",
+          "text": "to tell"
+        },
+        {
+          "key": "C",
+          "text": "tell"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Regret + gerundio = lamentar algo ya hecho (le conté mi secreto y ahora todos lo saben).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-019",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Expresiones con to + -ing",
+      "question": "Choose the right option for the blank. I look forward to _____ from you soon.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "hearing"
+        },
+        {
+          "key": "B",
+          "text": "hear"
+        },
+        {
+          "key": "C",
+          "text": "to hear"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En 'look forward to', 'to' es una PREPOSICIÓN, así que sigue un gerundio (hearing). Misma regla: be used to, object to, in addition to.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-020",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Expresiones con to + -ing",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I'm looking forward to seeing you."
+        },
+        {
+          "key": "B",
+          "text": "I'm looking forward to see you."
+        },
+        {
+          "key": "C",
+          "text": "I'm looking forward seeing you."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Look forward TO + gerundio: hace falta la preposición to y el verbo en -ing.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-021",
+      "type": "choice",
+      "module": "U3",
+      "topic": "be used to vs used to",
+      "question": "Choose the right option for the blank. I live in Ushuaia now, so I'm used to _____ in cold weather.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "living"
+        },
+        {
+          "key": "B",
+          "text": "live"
+        },
+        {
+          "key": "C",
+          "text": "lived"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Be used to + gerundio = estar acostumbrado a. Acá 'to' es preposición.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-022",
+      "type": "choice",
+      "module": "U3",
+      "topic": "be used to vs used to",
+      "question": "Choose the right option for the blank. When I was young, I used to _____ in a small village.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "live"
+        },
+        {
+          "key": "B",
+          "text": "living"
+        },
+        {
+          "key": "C",
+          "text": "lived"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Used to + verbo BASE = solía (hábito pasado). 'To' forma parte del infinitivo.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-023",
+      "type": "true-false",
+      "module": "U3",
+      "topic": "be used to vs used to",
+      "question": "True or false: 'I'm used to working late' and 'I used to work late' mean the same.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "'I'm used to working late' = estoy acostumbrado a trabajar tarde (ahora). 'I used to work late' = solía trabajar tarde (ya no).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-024",
+      "type": "multiple",
+      "module": "U3",
+      "topic": "be used to vs used to",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She is used to living alone."
+        },
+        {
+          "key": "B",
+          "text": "I used to play the piano."
+        },
+        {
+          "key": "C",
+          "text": "He used to playing football."
+        },
+        {
+          "key": "D",
+          "text": "I'm used to work early."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Be used to + -ing; used to + verbo base. Las incorrectas mezclan las dos estructuras.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-025",
+      "type": "choice",
+      "module": "U3",
+      "topic": "let / make sin to",
+      "question": "Choose the right option for the blank. My parents let me _____ out late on weekends.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "stay"
+        },
+        {
+          "key": "B",
+          "text": "to stay"
+        },
+        {
+          "key": "C",
+          "text": "staying"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Let + objeto + verbo base (sin to).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-026",
+      "type": "choice",
+      "module": "U3",
+      "topic": "let / make sin to",
+      "question": "Choose the right option for the blank. The boss made us _____ overtime last week.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "work"
+        },
+        {
+          "key": "B",
+          "text": "to work"
+        },
+        {
+          "key": "C",
+          "text": "working"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En activa, make + objeto + verbo base, sin to.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-027",
+      "type": "choice",
+      "module": "U3",
+      "topic": "let / make sin to",
+      "question": "Choose the right option for the blank. We were made _____ overtime last week.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to work"
+        },
+        {
+          "key": "B",
+          "text": "work"
+        },
+        {
+          "key": "C",
+          "text": "working"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En pasiva, make recupera el to: 'were made TO work'.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-028",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Infinitivo: otros usos",
+      "question": "Choose the right option for the blank. She didn't show up. She seems _____ our meeting yesterday.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to have forgotten"
+        },
+        {
+          "key": "B",
+          "text": "to forget"
+        },
+        {
+          "key": "C",
+          "text": "forgetting"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Para algo ANTERIOR al momento de 'seems' se usa el infinitivo perfecto (to have + participio). 'Yesterday' confirma que es pasado.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-029",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Infinitivo: otros usos",
+      "question": "Choose the right option for the blank. The teacher told us _____ quiet.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to be"
+        },
+        {
+          "key": "B",
+          "text": "be"
+        },
+        {
+          "key": "C",
+          "text": "being"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Tell + objeto + to-infinitivo (también ask, advise, allow, want, expect, invite).",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-030",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Estructuras paralelas",
+      "question": "Choose the right option for the blank. She likes swimming, running and _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "reading"
+        },
+        {
+          "key": "B",
+          "text": "to read"
+        },
+        {
+          "key": "C",
+          "text": "read"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Estructura paralela: los elementos coordinados deben tener la misma forma. Si hay dos gerundios, el tercero también.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
+      "id": "pu3b-031",
+      "type": "choice",
+      "module": "U3",
+      "topic": "Verbos + -ing",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He enjoys to swim in the sea."
+        },
+        {
+          "key": "B",
+          "text": "She suggested going out for dinner."
+        },
+        {
+          "key": "C",
+          "text": "They avoid driving at night."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Enjoy exige gerundio: 'enjoys swimming'. Suggest y avoid + -ing están bien.",
+      "sourceFile": "Unidad 3 – Infinitivo y gerundio (guía de estudio)",
+      "sourceLine": "",
+      "area": "U3-B · Infinitivo y gerundio"
+    },
+    {
       "id": "pu4a-001",
       "type": "choice",
       "module": "U4",
@@ -1286,6 +3674,2940 @@
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
       "sourceLine": "",
       "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4b-001",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Who / which / whose",
+      "question": "Choose the right option for the blank. The man _____ lives next door is a doctor.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Se refiere a una persona y es el sujeto del verbo 'lives': who. 'Which' es para cosas y 'whose' indica posesión.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-002",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Who / which / whose",
+      "question": "Choose the right option for the blank. The book _____ I bought yesterday is very interesting.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "which"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Se refiere a una cosa (book): which. 'Who' es para personas y 'whose' no encaja porque no hay posesión.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-003",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Who / which / whose",
+      "question": "Choose the right option for the blank. That's the girl _____ bike was stolen.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whose"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "who's"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Indica posesión (la bici de la chica): whose + sustantivo. 'Who's' es 'who is/has' y no puede ir antes de 'bike'.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-004",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Who / which / whose",
+      "question": "Choose the right option for the blank. The author _____ book won the prize is French.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whose"
+        },
+        {
+          "key": "B",
+          "text": "who's"
+        },
+        {
+          "key": "C",
+          "text": "which"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Whose' = cuyo/a: la posesión va entre el relativo y el sustantivo (whose book). 'Who's' = who is.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-005",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Who / which / whose",
+      "question": "Choose the right option for the blank. The company _____ products are sold worldwide is Japanese.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whose"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Posesión (los productos de la compañía): whose products. 'Where' es solo para lugares y 'who' no admite sustantivo después.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-006",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Where / when / why",
+      "question": "Choose the right option for the blank. This is the city _____ I was born.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "where"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "who"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Antecedente de lugar (city) y la oración no necesita preposición: where. 'Which' solo serviría con preposición (in which).",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-007",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Where / when / why",
+      "question": "Choose the right option for the blank. I remember the day _____ we met.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "when"
+        },
+        {
+          "key": "B",
+          "text": "where"
+        },
+        {
+          "key": "C",
+          "text": "who"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Antecedente de tiempo (day): when. 'Where' es para lugares y 'who' para personas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-008",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Where / when / why",
+      "question": "Choose the right option for the blank. The restaurant _____ we had dinner last night is very expensive.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "where"
+        },
+        {
+          "key": "B",
+          "text": "when"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Antecedente de lugar (restaurant): where. 'When' es para tiempo y 'whose' para posesión.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-009",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Where / when / why",
+      "question": "Choose the right option for the blank. That's the reason _____ I left early.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "why"
+        },
+        {
+          "key": "B",
+          "text": "where"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de 'reason' se usa why. 'Where' no corresponde porque no es un lugar.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-010",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Omisión del relativo",
+      "question": "In which sentence can the relative pronoun be OMITTED?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The film (that) we saw last night was excellent."
+        },
+        {
+          "key": "B",
+          "text": "The man who called you is my boss."
+        },
+        {
+          "key": "C",
+          "text": "The woman who lives upstairs is very nice."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Si después del relativo viene un SUJETO (we), el relativo es objeto y se puede omitir. Si viene un VERBO (called, lives), el relativo es sujeto y es obligatorio.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-011",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Omisión del relativo",
+      "question": "True or false: In 'The car that I bought is red', the word 'that' can be omitted.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de 'that' viene un sujeto (I): el relativo es objeto de 'bought' y puede omitirse → 'The car I bought is red'.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-012",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Omisión del relativo",
+      "question": "True or false: In 'The woman who lives next door is a nurse', the word 'who' can be omitted.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "'Who' es el sujeto de 'lives' (después viene un verbo): los relativos sujeto NO se omiten.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-013",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Omisión del relativo",
+      "question": "True or false: In 'The book which I read was great', 'which' is the SUBJECT of 'read'.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "El sujeto de 'read' es 'I'. 'Which' es el objeto (qué leí), por eso podría omitirse.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-014",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Restrictivas y no restrictivas",
+      "question": "Choose the right option for the blank. My brother, _____ lives in Rome, is a chef.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "that"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con comas (información extra) nunca se usa 'that': se usa who (persona). 'Whose' exigiría un sustantivo después.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-015",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Restrictivas y no restrictivas",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "My car, which is red, is very old."
+        },
+        {
+          "key": "B",
+          "text": "My car, that is red, is very old."
+        },
+        {
+          "key": "C",
+          "text": "My car which, is red, is very old."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En las no restrictivas (con comas) se usa which, nunca that, y las comas rodean toda la cláusula.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-016",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Restrictivas y no restrictivas",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Madrid, that is the capital of Spain, is huge."
+        },
+        {
+          "key": "B",
+          "text": "Students who study hard usually pass."
+        },
+        {
+          "key": "C",
+          "text": "The man whose son is sick left early."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con comas no se puede usar 'that': debería ser 'which'. Las otras dos son restrictivas sin comas y están bien.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-017",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Restrictivas y no restrictivas",
+      "question": "True or false: In non-restrictive relative clauses (with commas) we never use 'that'.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Regla fija: en las no restrictivas se usa who/which/whose/where, nunca 'that', y el relativo nunca se omite.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-018",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Restrictivas y no restrictivas",
+      "question": "In 'Tourists who visit Paris love the food', the relative clause is:",
+      "choices": [
+        {
+          "key": "A",
+          "text": "restrictive: it gives essential information"
+        },
+        {
+          "key": "B",
+          "text": "non-restrictive: it gives extra information"
+        },
+        {
+          "key": "C",
+          "text": "a noun clause"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "No tiene comas: define de qué turistas se habla (información esencial) → restrictiva. Las no restrictivas llevan comas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-019",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Relativos con preposición",
+      "question": "Choose the right option for the blank. The person to _____ I spoke was very kind.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whom"
+        },
+        {
+          "key": "B",
+          "text": "that"
+        },
+        {
+          "key": "C",
+          "text": "which"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con preposición delante, para personas se usa whom ('to whom'). 'To that' no existe y 'which' es para cosas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-020",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Relativos con preposición",
+      "question": "Choose the right option for the blank. The teacher, _____ everyone respects, is retiring.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whom"
+        },
+        {
+          "key": "B",
+          "text": "whose"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es el objeto de 'respects' (todos respetan a la profesora) y es una persona: whom. 'Whose' exigiría un sustantivo y 'where' es lugar.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-021",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Relativos con preposición",
+      "question": "Choose the right option for the blank. She has two sons, _____ are doctors.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "both of whom"
+        },
+        {
+          "key": "B",
+          "text": "both of who"
+        },
+        {
+          "key": "C",
+          "text": "both of which"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de una preposición (of) el relativo para personas es 'whom'. 'Which' es para cosas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-022",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Relativos con preposición",
+      "question": "Choose the right option for the blank. The house _____ we lived when we were kids was demolished.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "where"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "what"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Antecedente de lugar sin preposición: where (= in which). 'Which' solo quedaría con 'in which', y 'what' no es relativo con antecedente.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-023",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Armar oraciones",
+      "question": "Which sentence combines 'I know a man. His brother is a famous actor.'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I know a man whose brother is a famous actor."
+        },
+        {
+          "key": "B",
+          "text": "I know a man who brother is a famous actor."
+        },
+        {
+          "key": "C",
+          "text": "I know a man which brother is a famous actor."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'His brother' es una posesión → whose + sustantivo. 'Who' y 'which' no pueden ir directamente antes de 'brother'.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-024",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Armar oraciones",
+      "question": "Which sentence combines 'The woman is my aunt. She called yesterday.'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The woman who called yesterday is my aunt."
+        },
+        {
+          "key": "B",
+          "text": "The woman whose called yesterday is my aunt."
+        },
+        {
+          "key": "C",
+          "text": "The woman which called yesterday is my aunt."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Es una persona y sujeto de 'called': who. 'Whose' exige sustantivo y 'which' es para cosas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-025",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Armar oraciones",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The boy who he broke the window ran away."
+        },
+        {
+          "key": "B",
+          "text": "The boy who broke the window ran away."
+        },
+        {
+          "key": "C",
+          "text": "The window that he broke was expensive."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El relativo YA es el sujeto: no se repite con 'he'. Sería 'The boy who broke...'. En la tercera, 'he' es el sujeto y 'that' (objeto) está bien.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4b-026",
+      "type": "multiple",
+      "module": "U4",
+      "topic": "Armar oraciones",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The lady whose dog barked all night complained."
+        },
+        {
+          "key": "B",
+          "text": "The film we saw last night was excellent."
+        },
+        {
+          "key": "C",
+          "text": "The people who they live there are friendly."
+        },
+        {
+          "key": "D",
+          "text": "My sister, that lives in Rome, is a nurse."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La primera usa whose correctamente y en la segunda se omitió un relativo objeto. 'Who they live' repite el sujeto, y 'that' no va entre comas.",
+      "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U4-B · Cláusulas relativas"
+    },
+    {
+      "id": "pu4c-001",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Choose the right option for the blank. I don't know where _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "he lives"
+        },
+        {
+          "key": "B",
+          "text": "does he live"
+        },
+        {
+          "key": "C",
+          "text": "lives he"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Dentro de una noun clause NO hay inversión ni 'do/does': orden de oración afirmativa (sujeto + verbo).",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-002",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Choose the right option for the blank. Tell me what time _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "it is"
+        },
+        {
+          "key": "B",
+          "text": "is it"
+        },
+        {
+          "key": "C",
+          "text": "does it"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Tell me + noun clause: sujeto + verbo ('it is'), sin la inversión de la pregunta directa.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-003",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Choose the right option for the blank. Could you tell me where _____?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "the station is"
+        },
+        {
+          "key": "B",
+          "text": "is the station"
+        },
+        {
+          "key": "C",
+          "text": "does the station"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La pregunta cortés lleva una noun clause: where + sujeto + verbo. 'Where is the station' es la pregunta directa.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-004",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I don't understand what he wants."
+        },
+        {
+          "key": "B",
+          "text": "I don't understand what does he want."
+        },
+        {
+          "key": "C",
+          "text": "I don't understand what wants he."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Noun clause = orden afirmativo, sin do/does y sin invertir sujeto y verbo.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-005",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Do you know how much does it cost?"
+        },
+        {
+          "key": "B",
+          "text": "Do you know how much it costs?"
+        },
+        {
+          "key": "C",
+          "text": "I know that she is right."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de 'Do you know' va una noun clause: 'how much it costs', sin 'does'.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-006",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Which option rewrites 'Where does he work?' as a noun clause?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I don't know where he works."
+        },
+        {
+          "key": "B",
+          "text": "I don't know where does he work."
+        },
+        {
+          "key": "C",
+          "text": "I don't know where he does work."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Noun clause: wh-word + sujeto + verbo conjugado (works). Ni inversión ni auxiliar.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-007",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Choose the right option for the blank. I know _____ she is right.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "that"
+        },
+        {
+          "key": "B",
+          "text": "what"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "That introduce una noun clause afirmativa. What y where preguntan por algo que no está en la oración.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-008",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Noun clauses sin inversión",
+      "question": "Choose the right option for the blank. _____ he said surprised everyone.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "What"
+        },
+        {
+          "key": "B",
+          "text": "That what"
+        },
+        {
+          "key": "C",
+          "text": "Which"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "What (= the thing that) funciona como sujeto de 'surprised'. 'That what' duplica el conector y 'which' no se usa así.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-009",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas adverbiales y causa",
+      "question": "Choose the right option for the blank. Call me _____ you arrive at the airport.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "as soon as"
+        },
+        {
+          "key": "B",
+          "text": "as long"
+        },
+        {
+          "key": "C",
+          "text": "so that"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "As soon as = en cuanto, apenas. 'As long' está incompleto (as long as) y 'so that' expresa propósito.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-010",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas adverbiales y causa",
+      "question": "Choose the right option for the blank. _____ the exam is over, I can finally relax.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Now that"
+        },
+        {
+          "key": "B",
+          "text": "Since that"
+        },
+        {
+          "key": "C",
+          "text": "Even now"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Now that = ahora que (causa con un cambio reciente). 'Since that' y 'even now' no forman esta estructura.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-011",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas adverbiales y causa",
+      "question": "Choose the right option for the blank. You can go out _____ you promise to be careful.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "as long as"
+        },
+        {
+          "key": "B",
+          "text": "although"
+        },
+        {
+          "key": "C",
+          "text": "unless"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "As long as = siempre y cuando (condición). Although marca contraste y unless significa lo contrario (a menos que prometas).",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-012",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas adverbiales y causa",
+      "question": "Choose the right option for the blank. _____ you're here, help me with this.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Since"
+        },
+        {
+          "key": "B",
+          "text": "Unless"
+        },
+        {
+          "key": "C",
+          "text": "Although"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Since = ya que (causa). Unless y although cambiarían el sentido.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-013",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "Choose the right option for the blank. He spoke _____ quickly that nobody understood him.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "so"
+        },
+        {
+          "key": "B",
+          "text": "such"
+        },
+        {
+          "key": "C",
+          "text": "very"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "So + adverbio/adjetivo + that. 'Such' necesita sustantivo y 'very' no forma una cláusula de resultado.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-014",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "Choose the right option for the blank. They are _____ nice people that everyone loves them.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "such"
+        },
+        {
+          "key": "B",
+          "text": "so"
+        },
+        {
+          "key": "C",
+          "text": "too"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Such + adjetivo + sustantivo (nice people) + that.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-015",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "Choose the right option for the blank. It was _____ an expensive car that we couldn't buy it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "such"
+        },
+        {
+          "key": "B",
+          "text": "so"
+        },
+        {
+          "key": "C",
+          "text": "much"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Such + a/an + adjetivo + sustantivo (an expensive car). Con adjetivo solo se usa so: 'so expensive'.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-016",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She was so tired that she fell asleep."
+        },
+        {
+          "key": "B",
+          "text": "She was such tired that she fell asleep."
+        },
+        {
+          "key": "C",
+          "text": "She was so tired than she fell asleep."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "So + adjetivo (tired) + THAT. 'Such' necesita sustantivo y 'than' se usa solo en comparativos.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-017",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "Choose the right option for the blank. It was such a cold day _____ we stayed home.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "that"
+        },
+        {
+          "key": "B",
+          "text": "than"
+        },
+        {
+          "key": "C",
+          "text": "as"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En la estructura de resultado (such... / so...) la cláusula de consecuencia empieza con 'that'.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-018",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Cláusulas de resultado: so / such",
+      "question": "True or false: 'Such' is followed by a noun phrase, while 'so' is followed by an adjective or an adverb.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "So + adjetivo/adverbio ('so heavy'). Such + (a/an) + (adjetivo) + sustantivo ('such a heavy box').",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-019",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Choose the right option for the blank. The teacher insisted that every student _____ the test.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "take"
+        },
+        {
+          "key": "B",
+          "text": "takes"
+        },
+        {
+          "key": "C",
+          "text": "took"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de insist, demand, require, request, propose + that va la forma base para todas las personas (sin -s). Descartá la opción con -s.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-020",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Choose the right option for the blank. It is important that she _____ late.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "not be"
+        },
+        {
+          "key": "B",
+          "text": "doesn't be"
+        },
+        {
+          "key": "C",
+          "text": "not to be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Subjuntivo negativo = NOT + verbo base: 'that she not be late'. 'Doesn't be' no existe.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-021",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Choose the right option for the blank. The company requires that all employees _____ a uniform.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "wear"
+        },
+        {
+          "key": "B",
+          "text": "wears"
+        },
+        {
+          "key": "C",
+          "text": "wearing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Require + that + sujeto + forma base (sin -s, aunque el sujeto sea 'all employees' o 'he').",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-022",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Choose the right option for the blank. They demanded that he _____ immediately.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "leave"
+        },
+        {
+          "key": "B",
+          "text": "leaves"
+        },
+        {
+          "key": "C",
+          "text": "left"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Demand + that + sujeto + verbo base. Ni -s ni pasado.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-023",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I suggest that he go to bed early."
+        },
+        {
+          "key": "B",
+          "text": "I suggest that he goes to bed early."
+        },
+        {
+          "key": "C",
+          "text": "I suggest that he to go to bed early."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Suggest + that + sujeto + forma base. La opción con -s es la trampa del examen: parece natural pero no es subjuntivo.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-024",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The judge demanded that he pays the fine."
+        },
+        {
+          "key": "B",
+          "text": "The doctor recommended that she rest."
+        },
+        {
+          "key": "C",
+          "text": "He proposed that the meeting be postponed."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de demand va la forma base: 'that he pay'. 'Rest' y 'be postponed' sí son forma base.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-025",
+      "type": "true-false",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "True or false: After 'suggest that', the verb of the third person singular takes -s.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Después de suggest/recommend/demand + that se usa la forma base: 'suggested that he stop', sin -s.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu4c-026",
+      "type": "multiple",
+      "module": "U4",
+      "topic": "Subjuntivo (base form)",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I propose that she join us."
+        },
+        {
+          "key": "B",
+          "text": "It is vital that every employee be informed."
+        },
+        {
+          "key": "C",
+          "text": "He suggested that I to leave."
+        },
+        {
+          "key": "D",
+          "text": "The manager requested that they arrives early."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Subjuntivo = that + sujeto + verbo base ('join', 'be informed'). 'To leave' y 'arrives' rompen la regla.",
+      "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U4-C · Cláusulas, resultado y subjuntivo"
+    },
+    {
+      "id": "pu5a-001",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva: presente y futuro",
+      "question": "Choose the right option for the blank. English _____ in many countries around the world.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is spoken"
+        },
+        {
+          "key": "B",
+          "text": "speaks"
+        },
+        {
+          "key": "C",
+          "text": "is speaking"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El sujeto (English) no realiza la acción: recibe 'hablar'. Pasiva = be + participio: 'is spoken'. 'Speaks' es activa y 'is speaking' es presente continuo activo.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-002",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva: presente y futuro",
+      "question": "Choose the right option for the blank. The tickets _____ to all the guests tomorrow.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "will be sent"
+        },
+        {
+          "key": "B",
+          "text": "will send"
+        },
+        {
+          "key": "C",
+          "text": "are sending"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los tickets no pueden enviar nada: hace falta pasiva en futuro (will + be + participio). 'Will send' y 'are sending' son activas.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-003",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva: progresivos",
+      "question": "Choose the right option for the blank. Don't go in! The room _____ right now.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is being painted"
+        },
+        {
+          "key": "B",
+          "text": "is painted"
+        },
+        {
+          "key": "C",
+          "text": "is painting"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Right now' pide una acción en curso: presente continuo pasivo = am/is/are + BEING + participio. 'Is painted' es presente simple (estado/costumbre) y 'is painting' es activa.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-004",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva: progresivos",
+      "question": "Choose the right option for the blank. At the time of the accident, the road _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "was being repaired"
+        },
+        {
+          "key": "B",
+          "text": "was repaired"
+        },
+        {
+          "key": "C",
+          "text": "were repairing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'At the time of' marca una acción en progreso en el pasado: past continuous pasivo = was/were + being + participio. 'Was repaired' sería una acción terminada y 'were repairing' es activa (la ruta no repara).",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-005",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva: perfectos",
+      "question": "Choose the right option for the blank. The report _____ yet. We still need two more days.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "hasn't been finished"
+        },
+        {
+          "key": "B",
+          "text": "hasn't finished"
+        },
+        {
+          "key": "C",
+          "text": "wasn't been finished"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Present perfect pasivo = have/has + BEEN + participio. 'Hasn't finished' es activa (el informe no se termina solo) y 'wasn't been' mezcla tiempos: nunca was + been.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-006",
+      "type": "true-false",
+      "module": "U5",
+      "topic": "Pasiva: perfectos",
+      "question": "True or false: The passive of 'They have cleaned the office' is 'The office has been cleaned'.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Present perfect pasivo = has/have + been + participio, y el objeto (the office) pasa a sujeto.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-007",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva con dos objetos (were given)",
+      "question": "Choose the right option for the blank. All the students _____ a certificate at the end of the course.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "were given"
+        },
+        {
+          "key": "B",
+          "text": "gave"
+        },
+        {
+          "key": "C",
+          "text": "were give"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los estudiantes reciben la acción: pasiva en pasado = were + participio de 'give' (given). 'Gave' es activa y 'give' no es participio.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-008",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva con dos objetos (were given)",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She was given a prize by the director."
+        },
+        {
+          "key": "B",
+          "text": "She was gave a prize by the director."
+        },
+        {
+          "key": "C",
+          "text": "She given a prize by the director."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pasiva = be + participio (3ª columna: given, no gave) y no puede faltar 'was'.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-009",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Agente (by)",
+      "question": "Choose the right option for the blank. The Mona Lisa was painted _____ Leonardo da Vinci.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "by"
+        },
+        {
+          "key": "B",
+          "text": "from"
+        },
+        {
+          "key": "C",
+          "text": "with"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El agente (quien hace la acción) se introduce con 'by'. 'With' se usa para el instrumento (painted with a brush).",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-010",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Agente (by)",
+      "question": "Which is the best passive of 'Someone stole my wallet yesterday'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "My wallet was stolen yesterday."
+        },
+        {
+          "key": "B",
+          "text": "My wallet was stole yesterday."
+        },
+        {
+          "key": "C",
+          "text": "My wallet stolen yesterday."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "No hace falta 'by someone' porque el agente es desconocido. Forma: was + participio (stolen, no el pasado 'stole'), y siempre con el verbo be.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-011",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Modales en pasiva",
+      "question": "Choose the right option for the blank. The documents must _____ before Friday.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "be signed"
+        },
+        {
+          "key": "B",
+          "text": "signed"
+        },
+        {
+          "key": "C",
+          "text": "be sign"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Modal pasivo = modal + BE + participio: 'must be signed'. Sin 'be' no hay pasiva y 'sign' no es participio.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-012",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Modales en pasiva",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The problem can solved easily."
+        },
+        {
+          "key": "B",
+          "text": "The problem can be solved easily."
+        },
+        {
+          "key": "C",
+          "text": "The problem should be discussed today."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Falta 'be': el modal pasivo es modal + be + participio (can BE solved). Las otras dos están bien armadas.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-013",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Transformar activa/pasiva",
+      "question": "Which sentence means the same as 'They built this church in 1850'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "This church was built in 1850."
+        },
+        {
+          "key": "B",
+          "text": "This church built in 1850."
+        },
+        {
+          "key": "C",
+          "text": "This church has been built in 1850."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Past simple activo → was/were + participio. 'Has been built' (present perfect) no se usa con una fecha concreta como 1850, y sin 'was' no hay pasiva.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-014",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Transformar activa/pasiva",
+      "question": "Which sentence means the same as 'They are repairing my car'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "My car is being repaired."
+        },
+        {
+          "key": "B",
+          "text": "My car is repaired."
+        },
+        {
+          "key": "C",
+          "text": "My car was being repaired."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Presente continuo activo → presente continuo pasivo: is + being + participio. 'Is repaired' pierde el progresivo y 'was being' cambia el tiempo a pasado.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-015",
+      "type": "true-false",
+      "module": "U5",
+      "topic": "Transformar activa/pasiva",
+      "question": "True or false: In 'The room is being cleaned', the word 'being' can be removed without changing the tense of the sentence.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Sin 'being' queda 'The room is cleaned' (presente simple pasivo). 'Being' es lo que marca el aspecto continuo en la pasiva.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-016",
+      "type": "multiple",
+      "module": "U5",
+      "topic": "Transformar activa/pasiva",
+      "question": "Select the TWO correct passive sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The thief was caught by the police."
+        },
+        {
+          "key": "B",
+          "text": "The cake has been eaten."
+        },
+        {
+          "key": "C",
+          "text": "The cake has been ate."
+        },
+        {
+          "key": "D",
+          "text": "The thief caught by the police."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pasiva = be + participio. 'Has been ate' usa el pasado (ate) en lugar del participio (eaten) y 'caught by the police' no tiene el verbo be.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-017",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pasiva de preguntas",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Where was the film shot?"
+        },
+        {
+          "key": "B",
+          "text": "Where did the film shot?"
+        },
+        {
+          "key": "C",
+          "text": "Where the film was shot?"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En preguntas pasivas el auxiliar be se invierte con el sujeto: 'Where WAS the film shot?'. 'Did' exige verbo base y la tercera no invierte.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-018",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: have / get + objeto + participio",
+      "question": "Choose the right option for the blank. I _____ my car repaired last week.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had"
+        },
+        {
+          "key": "B",
+          "text": "made"
+        },
+        {
+          "key": "C",
+          "text": "did"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Causativo de servicio: have/get + cosa + participio ('had my car repaired' = me lo repararon). 'Made' y 'did' no forman esta estructura.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-019",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: have / get + objeto + participio",
+      "question": "Choose the right option for the blank. We are going to _____ the house painted next month.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "paint"
+        },
+        {
+          "key": "C",
+          "text": "make"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Have the house painted' = contratar a alguien que lo pinte (have + cosa + participio). 'Paint the house painted' repite el verbo y 'make' no admite participio acá.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-020",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: have / get + objeto + participio",
+      "question": "What does 'I had my phone repaired' mean?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Someone repaired my phone for me."
+        },
+        {
+          "key": "B",
+          "text": "I repaired my phone myself."
+        },
+        {
+          "key": "C",
+          "text": "I wanted to repair my phone."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Have + cosa + participio indica que otra persona hace la acción por vos. Si lo hubieras arreglado vos, sería 'I repaired my phone'.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-021",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: have / get + objeto + participio",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I had cut my hair by the hairdresser yesterday."
+        },
+        {
+          "key": "B",
+          "text": "I had my hair cut yesterday."
+        },
+        {
+          "key": "C",
+          "text": "I got my hair cut yesterday."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Had cut my hair by the hairdresser' no es causativo (parece un past perfect con un 'by' imposible). Causativo correcto: have/get + my hair + cut.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-022",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: have + persona + base",
+      "question": "Choose the right option for the blank. She had the mechanic _____ the brakes.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "check"
+        },
+        {
+          "key": "B",
+          "text": "to check"
+        },
+        {
+          "key": "C",
+          "text": "checked"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Have + persona + verbo BASE (sin to): 'had the mechanic check'. Con 'to check' sería 'get the mechanic to check'.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-023",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: get + persona + to",
+      "question": "Choose the right option for the blank. Fran got his sister _____ him with the homework.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to help"
+        },
+        {
+          "key": "B",
+          "text": "help"
+        },
+        {
+          "key": "C",
+          "text": "helped"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Get + persona + TO-infinitivo (convencer o lograr que alguien haga algo): 'got his sister to help'.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-024",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: make / let",
+      "question": "Choose the right option for the blank. The teacher made the students _____ the exercise again.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "to do"
+        },
+        {
+          "key": "C",
+          "text": "doing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En activa, make + persona + verbo base (sin to), igual que let. 'To do' es el error típico.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-025",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causativos: make / let",
+      "question": "Choose the right option for the blank. The students were made _____ the exercise again.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to do"
+        },
+        {
+          "key": "B",
+          "text": "do"
+        },
+        {
+          "key": "C",
+          "text": "doing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En pasiva, make recupera el 'to': 'were made TO do'. En activa no lo lleva ('made them do').",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-026",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Impersonales (it is said / he is said to)",
+      "question": "Choose the right option for the blank. It _____ that the company will close next year.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is said"
+        },
+        {
+          "key": "B",
+          "text": "are said"
+        },
+        {
+          "key": "C",
+          "text": "is saying"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Estructura impersonal: It + is said/believed/thought/reported + that + oración. 'It' es singular (is), y 'is saying' no es una pasiva.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-027",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Impersonales (it is said / he is said to)",
+      "question": "Choose the right option for the blank. He is said _____ very rich.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to be"
+        },
+        {
+          "key": "B",
+          "text": "being"
+        },
+        {
+          "key": "C",
+          "text": "be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Estructura personal: sujeto + is said + to-infinitivo. Ni gerundio ni verbo base.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-028",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Impersonales (it is said / he is said to)",
+      "question": "Choose the right option for the blank. She is thought _____ the country last year.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to have left"
+        },
+        {
+          "key": "B",
+          "text": "to leave"
+        },
+        {
+          "key": "C",
+          "text": "to be left"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Para referirse a algo ANTERIOR al momento de 'is thought' se usa el infinitivo perfecto: to have + participio. 'To leave' sería simultáneo o futuro.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5a-029",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Impersonales (it is said / he is said to)",
+      "question": "Which sentence means the same as 'People say that he is a genius'?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He is said to be a genius."
+        },
+        {
+          "key": "B",
+          "text": "He says to be a genius."
+        },
+        {
+          "key": "C",
+          "text": "It is said he to be a genius."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Se puede decir 'It is said that he is a genius' o 'He is said to be a genius'. Mezclar 'It is said' con 'he to be' no existe, y 'he says' cambia el sujeto.",
+      "sourceFile": "Unidad 5 – Pasiva, causativos e impersonales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-A · Pasiva y causativos"
+    },
+    {
+      "id": "pu5b-001",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I work in a bank,\" she said. → She said she _____ in a bank.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "worked"
+        },
+        {
+          "key": "B",
+          "text": "had worked"
+        },
+        {
+          "key": "C",
+          "text": "was working"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Backshift: present simple → past simple. 'Had worked' sería el reporte de un past simple y 'was working' de un presente continuo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-002",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I am studying,\" he said. → He said he _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "was studying"
+        },
+        {
+          "key": "B",
+          "text": "is studying"
+        },
+        {
+          "key": "C",
+          "text": "had studied"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Present continuous → past continuous (was/were + -ing).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-003",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I saw him yesterday,\" she said. → She said she _____ him the day before.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had seen"
+        },
+        {
+          "key": "B",
+          "text": "has seen"
+        },
+        {
+          "key": "C",
+          "text": "would see"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Past simple → past perfect. 'Has seen' no retrocede el tiempo y 'would see' es el reporte de 'will see'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-004",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I have finished,\" he said. → He said he _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had finished"
+        },
+        {
+          "key": "B",
+          "text": "has finished"
+        },
+        {
+          "key": "C",
+          "text": "would finish"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Present perfect → past perfect (had + participio).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-005",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I will call you,\" she said. → She said she _____ me.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "would call"
+        },
+        {
+          "key": "B",
+          "text": "was calling"
+        },
+        {
+          "key": "C",
+          "text": "had called"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Will → would. Las otras opciones cambian el significado (acción en curso o ya hecha).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-006",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I can swim,\" he said. → He said he _____ swim.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "could"
+        },
+        {
+          "key": "B",
+          "text": "would"
+        },
+        {
+          "key": "C",
+          "text": "should"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Can → could (may → might, must → had to). 'Would' es el reporte de will y 'should' agrega consejo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-007",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Reported speech: tiempos",
+      "question": "Choose the right option for the blank. \"I must go,\" she said. → She said she _____ go.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had to"
+        },
+        {
+          "key": "B",
+          "text": "must to"
+        },
+        {
+          "key": "C",
+          "text": "has to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must → had to en discurso indirecto. 'Must to' no existe y 'has to' no retrocede el tiempo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-008",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Marcadores temporales y lugar",
+      "question": "Choose the right option for the blank. \"I'll see you tomorrow,\" he said. → He said he would see me _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "the next day"
+        },
+        {
+          "key": "B",
+          "text": "the day before"
+        },
+        {
+          "key": "C",
+          "text": "yesterday"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Tomorrow → the next day / the following day. 'The day before' (= yesterday) es el reporte de 'yesterday'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-009",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Marcadores temporales y lugar",
+      "question": "Choose the right option for the blank. \"I'm leaving now,\" he said. → He said he was leaving _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "then"
+        },
+        {
+          "key": "B",
+          "text": "here"
+        },
+        {
+          "key": "C",
+          "text": "tomorrow"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Now → then / at that time. 'Here' es lugar y 'tomorrow' cambia el tiempo de la acción.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-010",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Preguntas reportadas",
+      "question": "Choose the right option for the blank. \"Are you ready?\" → She asked me _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "if I was ready"
+        },
+        {
+          "key": "B",
+          "text": "was I ready"
+        },
+        {
+          "key": "C",
+          "text": "that I was ready"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Preguntas sí/no se reportan con if/whether y orden de afirmación. 'Was I ready' mantiene la inversión y 'that' es para afirmaciones.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-011",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Preguntas reportadas",
+      "question": "Choose the right option for the blank. \"Where do you live?\" → He asked me where _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I lived"
+        },
+        {
+          "key": "B",
+          "text": "did I live"
+        },
+        {
+          "key": "C",
+          "text": "do I live"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pregunta reportada: se mantiene la wh-word, SIN inversión ni 'do', y se retrocede el tiempo (lived).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-012",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Preguntas reportadas",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She asked me where I lived."
+        },
+        {
+          "key": "B",
+          "text": "She asked me where did I live."
+        },
+        {
+          "key": "C",
+          "text": "She asked me where I do live."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En preguntas reportadas no se usa el auxiliar do ni la inversión: orden de oración afirmativa.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-013",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Órdenes y pedidos",
+      "question": "Choose the right option for the blank. \"Close the door,\" he said. → He told me _____ the door.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to close"
+        },
+        {
+          "key": "B",
+          "text": "close"
+        },
+        {
+          "key": "C",
+          "text": "closing"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Orden reportada: tell/ask + objeto + to-infinitivo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-014",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Órdenes y pedidos",
+      "question": "Choose the right option for the blank. \"Don't be late,\" she said. → She told me _____ late.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "not to be"
+        },
+        {
+          "key": "B",
+          "text": "don't be"
+        },
+        {
+          "key": "C",
+          "text": "to not being"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Orden negativa reportada: tell + objeto + NOT + to + verbo base.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-015",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Verbos de reporte",
+      "question": "Choose the right option for the blank. \"You should see a doctor,\" she said. → She _____ me to see a doctor.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "advised"
+        },
+        {
+          "key": "B",
+          "text": "suggested"
+        },
+        {
+          "key": "C",
+          "text": "said"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Advise + objeto + to-infinitivo. 'Suggested me to' es incorrecto (suggest + that / -ing) y 'said me' no existe (se dice 'told me').",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-016",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Verbos de reporte",
+      "question": "Choose the right option for the blank. \"I didn't break the window,\" he said. → He _____ breaking the window.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "denied"
+        },
+        {
+          "key": "B",
+          "text": "refused"
+        },
+        {
+          "key": "C",
+          "text": "promised"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Deny + gerundio = negar haber hecho algo. Refuse y promise van con to-infinitivo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-017",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Verbos de reporte",
+      "question": "Which sentence is INCORRECT?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He said me that he was tired."
+        },
+        {
+          "key": "B",
+          "text": "He told me that he was tired."
+        },
+        {
+          "key": "C",
+          "text": "He said that he was tired."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Say no lleva objeto indirecto directo ('said to me'); con objeto se usa tell. 'Said me' es el error típico.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-018",
+      "type": "true-false",
+      "module": "U5",
+      "topic": "Reported speech: teoría",
+      "question": "True or false: In reported speech, 'must' normally becomes 'had to'.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must → had to (igual que can → could, may → might, will → would).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-019",
+      "type": "multiple",
+      "module": "U5",
+      "topic": "Reported speech: teoría",
+      "question": "Select the TWO correct sentences.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She asked if I was ready."
+        },
+        {
+          "key": "B",
+          "text": "He told me not to be late."
+        },
+        {
+          "key": "C",
+          "text": "She asked where did I live."
+        },
+        {
+          "key": "D",
+          "text": "He said me to close the door."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las correctas respetan if + orden afirmativo y tell + objeto + (not) to + base. 'Where did I live' mantiene la inversión y 'said me to' usa mal el verbo.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B"
+      ],
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-020",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Contraste: although / despite",
+      "question": "Choose the right option for the blank. _____ it was raining, we went out for a walk.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Although"
+        },
+        {
+          "key": "B",
+          "text": "Despite"
+        },
+        {
+          "key": "C",
+          "text": "However"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Although + CLÁUSULA (sujeto + verbo). Despite + sustantivo o -ing. 'However' une dos oraciones separadas.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-021",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Contraste: although / despite",
+      "question": "Choose the right option for the blank. _____ the rain, we went out for a walk.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Despite"
+        },
+        {
+          "key": "B",
+          "text": "Although"
+        },
+        {
+          "key": "C",
+          "text": "Because"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Despite + SUSTANTIVO (the rain). Although exigiría una cláusula con verbo y 'because' no expresa contraste.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-022",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Contraste: although / despite",
+      "question": "Choose the right option for the blank. Despite _____ tired, he kept working.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "being"
+        },
+        {
+          "key": "B",
+          "text": "he was"
+        },
+        {
+          "key": "C",
+          "text": "to be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Despite / in spite of + sustantivo o gerundio. Con una cláusula completa (he was) sería 'although'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-023",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Contraste: although / despite",
+      "question": "Choose the right option for the blank. It was expensive; _____, we bought it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "however"
+        },
+        {
+          "key": "B",
+          "text": "although"
+        },
+        {
+          "key": "C",
+          "text": "because"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "However (conector entre oraciones, con punto y coma o punto antes) marca contraste. Although se pega a una cláusula, no se usa después de ';'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-024",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causa y consecuencia",
+      "question": "Choose the right option for the blank. We stayed at home _____ the bad weather.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "because of"
+        },
+        {
+          "key": "B",
+          "text": "because"
+        },
+        {
+          "key": "C",
+          "text": "although"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Because of + sustantivo. Because + cláusula. Although marca contraste.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-025",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Causa y consecuencia",
+      "question": "Choose the right option for the blank. He didn't study; _____, he failed the test.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "therefore"
+        },
+        {
+          "key": "B",
+          "text": "however"
+        },
+        {
+          "key": "C",
+          "text": "although"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Therefore / as a result / consequently introducen una consecuencia. However marcaría contraste, y although no va después de ';'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-026",
+      "type": "choice",
+      "module": "U5",
+      "topic": "so / such",
+      "question": "Choose the right option for the blank. The box was _____ heavy that I couldn't lift it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "so"
+        },
+        {
+          "key": "B",
+          "text": "such"
+        },
+        {
+          "key": "C",
+          "text": "very"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "So + adjetivo + that. 'Such' exige sustantivo ('such a heavy box') y 'very heavy that' no forma una cláusula de resultado.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-027",
+      "type": "choice",
+      "module": "U5",
+      "topic": "so / such",
+      "question": "Choose the right option for the blank. It was _____ a heavy box that I couldn't lift it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "such"
+        },
+        {
+          "key": "B",
+          "text": "so"
+        },
+        {
+          "key": "C",
+          "text": "too"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Such + a/an + adjetivo + SUSTANTIVO + that. Como hay sustantivo (box), no va 'so'.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-028",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Acuerdo: so / neither",
+      "question": "Choose the right option for the blank. \"I love coffee.\" \"So _____ I.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "am"
+        },
+        {
+          "key": "C",
+          "text": "have"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "So + auxiliar + sujeto; el auxiliar copia el verbo de la oración (love → do).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-029",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Acuerdo: so / neither",
+      "question": "Choose the right option for the blank. \"I don't smoke.\" \"Neither _____ I.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "don't"
+        },
+        {
+          "key": "C",
+          "text": "am"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Neither ya es negativo: el auxiliar va en afirmativo (do). 'Neither don't I' sería doble negación.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-030",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pares correlativos",
+      "question": "Choose the right option for the blank. She is not only smart _____ also kind.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "but"
+        },
+        {
+          "key": "B",
+          "text": "and"
+        },
+        {
+          "key": "C",
+          "text": "or"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El par fijo es not only... but also.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-031",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Pares correlativos",
+      "question": "Choose the right option for the blank. Neither the manager _____ the employees knew about the problem.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "nor"
+        },
+        {
+          "key": "B",
+          "text": "or"
+        },
+        {
+          "key": "C",
+          "text": "and"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El par fijo es neither... nor.",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pu5b-032",
+      "type": "choice",
+      "module": "U5",
+      "topic": "Negación",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I didn't see anybody."
+        },
+        {
+          "key": "B",
+          "text": "I didn't see nobody."
+        },
+        {
+          "key": "C",
+          "text": "I not see anybody."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "No existe la doble negación: con verbo negativo se usa any- (anybody); con verbo afirmativo, no- (I saw nobody).",
+      "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
+      "sourceLine": "",
+      "area": "U5-B · Reported speech y conectores"
     }
   ]
 }

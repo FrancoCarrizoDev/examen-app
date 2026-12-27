@@ -6,10 +6,10 @@
     "byModule": {
       "U1": 85,
       "U2": 58,
-      "U3": 57,
-      "U4": 32,
+      "U3": 54,
+      "VO": 101,
+      "U4": 33,
       "U5": 29,
-      "VO": 99,
       "RC": 74
     },
     "byType": {
@@ -82,7 +82,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Las short answers afirmativas no se contraen: 'Yes, it is' (no 'Yes, it's').",
+      "justification": "En una respuesta corta afirmativa no se contrae: 'Yes, it is' (nunca 'Yes, it's'). 'Is it' es orden de pregunta y 'it does' respondería a una pregunta con 'does', no con 'is'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -116,7 +116,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Short answer negativa con 'be' en primera persona: 'No, I'm not'. 'Amn't' no existe en inglés estándar.",
+      "justification": "Respuesta corta negativa con 'be' para 'I': 'No, I'm not'. 'Amn't' no existe en inglés estándar, y 'I don't' respondería a una pregunta con 'do', pero acá preguntan con 'are'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -218,7 +218,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Short answer negativa de present progressive con sujeto plural: 'No, they're not' (o 'they aren't').",
+      "justification": "La pregunta empieza con 'Are', así que la respuesta corta usa 'be': 'No, they're not' (o 'they aren't'). 'They don't' respondería a 'Do...?' y 'he isn't' es para una sola persona.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -252,7 +252,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "La respuesta 'Yes, they are' pide una pregunta con 'be' en plural: 'Are Jimmy and Fred brothers?'.",
+      "justification": "La respuesta 'Yes, they are' pide una pregunta con 'are': verbo + sujeto + resto. 'Is' es singular, 'Do' no va con 'be', y en 'Jimmy and Fred are brothers' falta invertir el orden. 'Brother' tendría que ser plural.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -295,7 +295,7 @@
       "id": "ing-009",
       "type": "choice",
       "module": "U1",
-      "topic": "Verb to be",
+      "topic": "Past simple",
       "question": "Choose the right option for the blank. A: How was the show last night, Karen? B: Wow! It _____ fantastic! We really had a great time.",
       "choices": [
         {
@@ -323,13 +323,13 @@
       "justification": "Habla de 'last night': pasado de 'be' en tercera persona singular, 'was'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Presente (be, simple, progressive)"
+      "area": "Pasado (simple y progressive)"
     },
     {
       "id": "ing-010",
       "type": "choice",
       "module": "U1",
-      "topic": "Verb to be",
+      "topic": "Past simple",
       "question": "Choose the right option for the blank. A: How was the movie? B: It _____ very good. I was disappointed!",
       "choices": [
         {
@@ -357,13 +357,13 @@
       "justification": "'I was disappointed' indica que no fue buena: pasado negativo de 'be' singular, 'wasn't'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Presente (be, simple, progressive)"
+      "area": "Pasado (simple y progressive)"
     },
     {
       "id": "ing-011",
       "type": "choice",
       "module": "U1",
-      "topic": "Verb to be",
+      "topic": "Past simple",
       "question": "Choose the right option for the blank. A: Where _____ you last week? B: I _____ away on business.",
       "choices": [
         {
@@ -391,13 +391,13 @@
       "justification": "Pasado de 'be': 'you were' (siempre 'were' con you) y 'I was'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Presente (be, simple, progressive)"
+      "area": "Pasado (simple y progressive)"
     },
     {
       "id": "ing-012",
       "type": "choice",
       "module": "U1",
-      "topic": "Verb to be",
+      "topic": "Past simple",
       "question": "Which of the following options is the verb TO BE conjugated in the past?",
       "choices": [
         {
@@ -425,7 +425,7 @@
       "justification": "'Was' es la forma conjugada de 'be' en pasado. 'Be' es el infinitivo, 'been' el participio y 'being' el gerundio.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Presente (be, simple, progressive)"
+      "area": "Pasado (simple y progressive)"
     },
     {
       "id": "ing-013",
@@ -456,7 +456,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pregunta en present simple (rutina: 'every morning') con sujeto de tercera persona singular: auxiliar 'does'.",
+      "justification": "'Every morning' marca una rutina: present simple. Con Sheila (= she) el auxiliar de la pregunta es 'does'. 'Do' es para I/you/we/they, 'did' es pasado, y 'is' no va con un verbo en forma base ('go').",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -558,7 +558,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "La short answer repite el auxiliar de la pregunta: 'Does...?' → 'Yes, she does'.",
+      "justification": "La respuesta corta repite el auxiliar de la pregunta: 'Does...?' → 'Yes, she does'. No se repite el verbo principal ('she plays') ni se cambia por 'is'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -903,7 +903,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "La respuesta 'Yes, I am... I'm not working' muestra present progressive: Are + you + working.",
+      "justification": "La respuesta 'Yes, I am' indica que la pregunta empieza con 'Are you'. Es present progressive: are + you + verbo con -ing. 'Do you work' es una pregunta correcta, pero se respondería 'Yes, I do'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -1039,7 +1039,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'What are you doing?' pregunta por una acción en curso: present progressive 'I'm cooking'.",
+      "justification": "'What are you doing?' pregunta por algo que está pasando ahora: 'I'm cooking' (am + verbo con -ing). 'I cook' sería una costumbre, y a 'cooking' solo le falta el 'am'.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"
@@ -1197,7 +1197,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Present progressive con valor de futuro para planes: 'Are you doing anything after class?'. 'You going to do' no tiene auxiliar.",
+      "justification": "El present progressive (be + -ing) sirve para planes ya arreglados: 'Are you doing anything after class?'. En 'You going to do' falta el 'are', y 'Did you do' pregunta por el pasado.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Futuro"
@@ -1283,7 +1283,7 @@
         },
         {
           "key": "B",
-          "text": "am doing"
+          "text": "am do"
         },
         {
           "key": "C",
@@ -1299,7 +1299,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Decisión no planificada todavía ('I don't know what...'): futuro con 'will'.",
+      "justification": "Todavía no decidió qué va a hacer ('I don't know what...'): futuro con 'will' + verbo base. 'Did' es pasado, 'have done' es present perfect y 'am do' mezcla dos formas. En la vida real también se escucha 'what I'm going to do', pero no está entre las opciones.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Futuro"
@@ -1441,7 +1441,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Past simple afirmativo = verbo + -ed (regulares). 'Has arrested' es present perfect. Trampa confirmada en exámenes reales.",
+      "justification": "Past simple afirmativo de un verbo regular = verbo + -ed: 'arrested'. 'Has arrested' es present perfect, 'arrest' es presente, y después de 'did' el verbo iría en forma base, sin -ed. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasado (simple y progressive)"
@@ -1611,7 +1611,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Acción en progreso en un momento del pasado, interrumpida por otra (la llamada): past progressive 'was watching'.",
+      "justification": "Estaba en medio de una acción (mirar el programa) cuando sonó el teléfono: past progressive = was/were + verbo con -ing. Con 'I' va 'was'. 'Watched' presentaría la acción como algo terminado, no en curso.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasado (simple y progressive)"
@@ -1747,7 +1747,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Past progressive interrogativo: were + you + -ing. Con 'you' siempre 'were'.",
+      "justification": "'Having' ya lleva -ing, así que falta el auxiliar 'be' en pasado ('last night'): 'were', porque el sujeto es 'you'. 'Did' iría con el verbo base ('did you have') y 'are' es presente.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasado (simple y progressive)"
@@ -1849,7 +1849,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "En estilo indirecto con verbo de reporte en pasado ('said') hay backshift: is raining → was raining.",
+      "justification": "Cuando contás lo que alguien dijo y el verbo que lo introduce está en pasado ('she said'), el tiempo retrocede un paso: 'It is raining' → she said it WAS raining.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasado (simple y progressive)"
@@ -1917,7 +1917,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Already', 'yet', 'just', 'ever', 'never', 'so far' acompañan al present perfect. Los demás marcan un pasado terminado.",
+      "justification": "'Already' (ya), 'yet', 'just', 'ever', 'never' y 'so far' acompañan al present perfect. 'Yesterday', 'ago', 'last week' e 'in 2010' marcan un momento terminado y piden past simple.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -1951,7 +1951,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'So far' (hasta ahora) conecta pasado y presente: típico del present perfect.",
+      "justification": "'So far' (hasta ahora) une el pasado con el presente: es típico del present perfect. 'Before' (antes) es la trampa real: puede aparecer con present perfect ('I've seen it before'), pero también con otros tiempos, así que no lo identifica. 'Last year' y 'ago' van con past simple.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2062,7 +2062,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Experiencias de vida sin momento definido: present perfect. Sujeto singular → 'has had'.",
+      "justification": "Cuenta experiencias de vida sin decir cuándo: present perfect = has/have + participio. Josie = she → 'has', y el participio de 'have' es 'had': 'has had'. 'Have had' es para I/you/we/they.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2130,7 +2130,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pregunta por experiencias ('never', 'just once'): present perfect con 'ever' → Have you ever used...?",
+      "justification": "Pregunta por una experiencia en la vida: Have + you + ever + participio ('used'). La respuesta 'No, never' lo confirma. En 'Have you ever use' el verbo no está en participio.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2198,7 +2198,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Acción que empezó en el pasado y continúa ('still'), con 'for': present perfect.",
+      "justification": "'For 15 years' + 'I am still learning' = empezó en el pasado y sigue hoy: present perfect ('have worked'). 'Worked' diría que ya no trabaja ahí, y el presente ('work') no se usa con 'for' para contar cuánto hace.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2340,7 +2340,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Acción de duración ('for ten hours') anterior a otra pasada ('when I woke her'): past perfect progressive.",
+      "justification": "Durmió diez horas ANTES de otro hecho pasado ('when I woke her'). Para marcar esa duración: had been + verbo con -ing (past perfect progressive). 'Has been sleeping' llega hasta el presente, no hasta un momento pasado.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2374,7 +2374,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Duración de una acción hasta un momento del pasado ('when we met'): past perfect progressive.",
+      "justification": "Mide cuánto tiempo venía pasando algo hasta un momento del pasado ('when we met'): had been + verbo con -ing. 'Have been working' mediría hasta hoy.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2384,7 +2384,7 @@
       "type": "choice",
       "module": "U1",
       "topic": "Past perfect",
-      "question": "When we arrived at the theatre, Carole had already picked up the tickets and was waiting near the entrance. She was very angry because she _____ for more than half an hour.",
+      "question": "Choose the right option for the blank. When we arrived at the theatre, Carole had already picked up the tickets and was waiting near the entrance. She was very angry because she _____ for more than half an hour.",
       "choices": [
         {
           "key": "A",
@@ -2408,7 +2408,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Duración hasta un punto del pasado ('when we arrived'): past perfect progressive.",
+      "justification": "La espera empezó antes de que llegáramos y duró más de media hora: had been + verbo con -ing. 'Has been waiting' mediría hasta el presente, pero la historia está en pasado ('arrived', 'was').",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2442,7 +2442,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Acción anterior a otra acción pasada ('the evening before'): past perfect.",
+      "justification": "Hay dos momentos pasados: el tren (ayer) y la fiesta (la noche anterior). Lo que pasó PRIMERO va en past perfect: had + participio → 'had been'. 'Have been' conectaría con el presente.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2548,7 +2548,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Experiencia anterior a otro hecho pasado ('before she moved'): past perfect.",
+      "justification": "No haber vivido en una gran ciudad es anterior a mudarse ('before she moved'), que ya es pasado: past perfect = had + never + participio. 'Has never lived' llegaría hasta hoy, y hoy vive en Nueva York.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Perfectos"
@@ -2728,7 +2728,7 @@
       "type": "choice",
       "module": "U1",
       "topic": "Imperativo",
-      "question": "Read the list and decide the function of the verbs in bold: \"1. READ all of these steps before doing anything. 2. USE the crayon to make a large X... 3. RIP off a small piece of the paper. 4. PUT your head down on your desk. 5. STAND up and wave.\"",
+      "question": "Read the list and decide the function of the verbs in CAPITALS: \"1. READ all of these steps before doing anything. 2. USE the crayon to make a large X... 3. RIP off a small piece of the paper. 4. PUT your head down on your desk. 5. STAND up and wave.\"",
       "choices": [
         {
           "key": "A",
@@ -2944,7 +2944,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Fries' y 'cookie' se pueden contar. Agua, jugo, arroz, leche, sal: incontables. Trampa confirmada en exámenes reales.",
+      "justification": "Contable = se puede contar por unidades: 'one cookie, two cookies'; 'fries' son papas fritas, también contables. Agua, jugo, arroz, pan, leche, queso, sal y azúcar son incontables: se miden, no se cuentan. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -2978,7 +2978,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Cheese' y 'pasta' son incontables (se usa 'some cheese', 'much pasta').",
+      "justification": "'Cheese' y 'pasta' son incontables en general: se dice 'some cheese', 'much pasta'. En los demás pares todo se cuenta por unidad: apples, eggs, cookies, sandwiches, tomatoes, potatoes, fries, carrots.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3012,7 +3012,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Bottle of milk' es contable: se cuentan las botellas. El resto son incontables. Trampa confirmada en exámenes reales.",
+      "justification": "'Bottle of milk' es contable porque se cuentan las botellas (two bottles of milk), aunque 'milk' sola sea incontable. Vino, arroz y pan son incontables. 'Salad' puede ser contable ('two salads'), pero la cátedra la toma como incontable. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -3108,7 +3108,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Milk' es incontable: sirve 'a lot of'. 'Many', 'a few', 'several' van con contables.",
+      "justification": "'Milk' es incontable. 'A lot of' sirve para contables e incontables. 'Many', 'a few', 'several' y 'a couple' solo van con cosas que se cuentan.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3142,7 +3142,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Telephone calls' es contable plural: 'a few'.",
+      "justification": "'Calls' es plural y contable: 'a few' (algunas, unas pocas). 'A little' y 'much' son para incontables, 'any' va en negativas y preguntas, y a 'a lot' le falta 'of'.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3210,7 +3210,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "En oraciones negativas se usa 'any'.",
+      "justification": "En oraciones negativas ('there aren't') se usa 'any'. 'Some' va en afirmativas, y 'no' repetiría la negación.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3278,7 +3278,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Expresión fija: 'a lot of money'.",
+      "justification": "'A lot of money' = mucho dinero. El 'of' ya está en la oración, así que falta 'a lot'. 'Many' y 'a few' son para cosas que se cuentan, y 'money' es incontable; 'much' no va seguido de 'of money'. 'Lots of money' también es correcto en inglés, pero la clave del examen es 'a lot'.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3380,7 +3380,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Negativa singular: 'There isn't a TV'. El contexto (está en el living) pide negación.",
+      "justification": "El televisor está en el living, o sea que NO está en el dormitorio: hace falta negación. Con 'a TV' (singular) va 'There isn't'. 'There aren't' es plural, e 'It isn't' no expresa existencia (hay / no hay).",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3414,7 +3414,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pregunta por existencia de algo singular: 'Is there...?'.",
+      "justification": "Para preguntar si hay algo se usa 'there + be'. 'A toilet' es singular: 'Is there...?'. 'There is' es orden de afirmación y 'Is it' pregunta qué es algo, no si existe.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3720,11 +3720,11 @@
         },
         {
           "key": "E",
-          "text": "a"
+          "text": "an"
         }
       ],
       "correctKey": "A",
-      "justification": "Restaurante singular y cercano (están ahí): 'this'.",
+      "justification": "Habla de un restaurante singular y concreto, en el que está: 'this restaurant'. 'These' y 'those' son plurales, 'them' no va delante de un sustantivo y 'an' solo va antes de sonido de vocal.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Sustantivos, cuantificadores y artículos"
@@ -3758,7 +3758,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Plural terminado en -s: el posesivo solo agrega apóstrofo (brothers'). Trampa confirmada en exámenes reales.",
+      "justification": "El auto es de los dos hermanos. Si el plural ya termina en -s, el posesivo agrega solo el apóstrofo: brothers'. 'Brother's' sería de UN solo hermano (no coincide con 'two brothers') y 'brothers's' no existe. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4390,7 +4390,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Para modificar un verbo se usa el adverbio; el de 'good' es irregular: 'well'.",
+      "justification": "Describe CÓMO juega (modifica al verbo 'plays'), así que va un adverbio. El adverbio de 'good' es irregular: 'well'. 'Good' es adjetivo y describe sustantivos (a good player); 'better' compara y no va con 'very'.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4424,7 +4424,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Modifica al verbo 'shouted': adverbio de modo en -ly.",
+      "justification": "Describe CÓMO gritó la gente (modifica al verbo 'shouted'): adverbio, que suele terminar en -ly. 'Excited' y 'exciting' son adjetivos y 'excitement' es sustantivo.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4458,7 +4458,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Simple' es adjetivo (describe cómo se volvió vender el auto) y 'remarkably' es un adverbio que lo intensifica.",
+      "justification": "'Simple' es adjetivo (describe cómo se volvió vender el auto) y 'remarkably' es un adverbio que lo intensifica. Ojo: en el preguntero de 2021 la clave de una versión de esta pregunta es 'adjectives', pero no se ve qué palabras estaban marcadas; fijate en cuáles te preguntan.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4672,7 +4672,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Ubicación cercana: 'near the park'. 'On the park' no tiene sentido. Trampa confirmada en exámenes reales.",
+      "justification": "'Near' = cerca de. 'On' es sobre una superficie, 'in' es adentro e 'into' es movimiento hacia adentro. 'On the park' es la trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4702,11 +4702,11 @@
         },
         {
           "key": "E",
-          "text": "at"
+          "text": "between"
         }
       ],
       "correctKey": "A",
-      "justification": "'Next to' = al lado de.",
+      "justification": "'Next to' = al lado de. 'In' e 'into' significan adentro, 'on' es encima, y 'between' (entre) necesita dos cosas.",
       "sourceFile": "Unidad 2 – Sustantivos, pronombres, adjetivos y adverbios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pronombres, adjetivos y adverbios"
@@ -4774,7 +4774,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Should' da consejos o recomendaciones. La obligación es 'must' o 'have to'.",
+      "justification": "'Should' = debería: sirve para dar consejos. Obligación: 'must' / 'have to'. Prohibición: 'mustn't'. Habilidad y permiso: 'can'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -4842,7 +4842,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'My recommendation is...' pide un consejo: 'should'. 'Have to' es obligación. Trampa confirmada en exámenes reales.",
+      "justification": "'My recommendation is...' anuncia un consejo: 'should' + verbo base. 'Have to' es obligación, y después de 'must' nunca va 'to'. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -4876,7 +4876,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Requisito u obligación: 'have to' (con 'you' es 'have', no 'has').",
+      "justification": "Es un requisito: 'have to' = tener que. Con 'you' va 'have', no 'has'. 'Should' no lleva 'to', y 'don't have to' diría que no hace falta.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5000,7 +5000,7 @@
         }
       ],
       "correctKey": "B",
-      "justification": "'Don't have to' no expresa prohibición sino falta de necesidad. Lo que se opone a la obligación como prohibición es 'mustn't'.",
+      "justification": "Parece el contrario, pero la cátedra lo marca falso: 'have to' = es obligatorio; 'don't have to' = no es necesario (podés hacerlo si querés). Para prohibir se usa 'mustn't'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5236,7 +5236,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "La cátedra lo marca como verdadero: 'can't' expresa posibilidad en negativo, es decir una deducción de imposibilidad.",
+      "justification": "La cátedra lo marca como verdadero: 'can't' expresa aquí posibilidad en negativo. Es una deducción: con 20 años, es imposible que ya sea médica. No habla de habilidad ni de permiso.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5322,8 +5322,8 @@
     {
       "id": "ing-158",
       "type": "choice",
-      "module": "U3",
-      "topic": "Modales",
+      "module": "VO",
+      "topic": "Expresiones cotidianas",
       "question": "Which option is appropriate for introducing a person to another for the first time?",
       "choices": [
         {
@@ -5349,15 +5349,15 @@
       ],
       "correctKey": "A",
       "justification": "Para presentar a alguien se usa 'This is...'.",
-      "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Modales"
+      "area": "Vocabulario: vida diaria"
     },
     {
       "id": "ing-159",
       "type": "choice",
-      "module": "U3",
-      "topic": "Modales",
+      "module": "VO",
+      "topic": "Expresiones cotidianas",
       "question": "Which option explains the function of the sentence: \"That's a great idea!\"?",
       "choices": [
         {
@@ -5383,9 +5383,9 @@
       ],
       "correctKey": "A",
       "justification": "'That's a great idea!' es la respuesta típica para aceptar una sugerencia o invitación.",
-      "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
+      "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Modales"
+      "area": "Vocabulario: vida diaria"
     },
     {
       "id": "ing-160",
@@ -5416,7 +5416,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Must/might/can't have done' especulan sobre el pasado con distinto grado de certeza.",
+      "justification": "Modal + have + participio habla del pasado con distinto grado de seguridad: 'must have' (casi seguro que sí), 'might have' (quizás), 'can't have' (casi seguro que no).",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5450,7 +5450,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Patrón: modal + HAVE (nunca 'has') + participio. 'Should has told' es incorrecto.",
+      "justification": "El patrón es modal + HAVE + participio, siempre 'have' y nunca 'has': por eso 'should has told' está mal. La cátedra cuenta 'can have finished' porque respeta el patrón, aunque en la práctica se usa casi solo en negativas y preguntas ('can't have finished').",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -5490,7 +5490,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Modal en pasado = modal + have + participio pasado.",
+      "justification": "Modal en pasado = modal + have + participio. En 'should came', 'could drove' y 'must went' falta 'have', y además el verbo está en past simple en vez de participio.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -5504,7 +5504,7 @@
       "type": "choice",
       "module": "U3",
       "topic": "Modales en pasado",
-      "question": "Which is the past form of the modal in bold, typical to express criticism and disappointment? \"The girl SHOULD TELL her mum whenever she has a problem at school.\"",
+      "question": "Which is the past form of the modal in CAPITALS, typical to express criticism and disappointment? \"The girl SHOULD TELL her mum whenever she has a problem at school.\"",
       "choices": [
         {
           "key": "A",
@@ -5528,7 +5528,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Crítica sobre algo que no se hizo: should + have + participio.",
+      "justification": "Critica algo que no se hizo ('debería haberle contado'): should + have + participio. El participio de 'tell' es 'told'. Nunca 'has', aunque el sujeto sea 'the girl'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5562,7 +5562,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Crítica o lamento sobre el pasado: should have + participio.",
+      "justification": "Ya está en el embotellamiento, así que se lamenta algo que no hizo: 'should have left' = debería haber salido. 'Should leave' es un consejo para ahora, y después de un modal va 'have', nunca 'has'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5596,7 +5596,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Deducción casi segura sobre el pasado: must have + participio.",
+      "justification": "Sin animales para cargar piedra, es casi seguro que tardaron mucho: must have + participio. 'Can't have' diría que es imposible, justo lo contrario. En 'should taken' y 'mustn't taken' falta 'have'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5630,7 +5630,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Perhaps' = posibilidad en el pasado → might have + participio.",
+      "justification": "'Perhaps' = quizás. Posibilidad sobre el pasado: might have + participio ('left' es el participio de 'leave'). 'Must leave' es una obligación y 'can't have left' es imposible, no quizás.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5698,7 +5698,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Sospecha sobre el pasado ('I think'): might have + participio.",
+      "justification": "'I think' muestra una sospecha, no una certeza, y la acción ya pasó: might have + participio. 'Might take' hablaría del futuro, y 'can't have taken' diría que es imposible.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Modales"
@@ -5708,7 +5708,7 @@
       "type": "choice",
       "module": "U3",
       "topic": "Modales en pasado",
-      "question": "Which is the present form of the modal in bold? \"You NEEDN'T HAVE TOLD Mary the truth about Jeremy.\"",
+      "question": "Which is the present form of the modal in CAPITALS? \"You NEEDN'T HAVE TOLD Mary the truth about Jeremy.\"",
       "choices": [
         {
           "key": "A",
@@ -5774,8 +5774,8 @@
     {
       "id": "ing-171",
       "type": "choice",
-      "module": "U3",
-      "topic": "Modales en pasado",
+      "module": "U4",
+      "topic": "Condicionales",
       "question": "Choose the correct option to complete the sentence: \"What _____ differently if you had to do this again?\"",
       "choices": [
         {
@@ -5800,10 +5800,10 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Situación hipotética ('if you had to'): would + sujeto + verbo base en preguntas.",
-      "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
+      "justification": "Es una situación imaginaria ('if you had to' = si tuvieras que). En la parte del resultado va 'would' + verbo base y, como es pregunta, 'would' va antes del sujeto: What would you do...? 'You would do' no invierte el orden.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
-      "area": "Modales"
+      "area": "Condicionales"
     },
     {
       "id": "ing-172",
@@ -5834,7 +5834,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Decide' va seguido de infinitivo con 'to'.",
+      "justification": "Después de 'decide' el segundo verbo va con 'to' + verbo base: decided to buy. Lo mismo con want, plan, agree, hope y promise. Con -ing van otros: suggest, avoid, deny, enjoy.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -5868,7 +5868,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Learn' + infinitivo con 'to'.",
+      "justification": "'Learn' va seguido de 'to' + verbo base: learning to speak. 'Speaking' es la trampa, porque ya hay un -ing cerca ('is learning'), pero ese pertenece al primer verbo.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -5902,7 +5902,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Suggest' va seguido de gerundio (-ing). Trampa confirmada en exámenes reales.",
+      "justification": "Después de 'suggest' va el verbo con -ing: suggested spending. Nunca 'suggest to spend', aunque en castellano digamos 'sugirió pasar'. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -5970,7 +5970,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Avoid' va seguido de gerundio.",
+      "justification": "'Avoid' (evitar) va seguido de un verbo con -ing: avoid going. Igual que suggest, deny, enjoy, finish y mind.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6004,7 +6004,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Deny' va seguido de gerundio.",
+      "justification": "'Deny' (negar) va seguido de un verbo con -ing: denied killing. Igual que suggest, avoid, enjoy, finish y mind.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6038,7 +6038,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Una actividad como sujeto de la oración se expresa con gerundio.",
+      "justification": "Cuando una acción es el sujeto de la oración va con -ing (gerundio): 'Using her smartphone' = usar el celular. En castellano usamos el infinitivo, por eso 'Use' parece bien, pero no lo es.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6072,7 +6072,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El gerundio funciona como sustantivo y sujeto.",
+      "justification": "La acción es el sujeto de 'isn't difficult': va con -ing (gerundio): 'Painting isn't difficult'. El verbo base 'Paint' solo sería una orden.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6106,7 +6106,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El gerundio funciona como sustantivo (aquí, sujeto).",
+      "justification": "'Smoking' es el sujeto de la oración: nombra una actividad, así que funciona como sustantivo ('Fumar es un hábito...'). No es un tiempo progresivo, porque no describe algo que alguien está haciendo ahora.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6140,7 +6140,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Después de 'is' el gerundio funciona como sustantivo (complemento).",
+      "justification": "Nombra una actividad ('lo mejor es trabajar con...'), así que funciona como sustantivo y va con -ing. No es present progressive: nadie 'está trabajando' en este momento.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6174,7 +6174,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Después de una preposición ('in') va gerundio.",
+      "justification": "Después de una preposición (in, at, of, after, before...) el verbo va siempre con -ing: interested in finding.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6208,7 +6208,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Después de la preposición 'after' va gerundio.",
+      "justification": "'After' funciona como preposición, y después de una preposición el verbo va con -ing: after reading.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6242,7 +6242,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Adjetivo de emoción + infinitivo con 'to': happy to see.",
+      "justification": "Después de un adjetivo de emoción (happy, sad, glad) va 'to' + verbo base: happy to see us.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6276,7 +6276,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Adjetivo + infinitivo con 'to': easy to understand.",
+      "justification": "Después de un adjetivo como easy o difficult va 'to' + verbo base: easy to understand = fácil de entender. El 'de' del castellano no se traduce.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6310,7 +6310,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "want + objeto + to + infinitivo.",
+      "justification": "Want + persona + to + verbo base: wants me to wash = quiere que yo lave. La trampa es traducir palabra por palabra: 'wants that I wash' no existe en inglés.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6344,7 +6344,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "want + pronombre objeto (us) + to + infinitivo.",
+      "justification": "Want + persona + to + verbo base. La persona va como pronombre objeto (me, him, us), no sujeto (I, he, we): wants us to do. 'Wants that we do' es una traducción literal del castellano y no existe.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6378,7 +6378,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Plan' va seguido de infinitivo con 'to'.",
+      "justification": "'Plan' va seguido de 'to' + verbo base: plans to travel. Igual que decide, want, agree y hope.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6412,7 +6412,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Agree' va seguido de infinitivo con 'to'.",
+      "justification": "'Agree' (acceder a) va seguido de 'to' + verbo base: agreed to increase. Igual que decide, want, plan y hope.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6486,7 +6486,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Tag question: oración afirmativa en present simple → tag negativa con el auxiliar 'do': don't you?",
+      "justification": "Tag question = la preguntita de confirmación al final (¿no?). Si la oración es afirmativa, la tag es negativa, y usa el auxiliar que corresponde: 'You like' es present simple → 'don't you?'. 'Aren't you' iría con 'You are...'.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6627,7 +6627,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pregunta indirecta: después de 'Do you know...' se usa el orden de afirmación (sujeto + verbo), sin auxiliar.",
+      "justification": "Es una pregunta dentro de otra ('Do you know...'): la segunda parte va en orden de afirmación, sujeto + verbo, y sin 'does': what time the store opens. El 'does' solo aparece en la pregunta directa.",
       "sourceFile": "Unidad 3 – Modales, infinitivos y gerundios (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Infinitivo, gerundio y preguntas"
@@ -6729,7 +6729,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Las vidrieras pertenecen a las tiendas: posesión → 'whose'. Trampa confirmada en exámenes reales.",
+      "justification": "'Whose' = cuyo/cuyas: las vidrieras son DE las tiendas. Siempre va seguido de un sustantivo (whose windows). 'That', 'which' y 'who' no indican posesión. Trampa confirmada en exámenes reales.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -6763,7 +6763,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Referente persona en función de sujeto: 'who'.",
+      "justification": "Se refiere a una persona que hace la acción ('runs the store'): 'who'. 'Which' es para cosas, 'whose' es posesión, 'where' es lugar y 'what' no se usa después de un sustantivo.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -6831,7 +6831,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Persona en una cláusula no restrictiva (entre comas): 'who'. 'That' no se usa entre comas.",
+      "justification": "Es una persona y la información va entre comas (dato extra): 'who'. 'That' nunca se usa entre comas, 'which' es para cosas y 'whose' necesita un sustantivo después.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -6909,7 +6909,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Si el pronombre es sujeto de la cláusula no se puede omitir; si es objeto, sí.",
+      "justification": "Mirá qué viene después del pronombre. Si viene un verbo ('who sits'), es el sujeto y no se puede sacar. Si viene otro sujeto ('who I love'), es el objeto y sí se puede.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -6977,7 +6977,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Las no restrictivas agregan información extra, van entre comas y no usan 'that'.",
+      "justification": "Son las que dan información extra: si las sacás, la oración sigue teniendo sentido. Van entre comas y no usan 'that'. Las que identifican de quién hablamos son las restrictivas, sin comas.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -7011,7 +7011,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Es la única con la cláusula entre comas, que agrega información no esencial.",
+      "justification": "Va entre comas y agrega un dato extra: ya sabemos quiénes son los Jefferson. En las otras no hay comas y la cláusula hace falta para saber de qué persona o cosa se habla.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Cláusulas relativas"
@@ -7373,7 +7373,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Hipótesis sobre el presente (tipo 2): would + verbo / if + past simple.",
+      "justification": "Situación imaginaria del presente: en realidad nunca practica. If + past simple ('practised') y en el resultado would + verbo base ('would play'). Se llama segundo condicional.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7407,7 +7407,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Tipo 3 = if + past perfect, would have + participio.",
+      "justification": "Es un pasado que ya no se puede cambiar (tercer condicional): if + had + participio, y en el resultado would have + participio. 'Would disappear' sería del tipo 2.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7441,7 +7441,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Tipo 3 (pasado irreal): if + past perfect → would(n't) have + participio.",
+      "justification": "El 'if' lleva 'hadn't played' (past perfect): es un pasado imaginario. El resultado va con would(n't) have + participio. En la realidad sí pusieron música y sí lo resolvieron. 'Wouldn't solve' es del tipo 2.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7543,7 +7543,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Condicional tipo 1: if + present simple, may/will en la principal.",
+      "justification": "Situación real y posible: if + present simple, y en la otra parte un modal como 'may' o 'will' + verbo base (tipo 1). Después de 'if' no van 'won't' ni 'wouldn't'.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7573,11 +7573,11 @@
         },
         {
           "key": "E",
-          "text": "Unless we don't have reservations, we can eat here."
+          "text": "Unless we have reservations, we can eat at this restaurant."
         }
       ],
       "correctKey": "A",
-      "justification": "'Unless' = 'if... not'.",
+      "justification": "'Unless' = a menos que, si no. 'No podemos comer a menos que tengamos reserva' = 'Si NO tenemos reserva, no podremos comer'. Las otras opciones dicen lo contrario o cambian a una situación pasada.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7611,7 +7611,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Condicional tipo 1: may + verbo / if + present simple negativo.",
+      "justification": "Es un riesgo real: 'may' + verbo base y después if + present simple. El sentido pide negativo: perdés todo si NO hacés la copia. 'Unless you don't' tiene doble negación, y después de 'if' no va 'will'.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7645,7 +7645,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Tipo 0 (hechos generales): if + presente, presente.",
+      "justification": "Es algo que siempre se cumple (tipo 0): present simple en las dos partes, 'leave' y 'waste'. Las otras combinan tiempos que no van juntos o ponen 'will' después de 'if'.",
       "sourceFile": "Unidad 4 – Cláusulas y condicionales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Condicionales"
@@ -7825,7 +7825,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El agente ('by...') se omite cuando no se conoce, no importa o es obvio.",
+      "justification": "El agente es quien hace la acción ('by...'). Se omite cuando no se sabe quién fue, no importa o es obvio: 'My car was stolen'. La cátedra lo llama 'the subject' porque es el sujeto de la oración activa.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -7859,7 +7859,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pasiva = was + participio pasado (write – wrote – written).",
+      "justification": "Pasiva = be ('was') + participio. Write – wrote – written: el participio es 'written'. 'Wrote' es past simple y 'writed' no existe.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -7927,7 +7927,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El paquete no entrega, es entregado: pasiva modal 'can't be + participio'.",
+      "justification": "El paquete no entrega nada: ES entregado. Pasiva con modal = modal + be + participio: 'cannot be delivered'. 'Cannot deliver' diría que el paquete reparte cosas.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -7961,7 +7961,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pasiva modal = modal + be + participio.",
+      "justification": "Pasiva con modal = modal + be + participio: 'can be used' = puede ser usado. A las otras opciones les falta 'be' y son activas o están mal formadas.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -7995,7 +7995,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Los alumnos reciben la información: pasiva modal 'must be informed'.",
+      "justification": "Los alumnos reciben la información: must + be + participio. 'Must inform' diría que ellos informan, y en 'must informed' falta 'be'.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -8029,7 +8029,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pasiva modal en pasado: could + be + participio (podían ser despedidas).",
+      "justification": "Las maestras eran las despedidas, no las que despedían: could + be + participio ('fired'). 'Could fire' diría que ellas podían despedir a otros.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -8142,7 +8142,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Permisivo = let + objeto + verbo base (dejar que alguien haga algo).",
+      "justification": "Permisivo = dar permiso: let + persona + verbo base ('I let you drive'). 'Made you drive' es obligar, y 'had / got repaired' es encargarle algo a otro.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -8210,7 +8210,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "tomorrow → the next day / the day after.",
+      "justification": "Al contar lo que alguien dijo, 'tomorrow' pasa a 'the day after' (o 'the next / following day'). 'The day before' y 'the previous day' son el cambio de 'yesterday', y 'that day' el de 'today'.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reported speech y conectores"
@@ -8244,7 +8244,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Told' (de tell) introduce el estilo indirecto. Los demás no son verbos de habla.",
+      "justification": "Un 'reporting verb' es el que introduce lo que alguien dijo: say, tell, ask, explain. 'Told' es el pasado de 'tell'. Went, ate, slept y ran no sirven para contar lo que otro dijo.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reported speech y conectores"
@@ -8278,7 +8278,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "En reported speech: last week → the previous week.",
+      "justification": "Al contar lo que alguien dijo, 'last week' pasa a 'the previous week' (la semana anterior a esa charla). 'The following week' es el cambio de 'next week'.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reported speech y conectores"
@@ -8380,7 +8380,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pregunta indirecta: orden de afirmación (sujeto + verbo), sin signo de pregunta. 'The plane arrive' le falta la -s o el auxiliar.",
+      "justification": "Es una pregunta contada dentro de otra oración: va en orden de afirmación (the plane + is), no de pregunta (is the plane). En 'the plane arrive' falta la -s y en 'the plane arriving' falta 'is'. Lo más estricto sería 'was arriving', pero la cátedra acepta el presente porque el vuelo todavía no llegó.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reported speech y conectores"
@@ -8482,7 +8482,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'As soon as' = apenas, en cuanto (secuencia temporal inmediata).",
+      "justification": "'As soon as' = apenas, en cuanto: una cosa pasó enseguida después de la otra. 'Although' es aunque, 'unless' es a menos que, y 'because of' va antes de un sustantivo, no de una oración.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reported speech y conectores"
@@ -8652,7 +8652,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Estructura impersonal: It is said that... (se dice que...).",
+      "justification": "'It is said that...' = se dice que. Es la forma impersonal de contar algo que dice la gente. 'It says' se usa para lo que dice un texto, y en 'Is said' falta el sujeto 'it'.",
       "sourceFile": "Unidad 5 – Pasiva, causativos, reported speech y conectores (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Pasiva y causativos"
@@ -10513,7 +10513,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Pagar cuentas o viajar al trabajo son obligaciones, no hobbies.",
+      "justification": "Coser, coleccionar monedas y hacer maquetas son hobbies. Pagar cuentas y viajar al trabajo son obligaciones. Ojo: en el preguntero de 2021 la pregunta pide CUATRO, y la cuarta correcta es 'selling clothes'.",
       "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -11196,7 +11196,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Según la justificación de la plataforma, 'school programmes' es un tema educativo, no político. Trampa confirmada en exámenes reales.",
+      "justification": "Según la justificación de la plataforma, 'school programmes' es un tema educativo, no político. Trampa confirmada en exámenes reales. Ojo: el preguntero de 2021 sí la contaba como correcta (en lugar de 'climate change'); si en tu examen no aparece 'climate change', tenelo en cuenta.",
       "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -11596,7 +11596,7 @@
       "type": "choice",
       "module": "VO",
       "topic": "Casa y estudios",
-      "question": "Look at the floor plan: the walk-in closet and the bathroom are in the centre, the bedrooms on the left and the living room on the right. Where is the walk-in closet located?",
+      "question": "Look at the floor plan: the walk-in closet and the bathroom are side by side in the centre; the two bedrooms are a short distance away on the left, and the living room is on the right. Where is the walk-in closet located?",
       "choices": [
         {
           "key": "A",
@@ -11620,7 +11620,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El closet está pegado al baño y cerca de los dormitorios. La opción invertida es la trampa del examen real.",
+      "justification": "El closet está pegado al baño ('next to') y solo cerca de los dormitorios ('near'). La opción que invierte los dos lugares es la trampa del examen real. Ojo: en el examen de noviembre de 2025 la respuesta a esta pregunta fue 'Between the living room and the bathroom'.",
       "sourceFile": "Vocabulario en contexto (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Vocabulario: vida diaria"
@@ -12866,7 +12866,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Se lastimó la rodilla y la madre le dice 'don't cry'.",
+      "justification": "Se lastimó la rodilla y le dicen 'Don't cry honey': llora porque le duele. Se cayó la nena, no la madre, y no dice que estén en un hospital.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reading comprehension"
@@ -13206,7 +13206,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El 20% más de producción respalda que su trabajo rinde más.",
+      "justification": "Es la respuesta de la cátedra. El texto habla de producir un 20% MÁS (cantidad), no exactamente de mejor calidad, así que se llega por descarte: no dice que trabajen menos horas, que ganen menos ni que prefieran la oficina.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Reading comprehension"
@@ -13430,7 +13430,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Podcast on health and fitness for office workers. Select the 4 ideas expressed.",
+      "question": "[Podcast text not available] A podcast on health and fitness gives advice to people who work sitting at a desk. Select the 4 ideas expressed.",
       "choices": [
         {
           "key": "A",
@@ -13454,7 +13454,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El podcast promueve moverse; quedarse quieto mucho tiempo es lo contrario.",
+      "justification": "El podcast es para gente que trabaja sentada y promueve moverse: 'sitting still for long periods' es justo lo contrario. En el examen de noviembre de 2025 estas cuatro fueron las correctas.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -13653,7 +13653,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Esperó 45 minutos, la reserva era a la 1 p.m. y el gerente ni se disculpó (descortesía).",
+      "justification": "Esperó 45 minutos (la mesa no estaba lista), la reserva era a la 1 p.m. y el gerente ni se disculpó (descortés). Las otras dos contradicen el texto: el pescado estaba frío y 'The manager didn't even apologize'.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -13748,7 +13748,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Read the text: \"CAREER PATHS — Ideally, everyone would know their true calling early in life, but it often doesn't work that way. One survey found that professionals expected to change careers three times in their lifetimes. There are better ways to choose a career than following your parents' footsteps. You should think about what excites you and what you are good at.\" Choose the FOUR ideas expressed.",
+      "question": "Read the text: \"CAREER PATHS — Ideally, everyone would know their true calling early in life, but it often doesn't work that way. One survey found that professionals expected to change careers three times in their lifetimes; lifelong careers may not be the norm any more. There are better ways to choose a career than following your parents' footsteps. You should think about what excites you and what you are good at.\" Choose the FOUR ideas expressed.",
       "choices": [
         {
           "key": "A",
@@ -13772,7 +13772,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El texto dice lo contrario: las carreras para toda la vida ya no son la norma.",
+      "justification": "El texto dice lo contrario de la opción falsa: 'lifelong careers may not be the norm any more' = las carreras para toda la vida quizás ya no son lo normal.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -13826,7 +13826,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Read the ad: \"Do you dislike taking boring vacations? Does a good time mean sightseeing in interesting towns? Then come see us today! It's not smart to delay. Village Tours has daily nonstop flights to twenty-seven foreign capitals. If you decide to cancel, we'll return all your money.\" Which 4 options are mentioned?",
+      "question": "Read the ad: \"Do you dislike taking boring vacations? Does a good time mean sightseeing in interesting towns? Then come see us today! It's not smart to delay. Village Tours has daily nonstop flights to twenty-seven foreign capitals. We sell one way and round-trip tickets. If you decide to cancel, we'll return all your money.\" Which 4 options are mentioned?",
       "choices": [
         {
           "key": "A",
@@ -13850,7 +13850,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Venden pasajes de ida y de ida y vuelta.",
+      "justification": "El texto dice 'We sell one way and round-trip tickets': venden pasajes de ida y también de ida y vuelta. La palabra 'only' vuelve falsa la opción. Desconfiá de only, always y never.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -13945,7 +13945,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Read the conversation: EMILY: I'm nauseated. I think I'm allergic to something I ate. JOHN: What did you eat? EMILY: The vegetarian salad and the seafood, but I didn't have the beef. JOHN: I had the vegetarian pizza and the beef. EMILY: My arm is itchy. I just got a rash, but I don't have a fever. Select FOUR ideas that are TRUE.",
+      "question": "Read the conversation: EMILY: I'm nauseated. I think I'm allergic to something I ate. JOHN: What did you eat tonight? EMILY: The vegetarian salad and the seafood, but I didn't have the beef. JOHN: I had the vegetarian pizza and the beef. EMILY: My arm is itchy. I just got a rash, but I don't have a fever. Select FOUR ideas that are TRUE.",
       "choices": [
         {
           "key": "A",
@@ -13969,7 +13969,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Emily dice explícitamente 'I didn't have the beef'.",
+      "justification": "Emily dice 'I didn't have the beef': la que dice que comió carne es falsa. El que comió carne (beef) fue John, con la pizza vegetariana.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -13985,7 +13985,7 @@
       "type": "multiple",
       "module": "RC",
       "topic": "Lectura: selección múltiple",
-      "question": "Read the text: \"Larry Page met Sergey Brin at Stanford when they were both computer science graduate students. Larry had recently built a working inkjet printer out of Lego. They invented a new kind of search engine. They shopped their idea around, but no company was willing to put up money, so in 1998 they started their own company: Google. In 2004, Google stock was offered to the public and both became instant billionaires.\" Select the FOUR true ideas.",
+      "question": "Read the text: \"Larry Page met Sergey Brin at Stanford when they were both computer science graduate students. Larry had recently built a working inkjet printer out of Lego. They invented a new kind of search engine. They shopped their idea around to several computer companies, but none was willing to put up money, so in 1998 they started their own company: Google. In 2004, Google stock was offered to the public and both became instant billionaires.\" Select the FOUR true ideas.",
       "choices": [
         {
           "key": "A",
@@ -14009,7 +14009,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El texto dice que ninguna empresa quiso poner plata ('none was willing to put up money').",
+      "justification": "El texto dice que ninguna empresa quiso poner plata ('none was willing to put up money'), así que es falso que varias invirtieran desde el principio.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -14049,7 +14049,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El texto dice que Doc era infeliz con su trabajo.",
+      "justification": "El texto dice 'He didn't like his work': es falso que amara ser médico. 'They were all good surfers' se deduce de 'a famous surfing family'.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -14364,7 +14364,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Office hours' es sustantivo + sustantivo, sin verbo. Trampa confirmada en exámenes reales.",
+      "justification": "Una 'collocation' es una combinación habitual de palabras. Schedule, waste, work y take son verbos; 'office hours' son dos sustantivos, sin verbo. Ojo: en 'work online', 'online' es adverbio, pero la cátedra la cuenta igual. Trampa confirmada en exámenes reales.",
       "sourceFile": "Reading comprehension (exámenes reales Studocu)",
       "sourceLine": "",
       "correctKeys": [
@@ -14874,7 +14874,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Acción en curso ahora (no está en casa porque está visitando a alguien): is/'s + visiting. 'Visiting' solo no tiene verbo auxiliar.",
+      "justification": "No está en casa porque ahora está visitando a alguien: is ('s) + verbo con -ing. 'Visits' sería una costumbre, a 'visiting' solo le falta el 'is', y en 'is visit' falta el -ing.",
       "sourceFile": "Unidad 1 – Tiempos verbales (exámenes reales Studocu)",
       "sourceLine": "",
       "area": "Presente (be, simple, progressive)"

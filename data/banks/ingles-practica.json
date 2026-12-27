@@ -44,7 +44,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Please be quiet!' indica una acción que ocurre ahora: present continuous. 'Sleeps' es hábito o hecho general y 'sleep' no lleva -s para el bebé (he/she/it).",
+      "justification": "'Please be quiet!' indica que está pasando ahora: present continuous (is + verbo con -ing). 'Sleeps' sería una costumbre, y a 'sleep' le falta la -s que llevan he/she/it (the baby = he/she).",
       "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
       "sourceLine": "",
       "area": "U1 · Tiempos verbales"
@@ -374,11 +374,11 @@
         },
         {
           "key": "C",
-          "text": "was leaving"
+          "text": "leaves"
         }
       ],
       "correctKey": "A",
-      "justification": "Acción anterior a otra acción pasada (got): past perfect. 'Has left' es presente y 'was leaving' sugiere que estaba en proceso.",
+      "justification": "El tren se fue ANTES de que llegáramos, y las dos cosas son pasadas. La primera va en past perfect: had + participio ('left'). 'Has left' conecta con el presente y 'leaves' es presente simple.",
       "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
       "sourceLine": "",
       "area": "U1 · Tiempos verbales"
@@ -660,7 +660,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Plan ya arreglado: present continuous con sentido de futuro. 'Visited' es pasado.",
+      "justification": "Ya compró los pasajes: es un plan arreglado, y se expresa con present continuous (am + -ing) aunque hable del futuro. El present simple ('visit') con futuro queda para horarios fijos (trenes, clases), y 'visited' es pasado.",
       "sourceFile": "Unidad 1 – Tiempos verbales (guía de estudio)",
       "sourceLine": "",
       "area": "U1 · Tiempos verbales"
@@ -964,7 +964,7 @@
       "type": "choice",
       "module": "U2",
       "topic": "Plurales y posesivos",
-      "question": "Choose the right option for the blank. My _____ car is parked outside.",
+      "question": "Choose the right option for the blank. My _____ car is parked outside. They bought it last year.",
       "choices": [
         {
           "key": "A",
@@ -980,7 +980,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Plural regular terminado en -s: el posesivo lleva solo apóstrofo (parents'). 'Parent's' sería de un solo padre.",
+      "justification": "El auto es de los dos padres ('They bought it'). Plural terminado en -s: solo se agrega el apóstrofo (parents'). 'Parent's' sería de un solo padre y 'parents's' no existe.",
       "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
       "sourceLine": "",
       "area": "U2 · Sustantivos, adjetivos y pronombres"
@@ -1318,7 +1318,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'By + reflexivo' = solo, sin compañía: by himself. Después de 'by' acá no va el pronombre objeto 'him'.",
+      "justification": "'By + reflexivo' = solo, sin compañía: by himself. 'By him' no significa eso, y con 'own' la expresión es 'ON his own', no 'by his own'.",
       "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
       "sourceLine": "",
       "area": "U2 · Sustantivos, adjetivos y pronombres"
@@ -1370,7 +1370,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Hard' es adjetivo y adverbio (= duro, mucho). 'Hardly' significa 'apenas, casi no': trampa clásica.",
+      "justification": "'Hard' es adjetivo y también adverbio (duro, mucho): works hard. 'Hardly' significa 'apenas, casi nada', lo contrario de lo que pide 'exhausted': trampa clásica. 'Hardy' es un adjetivo (resistente).",
       "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
       "sourceLine": "",
       "area": "U2 · Sustantivos, adjetivos y pronombres"
@@ -2024,7 +2024,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Posibilidad que no se concretó: could have + participio. 'Can have' no se usa para el pasado.",
+      "justification": "Tuvo la posibilidad pero no la usó: could have + participio = podría haber estudiado. 'Can have' no se usa para esto, y después de un modal va siempre 'have', nunca 'has'.",
       "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
       "sourceLine": "",
       "area": "U3-A · Modales y past modals"
@@ -2184,7 +2184,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Would' + verbo base expresa un hábito del pasado (como used to). 'Will' y 'are' son presente.",
+      "justification": "'Would' + verbo base puede expresar una costumbre del pasado (como 'used to'): jugábamos todas las tardes. 'Will' es futuro, y 'are play' está mal formado.",
       "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
       "sourceLine": "",
       "area": "U3-A · Modales y past modals"
@@ -2210,7 +2210,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'This morning' ya pasó: 'wouldn't' = se negaba a arrancar (rechazo en el pasado). 'Won't' es el rechazo en el presente.",
+      "justification": "'So I took the bus' muestra que ya pasó: 'wouldn't start' = no quiso arrancar (una negativa en el pasado). 'Won't' y 'can't' son presentes; con 'can' el pasado sería 'couldn't'.",
       "sourceFile": "Unidad 3 – Modales y past modals (guía de estudio)",
       "sourceLine": "",
       "area": "U3-A · Modales y past modals"
@@ -3774,7 +3774,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "'Whose' = cuyo/a: la posesión va entre el relativo y el sustantivo (whose book). 'Who's' = who is.",
+      "justification": "'Whose' = cuyo/cuya: indica posesión (el libro del autor) y va justo antes del sustantivo: whose book. 'Who's' = who is, y 'which' es para cosas y no indica posesión.",
       "sourceFile": "Unidad 4 – Cláusulas relativas (guía de estudio)",
       "sourceLine": "",
       "area": "U4-B · Cláusulas relativas"
@@ -4520,7 +4520,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "That introduce una noun clause afirmativa. What y where preguntan por algo que no está en la oración.",
+      "justification": "'That' une las dos partes: I know THAT she is right = sé que tiene razón. 'What' no entra porque la oración ya está completa, y 'where' hablaría de un lugar.",
       "sourceFile": "Unidad 4 – Noun clauses, resultado y subjuntivo (guía de estudio)",
       "sourceLine": "",
       "area": "U4-C · Cláusulas, resultado y subjuntivo"
@@ -5794,7 +5794,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Backshift: present simple → past simple. 'Had worked' sería el reporte de un past simple y 'was working' de un presente continuo.",
+      "justification": "Al contar lo que alguien dijo, el tiempo retrocede un paso (backshift): present simple 'work' → past simple 'worked'. 'Had worked' vendría de 'I worked' y 'was working' de 'I am working'.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -5820,7 +5820,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Present continuous → past continuous (was/were + -ing).",
+      "justification": "El tiempo retrocede un paso: 'am studying' (present continuous) → 'was studying' (past continuous). 'Is studying' no retrocede y 'had studied' vendría de 'I studied' o 'I have studied'.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -5872,7 +5872,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Present perfect → past perfect (had + participio).",
+      "justification": "El tiempo retrocede un paso: 'have finished' (present perfect) → 'had finished' (past perfect). 'Has finished' no retrocede y 'would finish' vendría de 'I will finish'.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6106,7 +6106,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Orden reportada: tell/ask + objeto + to-infinitivo.",
+      "justification": "Para contar una orden: told + persona + to + verbo base → told me to close. En castellano decimos 'me dijo que cerrara', pero en inglés va 'to'. 'Close' sin 'to' y 'closing' no entran en esa estructura.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6132,7 +6132,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Orden negativa reportada: tell + objeto + NOT + to + verbo base.",
+      "justification": "Para contar una orden negativa: told + persona + NOT TO + verbo base → told me not to be late. El 'not' va antes del 'to', y 'don't' solo se usa en la orden directa.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6210,7 +6210,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Say no lleva objeto indirecto directo ('said to me'); con objeto se usa tell. 'Said me' es el error típico.",
+      "justification": "Después de 'say' no va directamente la persona: se dice 'said that...' o 'said TO me that...'. Con la persona pegada al verbo se usa 'tell': told me. 'Said me' es el error típico.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6396,7 +6396,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Because of + sustantivo. Because + cláusula. Although marca contraste.",
+      "justification": "'Because of' + sustantivo ('the bad weather'). 'Because' necesita una oración con verbo: 'because the weather was bad'. 'Although' significa aunque y marca contraste.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6500,7 +6500,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "So + auxiliar + sujeto; el auxiliar copia el verbo de la oración (love → do).",
+      "justification": "'So do I' = yo también. El auxiliar depende del verbo de la otra persona: 'I love' es present simple → 'do'. 'So am I' respondería a 'I am...' y 'So have I' a 'I have + participio'.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6526,7 +6526,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "Neither ya es negativo: el auxiliar va en afirmativo (do). 'Neither don't I' sería doble negación.",
+      "justification": "'Neither do I' = yo tampoco. 'Neither' ya es negativo, por eso el auxiliar va en afirmativo. Es 'do' porque la frase original usa 'don't'; 'am' respondería a 'I'm not...'.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6552,7 +6552,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El par fijo es not only... but also.",
+      "justification": "Es un par fijo: not only... but also = no solo... sino también. 'And' y 'or' no completan el par.",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"
@@ -6578,7 +6578,7 @@
         }
       ],
       "correctKey": "A",
-      "justification": "El par fijo es neither... nor.",
+      "justification": "Es un par fijo: neither... nor = ni... ni. 'Or' va con 'either' (o... o) y 'and' con 'both' (tanto... como).",
       "sourceFile": "Unidad 5 – Reported speech y conectores (guía de estudio)",
       "sourceLine": "",
       "area": "U5-B · Reported speech y conectores"

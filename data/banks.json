@@ -14,6 +14,15 @@
       "file": "data/banks/ingles-final.json"
     },
     {
+      "id": "ingles-practica",
+      "title": "Inglés – Práctica por tema",
+      "subject": "Idioma Inglés",
+      "exam": "Práctica por tema",
+      "description": "Preguntas de práctica escritas a partir de las guías (sustantivos y adjetivos, condicionales y lo que se vaya sumando), con la regla en cada justificación. Separado del banco del final para no mezclar estadísticas.",
+      "config": { "size": 20, "mix": { "simple": [20, 20], "trueFalse": [0, 0] }, "practice": true },
+      "file": "data/banks/ingles-practica.json"
+    },
+    {
       "id": "efip1-integrador",
       "title": "EFIP I – Casos prácticos",
       "subject": "EFIP I",

@@ -1,0 +1,1291 @@
+{
+  "version": 1,
+  "description": "Práctica de gramática por tema (preguntas escritas a partir de las guías de estudio).",
+  "totalQuestions": 49,
+  "stats": {
+    "byModule": {
+      "U2": 25,
+      "U4": 24
+    },
+    "byArea": {
+      "U2 · Sustantivos, adjetivos y pronombres": 25,
+      "U4-A · Condicionales": 24
+    }
+  },
+  "questions": [
+    {
+      "id": "pu2-001",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Cuantificadores (few / a few)",
+      "question": "Choose the right option for the blank. I have _____ friends in this city, so I'm never alone.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "a few"
+        },
+        {
+          "key": "B",
+          "text": "few"
+        },
+        {
+          "key": "C",
+          "text": "a little"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'A few' = algunos (sentido positivo, suficientes); 'few' = casi ninguno (negativo, estás solo). Acá nunca está solo, y 'a little' es para incontables.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-002",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Cuantificadores (few / a few)",
+      "question": "Choose the right option for the blank. He has _____ friends, so he often feels lonely.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "few"
+        },
+        {
+          "key": "B",
+          "text": "a few"
+        },
+        {
+          "key": "C",
+          "text": "a little"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Few' sin 'a' = casi ninguno (sentido negativo): coherente con 'feels lonely'. 'A few' sería positivo, y 'a little' no va con contables.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-003",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Cuantificadores (much / many)",
+      "question": "Choose the right option for the blank. How _____ information do you need for the report?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "much"
+        },
+        {
+          "key": "B",
+          "text": "many"
+        },
+        {
+          "key": "C",
+          "text": "few"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Information' es incontable (no lleva -s ni plural): se usa 'much'. 'Many' va solo con contables.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-004",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Cuantificadores (some / any)",
+      "question": "Choose the right option for the blank. I don't have _____ money with me today.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "any"
+        },
+        {
+          "key": "B",
+          "text": "some"
+        },
+        {
+          "key": "C",
+          "text": "a few"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En negaciones y preguntas se usa 'any'. 'Some' va en afirmaciones y ofrecimientos; 'a few' no va con 'money' (incontable).",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-005",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Plurales y posesivos",
+      "question": "Choose the right option for the blank. The _____ toys are all over the floor.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "children's"
+        },
+        {
+          "key": "B",
+          "text": "childrens'"
+        },
+        {
+          "key": "C",
+          "text": "childs'"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Children' ya es plural irregular y no termina en -s, así que el posesivo lleva 's: children's. 'Childrens'' no existe.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-006",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Plurales y posesivos",
+      "question": "Choose the right option for the blank. My _____ car is parked outside.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "parents'"
+        },
+        {
+          "key": "B",
+          "text": "parent's"
+        },
+        {
+          "key": "C",
+          "text": "parents's"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Plural regular terminado en -s: el posesivo lleva solo apóstrofo (parents'). 'Parent's' sería de un solo padre.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-007",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Incontables",
+      "question": "Which sentence is correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She gave me some good advice."
+        },
+        {
+          "key": "B",
+          "text": "She gave me some good advices."
+        },
+        {
+          "key": "C",
+          "text": "She gave me a good advices."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Advice' es incontable: no tiene plural ni lleva 'a'. Igual pasa con information, news, furniture y homework.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-008",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Artículos (a / an por sonido)",
+      "question": "Choose the right option for the blank. She studies at _____ university in Córdoba.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "a"
+        },
+        {
+          "key": "B",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'University' empieza con sonido /ju/ (consonante), así que va 'a'. Se elige por el sonido, no por la letra. 'The' exigiría una universidad ya conocida.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-009",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Artículos (a / an por sonido)",
+      "question": "Choose the right option for the blank. We waited for _____ hour outside the office.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "an"
+        },
+        {
+          "key": "B",
+          "text": "a"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La 'h' de 'hour' es muda: suena /aʊər/ (vocal), entonces va 'an'. Lo mismo con 'honest' (an honest man).",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-010",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Comparativos y superlativos",
+      "question": "Choose the right option for the blank. This exercise is _____ than the last one.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "easier"
+        },
+        {
+          "key": "B",
+          "text": "more easier"
+        },
+        {
+          "key": "C",
+          "text": "most easy"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Adjetivo corto terminado en -y: easy → easier + than. Nunca se juntan 'more' y '-er' ('more easier').",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-011",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Comparativos y superlativos",
+      "question": "Choose the right option for the blank. Of all the students, Ana is _____ in the class.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "the best"
+        },
+        {
+          "key": "B",
+          "text": "the better"
+        },
+        {
+          "key": "C",
+          "text": "the goodest"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Superlativo irregular de 'good': good → better → the best. 'The better' es comparativo y 'goodest' no existe.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-012",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Pronombres (they're / there / their)",
+      "question": "Choose the right option for the blank. My neighbors sold _____ house last month.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "their"
+        },
+        {
+          "key": "B",
+          "text": "there"
+        },
+        {
+          "key": "C",
+          "text": "they're"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Their' es el adjetivo posesivo (de ellos) y va antes de un sustantivo. 'There' indica lugar y 'they're' = they are.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-013",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Pronombres (they're / there / their)",
+      "question": "Choose the right option for the blank. I called my cousins, but _____ not at home.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "they're"
+        },
+        {
+          "key": "B",
+          "text": "their"
+        },
+        {
+          "key": "C",
+          "text": "there"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después va 'not at home': falta sujeto + verbo, es decir 'they're' (they are). 'Their' es posesivo y 'there' es lugar.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-014",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Pronombres (its / it's)",
+      "question": "Choose the right option for the blank. The dog is wagging _____ tail.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "its"
+        },
+        {
+          "key": "B",
+          "text": "it's"
+        },
+        {
+          "key": "C",
+          "text": "it"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Its' (sin apóstrofo) es el posesivo de 'it'. 'It's' siempre significa 'it is' o 'it has'.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-015",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Pronombres objeto",
+      "question": "Choose the right option for the blank. This secret is between you and _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "me"
+        },
+        {
+          "key": "B",
+          "text": "I"
+        },
+        {
+          "key": "C",
+          "text": "myself"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de una preposición (between) va pronombre objeto: 'me'. 'I' es sujeto y el reflexivo no corresponde porque no hay un sujeto que se repita.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-016",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Pronombres posesivos",
+      "question": "Choose the right option for the blank. That isn't my pen. I think it's _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "hers"
+        },
+        {
+          "key": "B",
+          "text": "her"
+        },
+        {
+          "key": "C",
+          "text": "she's"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Si no va sustantivo después, se usa el pronombre posesivo: hers. 'Her' necesita un sustantivo detrás ('her pen') y 'she's' = she is.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-017",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Reflexivos (themselves / each other)",
+      "question": "Choose the right option for the blank. Tom and Ana love _____, they are always together.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "each other"
+        },
+        {
+          "key": "B",
+          "text": "themselves"
+        },
+        {
+          "key": "C",
+          "text": "ourselves"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Acción recíproca (Tom a Ana y Ana a Tom): 'each other'. El reflexivo 'themselves' significaría que cada uno se ama a sí mismo.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-018",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Reflexivos (themselves / each other)",
+      "question": "Choose the right option for the blank. The children looked at _____ in the mirror.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "themselves"
+        },
+        {
+          "key": "B",
+          "text": "each other"
+        },
+        {
+          "key": "C",
+          "text": "theirselves"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Cada chico se mira a sí mismo en el espejo: reflexivo 'themselves'. 'Each other' sería uno al otro, y 'theirselves' no existe.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-019",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Reflexivos (by + reflexivo)",
+      "question": "Choose the right option for the blank. He lives by _____ in a small apartment.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "himself"
+        },
+        {
+          "key": "B",
+          "text": "him"
+        },
+        {
+          "key": "C",
+          "text": "his own"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'By + reflexivo' = solo, sin compañía: by himself. Después de 'by' acá no va el pronombre objeto 'him'.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-020",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Adjetivos y adverbios (good / well)",
+      "question": "Choose the right option for the blank. My sister sings really _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "well"
+        },
+        {
+          "key": "B",
+          "text": "good"
+        },
+        {
+          "key": "C",
+          "text": "goodly"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Modifica al verbo 'sings', entonces va adverbio: 'well' (el adverbio de good). 'Goodly' no existe.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-021",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Adjetivos y adverbios (hard / hardly)",
+      "question": "Choose the right option for the blank. He is exhausted because he works very _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "hard"
+        },
+        {
+          "key": "B",
+          "text": "hardly"
+        },
+        {
+          "key": "C",
+          "text": "hardy"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Hard' es adjetivo y adverbio (= duro, mucho). 'Hardly' significa 'apenas, casi no': trampa clásica.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-022",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Adjetivos y adverbios (verbos de estado)",
+      "question": "Choose the right option for the blank. That soup smells _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "delicious"
+        },
+        {
+          "key": "B",
+          "text": "deliciously"
+        },
+        {
+          "key": "C",
+          "text": "deliciousness"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con verbos de percepción o estado (smell, look, taste, sound, feel, seem) va un ADJETIVO, no un adverbio.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-023",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Participios -ing / -ed",
+      "question": "Choose the right option for the blank. The film was so _____ that I fell asleep.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "boring"
+        },
+        {
+          "key": "B",
+          "text": "bored"
+        },
+        {
+          "key": "C",
+          "text": "bore"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El adjetivo describe la película (la cosa que causa el aburrimiento): -ing. '-ed' describe a la persona que lo siente.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-024",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Participios -ing / -ed",
+      "question": "Choose the right option for the blank. I was really _____ in the history lesson; I loved it.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "interested"
+        },
+        {
+          "key": "B",
+          "text": "interesting"
+        },
+        {
+          "key": "C",
+          "text": "interest"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El adjetivo describe a 'I' (quien siente interés): -ed. Si describiera la lección sería 'interesting'.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu2-025",
+      "type": "choice",
+      "module": "U2",
+      "topic": "Participios -ing / -ed",
+      "question": "Choose the right option for the blank. The results were _____. We expected a much better score.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "disappointing"
+        },
+        {
+          "key": "B",
+          "text": "disappointed"
+        },
+        {
+          "key": "C",
+          "text": "disappoint"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Describe a 'the results' (la cosa que decepciona): -ing. Las personas, en cambio, están 'disappointed'.",
+      "sourceFile": "Unidad 2 – Sustantivos, adjetivos, pronombres y adverbios (guía de estudio)",
+      "sourceLine": "",
+      "area": "U2 · Sustantivos, adjetivos y pronombres"
+    },
+    {
+      "id": "pu4a-001",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Zero conditional",
+      "question": "Choose the right option for the blank. If you heat ice, it _____.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "melts"
+        },
+        {
+          "key": "B",
+          "text": "will melt"
+        },
+        {
+          "key": "C",
+          "text": "would melt"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Zero conditional = verdades generales: present simple en las dos cláusulas (if + present, present).",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-002",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Zero conditional",
+      "question": "Choose the right option for the blank. If water _____ to 100 degrees, it boils.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is heated"
+        },
+        {
+          "key": "B",
+          "text": "will be heated"
+        },
+        {
+          "key": "C",
+          "text": "would be heated"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Zero conditional: la cláusula if va en present simple (pasiva: is heated). Nunca will/would dentro del if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-003",
+      "type": "choice",
+      "module": "U4",
+      "topic": "First conditional",
+      "question": "Choose the right option for the blank. If it _____ tomorrow, we will stay at home.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "rains"
+        },
+        {
+          "key": "B",
+          "text": "will rain"
+        },
+        {
+          "key": "C",
+          "text": "would rain"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Primer condicional: if + present simple, will + verbo. Aunque diga 'tomorrow', dentro del if NUNCA va will/would.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-004",
+      "type": "choice",
+      "module": "U4",
+      "topic": "First conditional",
+      "question": "Choose the right option for the blank. If she _____ hard, she will pass the exam.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "studies"
+        },
+        {
+          "key": "B",
+          "text": "will study"
+        },
+        {
+          "key": "C",
+          "text": "studied"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Primer condicional (futuro posible): present simple en el if, con -s para she. 'Will study' está prohibido dentro del if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-005",
+      "type": "choice",
+      "module": "U4",
+      "topic": "First conditional",
+      "question": "Choose the right option for the blank. If you don't hurry, you _____ the train.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "will miss"
+        },
+        {
+          "key": "B",
+          "text": "would miss"
+        },
+        {
+          "key": "C",
+          "text": "missed"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Con present simple en el if (primer condicional), la cláusula de resultado lleva 'will + verbo'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-006",
+      "type": "choice",
+      "module": "U4",
+      "topic": "First conditional",
+      "question": "Choose the right option for the blank. We'll go to the beach if the weather _____ nice.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is"
+        },
+        {
+          "key": "B",
+          "text": "will be"
+        },
+        {
+          "key": "C",
+          "text": "would be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El orden de las cláusulas se puede invertir, pero la regla sigue: el if va en present simple ('is'), no 'will be'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-007",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Unless",
+      "question": "Choose the right option for the blank. _____ you hurry, you'll be late.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Unless"
+        },
+        {
+          "key": "B",
+          "text": "If"
+        },
+        {
+          "key": "C",
+          "text": "Unless not"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Unless' = 'if not': ya incluye la negación. Equivale a 'If you don't hurry...'. Nunca se usa 'unless not'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-008",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Unless",
+      "question": "Choose the right option for the blank. I won't go to the party unless they _____ me.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "invite"
+        },
+        {
+          "key": "B",
+          "text": "don't invite"
+        },
+        {
+          "key": "C",
+          "text": "will invite"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Unless' ya es negativo, así que el verbo va afirmativo y en present simple (no 'don't invite', no 'will invite').",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-009",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Second conditional",
+      "question": "Choose the right option for the blank. If I _____ more money, I would travel around the world.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had"
+        },
+        {
+          "key": "B",
+          "text": "have"
+        },
+        {
+          "key": "C",
+          "text": "would have"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Segundo condicional (irreal): if + past simple, would + verbo. 'Would have' no va dentro del if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-010",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Second conditional",
+      "question": "Choose the right option for the blank. If I _____ you, I would accept that job.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "were"
+        },
+        {
+          "key": "B",
+          "text": "am"
+        },
+        {
+          "key": "C",
+          "text": "was be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En el segundo condicional con 'be' se usa 'were' para todas las personas: 'If I were you...' (frase hecha de examen).",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-011",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Second conditional",
+      "question": "Choose the right option for the blank. She would help us if she _____ the answer.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "knew"
+        },
+        {
+          "key": "B",
+          "text": "knows"
+        },
+        {
+          "key": "C",
+          "text": "would know"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Resultado con 'would' = segundo condicional, entonces el if va en past simple: knew. 'Would know' nunca dentro del if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-012",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Second conditional",
+      "question": "Choose the right option for the blank. If it _____ so cold today, we would go for a walk.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "weren't"
+        },
+        {
+          "key": "B",
+          "text": "isn't"
+        },
+        {
+          "key": "C",
+          "text": "wouldn't be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Situación irreal en el presente: past simple de 'be' en el if, con 'were' para todos. 'Wouldn't be' no va en el if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-013",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Third conditional",
+      "question": "Choose the right option for the blank. If you had studied, you _____ the exam.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "would have passed"
+        },
+        {
+          "key": "B",
+          "text": "would pass"
+        },
+        {
+          "key": "C",
+          "text": "will have passed"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Tercer condicional (pasado imposible de cambiar): if + past perfect, would have + participio.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-014",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Third conditional",
+      "question": "Choose the right option for the blank. If we _____ the bus, we wouldn't have been late.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "hadn't missed"
+        },
+        {
+          "key": "B",
+          "text": "didn't miss"
+        },
+        {
+          "key": "C",
+          "text": "wouldn't have missed"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Tercer condicional: past perfect en el if (hadn't missed). 'Would have' nunca se usa dentro del if.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-015",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Third conditional",
+      "question": "Choose the right option for the blank. She would have called you if she _____ your number.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had had"
+        },
+        {
+          "key": "B",
+          "text": "has had"
+        },
+        {
+          "key": "C",
+          "text": "would have had"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Resultado 'would have + pp' = tercer condicional, entonces el if va en past perfect: 'had had' (had + participio de have).",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-016",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Mixed conditional",
+      "question": "Choose the right option for the blank. If I had taken that job, I _____ rich now.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "would be"
+        },
+        {
+          "key": "B",
+          "text": "would have been"
+        },
+        {
+          "key": "C",
+          "text": "will be"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Mixto: condición en el pasado (past perfect) con resultado en el presente. La pista es 'now': would + verbo base.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-017",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Mixed conditional",
+      "question": "Choose the right option for the blank. If he _____ harder last year, he would have a better job now.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had studied"
+        },
+        {
+          "key": "B",
+          "text": "studied"
+        },
+        {
+          "key": "C",
+          "text": "would study"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Now' marca el resultado presente (would have a better job), y 'last year' pide past perfect en el if: had studied.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-018",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (suggest / recommend)",
+      "question": "Choose the right option for the blank. The doctor suggested that he _____ smoking.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "stop"
+        },
+        {
+          "key": "B",
+          "text": "stops"
+        },
+        {
+          "key": "C",
+          "text": "to stop"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Después de suggest/recommend/demand + that va la forma base del verbo para todas las personas: sin -s, sin 'to'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-019",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (suggest / recommend)",
+      "question": "Choose the right option for the blank. I recommend that she _____ a lawyer.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "see"
+        },
+        {
+          "key": "B",
+          "text": "sees"
+        },
+        {
+          "key": "C",
+          "text": "will see"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Subjuntivo: 'recommend that + sujeto + forma base'. La opción con -s parece correcta pero es la trampa.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-020",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (suggest / recommend)",
+      "question": "Choose the right option for the blank. They demanded that the manager _____ present at the meeting.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "be"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "was"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Subjuntivo con 'be': demand that + sujeto + be (forma base), no 'is' ni 'was'.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-021",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Subjuntivo (suggest / recommend)",
+      "question": "Choose the right option for the blank. It is essential that every student _____ the meeting.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "attend"
+        },
+        {
+          "key": "B",
+          "text": "attends"
+        },
+        {
+          "key": "C",
+          "text": "attended"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Expresiones como 'it is essential/important/necessary that' también piden forma base: attend (sin -s).",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-022",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Modales en la cláusula resultado",
+      "question": "Choose the right option for the blank. If you finish early, you _____ go home.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "can"
+        },
+        {
+          "key": "B",
+          "text": "can to"
+        },
+        {
+          "key": "C",
+          "text": "cans"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En la cláusula de resultado puede ir un modal (can, may, must, should) seguido de verbo base, sin 'to' y sin -s.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-023",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Modales en la cláusula resultado",
+      "question": "Choose the right option for the blank. If you have a fever, you _____ see a doctor.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "should"
+        },
+        {
+          "key": "B",
+          "text": "should to"
+        },
+        {
+          "key": "C",
+          "text": "shoulds"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Un modal como 'should' (consejo) reemplaza a 'will' en el resultado del primer condicional: modal + verbo base.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    },
+    {
+      "id": "pu4a-024",
+      "type": "choice",
+      "module": "U4",
+      "topic": "Modales en la cláusula resultado",
+      "question": "Choose the right option for the blank. If I won the lottery, I _____ buy a house by the sea.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "might"
+        },
+        {
+          "key": "B",
+          "text": "might to"
+        },
+        {
+          "key": "C",
+          "text": "mights"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En el segundo condicional el resultado admite would/could/might + verbo base. 'Might' expresa posibilidad, sin 'to' ni -s.",
+      "sourceFile": "Unidad 4 – Cláusulas y condicionales (guía de estudio)",
+      "sourceLine": "",
+      "area": "U4-A · Condicionales"
+    }
+  ]
+}

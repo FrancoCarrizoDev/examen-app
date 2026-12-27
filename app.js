@@ -23,7 +23,7 @@ const state = {
   currentIndex: 0,
   // Historial de respuestas del banco actual ({questionId, isCorrect, answeredAt}), para estadísticas.
   history: [],
-  // "normal" o "weak" (práctica de temas flojos).
+  // "normal" (examen) o "practice" (práctica por tema / temas flojos / falladas).
   mode: "normal",
 };
 
@@ -53,6 +53,10 @@ const els = {
   statsBtn: document.querySelector("#statsBtn"),
   statsPanel: document.querySelector("#statsPanel"),
   modeLabel: document.querySelector("#modeLabel"),
+  modeBar: document.querySelector("#modeBar"),
+  practicePanel: document.querySelector("#practicePanel"),
+  errorsBtn: document.querySelector("#errorsBtn"),
+  errorsPanel: document.querySelector("#errorsPanel"),
 };
 
 async function api(path, options = {}) {
@@ -353,11 +357,15 @@ function renderCurrentQuestion() {
   els.quiz.querySelectorAll(".check-multiple-btn").forEach((button) => {
     button.addEventListener("click", () => handleMultipleSubmit(button));
   });
+  if (state.mode === "practice" && !isMultiple(question)) {
+    els.quiz.querySelector(".check-multiple-btn")?.classList.add("hidden");
+  }
   const answer = state.answers.get(question.id);
   if (answer) {
     const card = els.quiz.querySelector(`.question-card[data-question-id="${question.id}"]`);
     applyGradedState(card, question, answer);
   }
+  renderPracticeSummary();
 }
 
 function renderQuiz() {
@@ -375,6 +383,8 @@ function handleAnswer(button) {
   // Nunca se corrige al elegir: siempre hace falta confirmar con "Corregir" / Espacio.
   const question = state.exam.find((q) => q.id === questionId);
   toggleMultipleChoice(button, question);
+  // En práctica, las de una sola opción se corrigen al elegir (feedback inmediato).
+  if (state.mode === "practice" && !isMultiple(question)) gradeQuestion(questionId, [button.dataset.choiceKey]);
 }
 
 function setChoiceSelected(button, selected) {
@@ -425,6 +435,7 @@ function gradeQuestion(questionId, selectedKeys) {
   applyGradedState(card, question, answer);
   renderGrid();
   updateStats();
+  renderPracticeSummary();
 }
 
 // ---------- Historial y estadísticas por área/tema ----------
@@ -484,6 +495,8 @@ async function loadHistory() {
       questionId: a.questionId,
       isCorrect: a.isCorrect,
       answeredAt: a.answeredAt,
+      selectedKeys: a.selectedKeys,
+      chosenKey: a.chosenKey,
     }));
     history = [...(await api(`answers?${qs({ profile: state.profileId, bank: bankId })}`)), ...pending];
   } else {
@@ -493,7 +506,14 @@ async function loadHistory() {
 }
 
 function recordAnswer(question, selectedKeys, isCorrect) {
-  const entry = { questionId: question.id, isCorrect, answeredAt: new Date().toISOString() };
+  // selectedKeys / chosenKey: lo que marcó (para "Mis errores"). Los clientes viejos no los mandaban.
+  const entry = {
+    questionId: question.id,
+    isCorrect,
+    answeredAt: new Date().toISOString(),
+    selectedKeys,
+    chosenKey: selectedKeys[0] ?? null,
+  };
   state.history.push(entry);
   if (state.server) {
     const key = outboxKey();
@@ -657,7 +677,8 @@ function renderStats() {
   `;
   els.statsPanel.querySelector("#weakBtn").addEventListener("click", () => {
     toggleStats(false);
-    startExam("weak");
+    setMode("practice");
+    startPractice({ area: "", count: state.config.size, origin: "weak" });
   });
   els.statsPanel.querySelector("#resetStatsBtn").addEventListener("click", () => {
     resetHistory().catch((error) => alert(error.message));
@@ -843,21 +864,317 @@ function resetSeen() {
   storageSet(seenKey(), null);
 }
 
-function startExam(mode = "normal") {
+function startExam() {
   if (!state.bank.length) return;
-  state.mode = mode;
+  state.mode = "normal";
   state.answers.clear();
   // Si ya viste todo el banco, se reinicia el historial.
   if (state.bank.every((q) => state.seen.has(q.id))) resetSeen();
-  state.exam =
-    mode === "weak"
-      ? buildWeakExam(state.bank, state.config.size)
-      : buildExam(state.bank, state.config, state.seen);
-  els.modeLabel.textContent = mode === "weak" ? "Práctica · temas flojos" : "Navegación";
-  state.exam = state.exam.map((question) => ({ ...question, choices: shuffle(question.choices) }));
+  els.modeLabel.textContent = "Navegación";
+  launchQuiz(buildExam(state.bank, state.config, state.seen));
+}
+
+function launchQuiz(questions) {
+  els.practicePanel.classList.add("hidden");
+  els.errorsPanel.classList.add("hidden");
+  els.errorsBtn.setAttribute("aria-expanded", "false");
+  state.exam = questions.map((question) => ({ ...question, choices: shuffle(question.choices) }));
   state.currentIndex = 0;
   renderQuiz();
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// ---------- Modo Práctica ----------
+// Práctica = elegir tema (área del banco), cantidad y origen; feedback inmediato por pregunta.
+// "Temas flojos" (desde Estadísticas) es el mismo flujo con origen "weak" y todos los temas.
+
+const COUNT_OPTIONS = [["10", "10 preguntas"], ["20", "20 preguntas"], ["all", "Todas"]];
+const ORIGINS = [
+  ["new", "Nuevas (que todavía no respondí)"],
+  ["missed", "Solo las que fallé antes"],
+  ["weak", "Priorizar mis puntos flojos"],
+  ["any", "Cualquiera (repasar)"],
+];
+const practiceChoice = { area: "", count: "10", origin: "new" };
+
+function bankModeKey() {
+  return `examenApp:mode:${state.bankId}`;
+}
+
+// Última respuesta de cada pregunta, para saber cuáles quedaron falladas.
+function lastAnswers() {
+  const last = new Map();
+  for (const a of state.history) last.set(a.questionId, a);
+  return last;
+}
+
+function practicePool(area, origin) {
+  const last = lastAnswers();
+  return state.bank.filter((q) => {
+    if (area && areaOf(q) !== area) return false;
+    if (origin === "new") return !last.has(q.id);
+    if (origin === "missed") return last.has(q.id) && !last.get(q.id).isCorrect;
+    return true;
+  });
+}
+
+function renderPracticePanel() {
+  const areas = [...new Set(state.bank.map(areaOf))];
+  const last = lastAnswers();
+  const areaOptions = areas
+    .map((area) => {
+      const qs = state.bank.filter((q) => areaOf(q) === area);
+      const missed = qs.filter((q) => last.has(q.id) && !last.get(q.id).isCorrect).length;
+      const fresh = qs.filter((q) => !last.has(q.id)).length;
+      return `<option value="${escapeHtml(area)}">${escapeHtml(area)} · ${qs.length} (${fresh} nuevas, ${missed} falladas)</option>`;
+    })
+    .join("");
+  const selectCls = "w-full rounded-2xl border border-slate-700 bg-slate-950 px-4 py-3 text-sm font-semibold text-slate-100 focus:border-cyan-300 focus:outline-none";
+  const field = (label, id, options) => `
+    <label class="block">
+      <span class="text-xs font-bold uppercase tracking-widest text-slate-400">${label}</span>
+      <select id="${id}" class="mt-1 ${selectCls}">${options}</select>
+    </label>`;
+  els.practicePanel.innerHTML = `
+    <h2 class="text-xl font-black text-white">Práctica por tema</h2>
+    <p class="mt-1 text-sm text-slate-300">Elegí qué practicar. Cada respuesta se corrige al toque, con la regla, y queda guardada para “Mis errores”.</p>
+    <div class="mt-4 grid gap-3 sm:grid-cols-3">
+      ${field("Tema", "practiceArea", `<option value="">Todos los temas</option>${areaOptions}`)}
+      ${field("Cantidad", "practiceCount", COUNT_OPTIONS.map(([v, l]) => `<option value="${v}">${l}</option>`).join(""))}
+      ${field("Origen", "practiceOrigin", ORIGINS.map(([v, l]) => `<option value="${v}">${l}</option>`).join(""))}
+    </div>
+    <p id="practiceAvailable" class="mt-3 text-sm text-slate-300"></p>
+    <button id="practiceStartBtn" type="button" class="mt-3 rounded-2xl bg-cyan-300 px-6 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-200 disabled:cursor-not-allowed disabled:opacity-40">Empezar</button>
+  `;
+  const areaSel = els.practicePanel.querySelector("#practiceArea");
+  const countSel = els.practicePanel.querySelector("#practiceCount");
+  const originSel = els.practicePanel.querySelector("#practiceOrigin");
+  if (areas.includes(practiceChoice.area)) areaSel.value = practiceChoice.area;
+  else practiceChoice.area = "";
+  countSel.value = practiceChoice.count;
+  originSel.value = practiceChoice.origin;
+  const refresh = () => {
+    Object.assign(practiceChoice, { area: areaSel.value, count: countSel.value, origin: originSel.value });
+    const pool = practicePool(practiceChoice.area, practiceChoice.origin);
+    const n = practiceChoice.count === "all" ? pool.length : Math.min(Number(practiceChoice.count), pool.length);
+    els.practicePanel.querySelector("#practiceAvailable").textContent = pool.length
+      ? `Hay ${pool.length} preguntas con ese filtro: vas a practicar ${n}.`
+      : practiceChoice.origin === "new"
+        ? "No quedan preguntas nuevas con ese filtro. Probá con “Cualquiera (repasar)”."
+        : practiceChoice.origin === "missed"
+          ? "No tenés preguntas falladas en este tema. ¡Bien!"
+          : "No hay preguntas con ese filtro.";
+    els.practicePanel.querySelector("#practiceStartBtn").disabled = !pool.length;
+  };
+  [areaSel, countSel, originSel].forEach((el) => el.addEventListener("change", refresh));
+  els.practicePanel.querySelector("#practiceStartBtn").addEventListener("click", () => startPractice({ ...practiceChoice }));
+  refresh();
+}
+
+function startPractice({ area, count, origin }) {
+  const pool = practicePool(area, origin);
+  if (!pool.length) return;
+  const size = count === "all" ? pool.length : Math.min(Number(count), pool.length);
+  state.mode = "practice";
+  state.answers.clear();
+  const picked = origin === "weak" ? buildWeakExam(pool, size) : shuffle(pool).slice(0, size);
+  const originLabel = ORIGINS.find(([v]) => v === origin)?.[1].split(" (")[0] ?? "";
+  els.modeLabel.textContent = `Práctica · ${origin === "weak" && !area ? "temas flojos" : area || "todos los temas"} · ${originLabel}`;
+  launchQuiz(picked);
+}
+
+function renderPracticeSummary() {
+  els.quiz.querySelector("#practiceSummary")?.remove();
+  if (state.mode !== "practice" || !state.exam.length || state.answers.size < state.exam.length) return;
+  const score = [...state.answers.values()].filter((a) => a.isCorrect).length;
+  const failed = state.exam.length - score;
+  const box = document.createElement("div");
+  box.id = "practiceSummary";
+  box.className = "rounded-3xl border border-cyan-400/40 bg-cyan-950/30 p-5";
+  box.innerHTML = `
+    <p class="text-lg font-black text-white">Terminaste la tanda: ${score}/${state.exam.length} bien</p>
+    <p class="mt-1 text-sm text-slate-300">${failed ? `Fallaste ${failed}: las ves en “Mis errores” con lo que marcaste y la regla.` : "¡Sin errores!"}</p>
+    <div class="mt-3 flex flex-wrap gap-2">
+      <button id="summaryAgainBtn" type="button" class="rounded-2xl bg-cyan-300 px-5 py-2 text-sm font-black text-slate-950 hover:bg-cyan-200">Otra tanda</button>
+      <button id="summaryErrorsBtn" type="button" class="rounded-2xl border border-slate-700 px-5 py-2 text-sm font-bold text-slate-100 hover:border-cyan-300">Ver mis errores</button>
+    </div>`;
+  els.quiz.append(box);
+  box.querySelector("#summaryAgainBtn").addEventListener("click", () => setMode("practice", true));
+  box.querySelector("#summaryErrorsBtn").addEventListener("click", () => toggleErrors(true));
+}
+
+// Cambia entre Examen y Práctica. `force` vuelve a armar aunque ya estuviera en ese modo.
+function setMode(mode, force = false) {
+  if (!state.bank.length) return;
+  const changed = mode !== (state.mode === "normal" ? "normal" : "practice");
+  storageSet(bankModeKey(), mode);
+  els.modeBar.querySelectorAll(".mode-btn").forEach((btn) => {
+    const active = btn.dataset.mode === mode;
+    btn.classList.toggle("bg-cyan-300", active);
+    btn.classList.toggle("text-slate-950", active);
+    btn.classList.toggle("text-slate-300", !active);
+  });
+  els.restartBtn.textContent = mode === "practice" ? "Nueva práctica" : "Nuevo examen";
+  if (!changed && !force) return;
+  if (mode === "normal") {
+    startExam();
+    return;
+  }
+  // Práctica: se muestra el armado de la tanda y se oculta el examen en curso.
+  state.mode = "practice";
+  state.exam = [];
+  state.answers.clear();
+  els.quizNav.classList.add("hidden");
+  els.quiz.innerHTML = "";
+  els.modeLabel.textContent = "Práctica";
+  els.answeredCount.textContent = "0/0";
+  els.scoreCount.textContent = "0";
+  els.practicePanel.classList.remove("hidden");
+  renderPracticePanel();
+}
+
+function initialMode() {
+  const stored = storageGet(bankModeKey());
+  if (stored === "normal" || stored === "practice") return stored;
+  return state.config.practice ? "practice" : "normal";
+}
+
+// ---------- Mis errores ----------
+
+// "I ___ happy" + "was" -> "I WAS happy": el hueco se completa con la correcta en mayúsculas.
+function sentenceWithAnswer(question) {
+  const answer = correctChoiceText(question);
+  const text = question.question.replace(/^Choose the right option for the blank\.\s*/i, "").trim();
+  const blanks = text.match(/_{2,}/g) ?? [];
+  if (!blanks.length) return `${text} → ${answer.toUpperCase()}`;
+  const parts = answer.split(" / ");
+  let i = 0;
+  return text.replace(/_{2,}/g, () => (blanks.length === parts.length ? parts[i++] : answer).toUpperCase());
+}
+
+function chosenText(question, answer) {
+  const keys = answer?.selectedKeys?.length ? answer.selectedKeys : answer?.chosenKey ? [answer.chosenKey] : [];
+  if (!keys.length) return "(sin registrar)";
+  return keys.map((k) => question.choices.find((c) => c.key === k)?.text ?? k).join(" / ");
+}
+
+// Errores por tema: preguntas cuya última respuesta fue incorrecta (o todas las falladas alguna vez).
+function computeErrors(includeFixed) {
+  const byId = new Map(state.bank.map((q) => [q.id, q]));
+  const lastWrong = new Map(); // pregunta -> último error
+  const last = new Map();
+  for (const a of state.history) {
+    last.set(a.questionId, a);
+    if (!a.isCorrect) lastWrong.set(a.questionId, a);
+  }
+  const groups = new Map();
+  for (const [id, wrong] of lastWrong) {
+    const q = byId.get(id);
+    if (!q) continue;
+    const fixed = last.get(id).isCorrect;
+    if (fixed && !includeFixed) continue;
+    const area = areaOf(q);
+    if (!groups.has(area)) groups.set(area, []);
+    groups.get(area).push({ q, wrong, fixed });
+  }
+  for (const list of groups.values()) list.sort((a, b) => a.wrong.answeredAt.localeCompare(b.wrong.answeredAt));
+  return groups;
+}
+
+function mdCell(text) {
+  return String(text).replaceAll("|", "\\|").replace(/\s*\n\s*/g, " ");
+}
+
+function errorRow({ q, wrong }) {
+  return `| ${mdCell(sentenceWithAnswer(q))} | ${mdCell(chosenText(q, wrong))} | ${mdCell(q.justification)} |`;
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    // Sin contexto seguro (http://raspy.local): se copia con un textarea temporal.
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.style.cssText = "position:fixed;opacity:0";
+    document.body.append(area);
+    area.select();
+    let ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch {}
+    area.remove();
+    return ok;
+  }
+}
+
+function renderErrors() {
+  const includeFixed = els.errorsPanel.querySelector("#errorsFixed")?.checked ?? false;
+  const groups = computeErrors(includeFixed);
+  const total = [...groups.values()].reduce((n, l) => n + l.length, 0);
+  const sections = [...groups]
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([area, list]) => {
+      const items = list
+        .map(
+          (e) => `
+          <li class="rounded-2xl border border-slate-800 bg-slate-950/60 p-4 text-sm leading-6">
+            <p class="text-xs font-bold uppercase tracking-widest text-slate-400">${escapeHtml(e.q.topic)}${e.fixed ? " · ya la acerté después" : ""}</p>
+            <p class="mt-1 font-semibold text-white">${escapeHtml(sentenceWithAnswer(e.q))}</p>
+            <p class="mt-1 text-red-300"><strong>Marqué:</strong> ${escapeHtml(chosenText(e.q, e.wrong))}</p>
+            <p class="text-emerald-300"><strong>Correcta:</strong> ${escapeHtml(correctChoiceText(e.q))}</p>
+            <p class="mt-1 text-slate-300"><strong>Regla:</strong> ${escapeHtml(e.q.justification)}</p>
+          </li>`
+        )
+        .join("");
+      return `
+        <details class="rounded-2xl border border-slate-800 bg-slate-950/40 p-4" open>
+          <summary class="flex cursor-pointer items-center justify-between gap-3">
+            <span class="font-bold text-white">${escapeHtml(area)} <span class="text-slate-400">(${list.length})</span></span>
+            <button type="button" data-copy-area="${escapeHtml(area)}" class="copy-btn rounded-xl border border-slate-700 px-3 py-1 text-xs font-bold text-slate-200 hover:border-cyan-300">Copiar para el registro</button>
+          </summary>
+          <ul class="mt-3 space-y-3">${items}</ul>
+        </details>`;
+    })
+    .join("");
+  els.errorsPanel.innerHTML = `
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+      <div>
+        <h2 class="text-xl font-black text-white">Mis errores</h2>
+        <p class="mt-1 text-sm text-slate-300">${total ? `${total} pregunta${total === 1 ? "" : "s"} para repasar, por tema.` : "No tenés errores pendientes en esta materia. 🎉"}</p>
+        <label class="mt-2 flex items-center gap-2 text-xs text-slate-400"><input id="errorsFixed" type="checkbox" ${includeFixed ? "checked" : ""} /> Incluir las que ya acerté después</label>
+      </div>
+      <button id="copyAllBtn" type="button" ${total ? "" : "disabled"} class="copy-btn rounded-2xl bg-cyan-300 px-4 py-2 text-sm font-bold text-slate-950 hover:bg-cyan-200 disabled:cursor-not-allowed disabled:opacity-40">Copiar todo para el registro</button>
+    </div>
+    <p class="mt-2 text-xs text-slate-500">Copia filas <code>| Oración (CORRECTA en mayúsculas) | Qué puse | Regla |</code>.</p>
+    <div class="mt-4 space-y-3">${sections}</div>`;
+  els.errorsPanel.querySelector("#errorsFixed").addEventListener("change", renderErrors);
+  const flash = (btn, ok) => {
+    const old = btn.textContent;
+    btn.textContent = ok ? "¡Copiado!" : "No pude copiar";
+    setTimeout(() => (btn.textContent = old), 1500);
+  };
+  els.errorsPanel.querySelector("#copyAllBtn").addEventListener("click", async (e) => {
+    const rows = [...groups.values()].flat().map(errorRow).join("\n");
+    flash(e.currentTarget, await copyText(rows));
+  });
+  els.errorsPanel.querySelectorAll("[data-copy-area]").forEach((btn) => {
+    btn.addEventListener("click", async (e) => {
+      e.preventDefault();
+      const rows = groups.get(btn.dataset.copyArea).map(errorRow).join("\n");
+      flash(btn, await copyText(rows));
+    });
+  });
+}
+
+function toggleErrors(show = els.errorsPanel.classList.contains("hidden")) {
+  els.errorsPanel.classList.toggle("hidden", !show);
+  els.errorsBtn.setAttribute("aria-expanded", String(show));
+  if (show) {
+    renderErrors();
+    els.errorsPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 
 function showError(message) {
@@ -914,7 +1231,8 @@ function renderProfiles() {
 function showProfileGate(show) {
   els.profileGate.classList.toggle("hidden", !show);
   if (show) els.statsPanel.classList.add("hidden");
-  for (const id of ["status", "quizNav", "quiz", "restartBtn", "bankSelect", "statsBtn"]) {
+  if (show) els.errorsPanel.classList.add("hidden");
+  for (const id of ["status", "quizNav", "quiz", "restartBtn", "bankSelect", "statsBtn", "errorsBtn", "modeBar"]) {
     document.getElementById(id).classList.toggle("hidden", show);
   }
   if (show) {
@@ -1009,7 +1327,7 @@ async function loadBank(bankId) {
   }
   // Si mientras cargaba se eligió otro banco, se descarta esta respuesta.
   if (bankId !== state.bankId) return;
-  state.config = { ...DEFAULT_CONFIG, ...(data.config ?? {}) };
+  state.config = { ...DEFAULT_CONFIG, ...(meta.config ?? {}), ...(data.config ?? {}) };
   state.bank = data.questions.filter((q) => (q.correctKey || q.correctKeys?.length) && q.choices?.length >= 2);
   loadSeen();
   state.history = [];
@@ -1022,7 +1340,12 @@ async function loadBank(bankId) {
   if (bankId !== state.bankId) return;
   els.bankCount.textContent = String(state.bank.length);
   if (!els.statsPanel.classList.contains("hidden")) renderStats();
-  startExam();
+  if (!els.errorsPanel.classList.contains("hidden")) renderErrors();
+  // Fuerza el armado del modo guardado (o práctica si el banco lo pide) al entrar a un banco.
+  state.mode = "normal";
+  els.practicePanel.classList.add("hidden");
+  const mode = initialMode();
+  setMode(mode, true);
 }
 
 function isFormControl(target) {
@@ -1089,7 +1412,9 @@ async function init() {
   initTheme();
   document.addEventListener("keydown", handleKeydown);
   document.addEventListener("keyup", handleKeyup);
-  els.restartBtn.addEventListener("click", () => startExam());
+  els.restartBtn.addEventListener("click", () => setMode(state.mode === "normal" ? "normal" : "practice", true));
+  els.modeBar.querySelectorAll(".mode-btn").forEach((btn) => btn.addEventListener("click", () => setMode(btn.dataset.mode)));
+  els.errorsBtn.addEventListener("click", () => toggleErrors());
   els.statsBtn.addEventListener("click", () => toggleStats());
   window.addEventListener("online", () => flushOutbox());
   els.prevBtn.addEventListener("click", () => navigateTo(state.currentIndex - 1));

@@ -175,6 +175,9 @@
           <button id="statsBtn" type="button" aria-expanded="false" aria-controls="statsPanel" class="rounded-2xl border border-slate-700 bg-slate-950 px-5 py-3 text-sm font-bold text-slate-100 transition hover:border-cyan-300">
             📊 Estadísticas
           </button>
+          <button id="errorsBtn" type="button" aria-expanded="false" aria-controls="errorsPanel" class="rounded-2xl border border-slate-700 bg-slate-950 px-5 py-3 text-sm font-bold text-slate-100 transition hover:border-cyan-300">
+            ❌ Mis errores
+          </button>
           <button id="restartBtn" class="rounded-2xl bg-cyan-300 px-5 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-200">
             Nuevo examen
           </button>
@@ -192,6 +195,13 @@
         </form>
         <p id="profileError" class="mt-3 hidden text-sm text-red-300"></p>
       </section>
+
+      <section id="modeBar" class="mb-6 flex gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-2" role="tablist" aria-label="Modo">
+        <button id="modeExamBtn" type="button" role="tab" data-mode="normal" class="mode-btn flex-1 rounded-xl px-4 py-3 text-sm font-black transition">📝 Examen</button>
+        <button id="modePracticeBtn" type="button" role="tab" data-mode="practice" class="mode-btn flex-1 rounded-xl px-4 py-3 text-sm font-black transition">🎯 Práctica</button>
+      </section>
+
+      <section id="practicePanel" class="mb-6 hidden rounded-3xl border border-slate-800 bg-slate-900 p-5 shadow-xl shadow-slate-950/30"></section>
 
       <section id="status" class="mb-6 grid gap-3 sm:grid-cols-4">
         <div class="rounded-2xl border border-slate-800 bg-slate-900 p-4">
@@ -213,6 +223,8 @@
       </section>
 
       <section id="statsPanel" class="mb-6 hidden scroll-mt-4 rounded-3xl border border-slate-800 bg-slate-900 p-5 shadow-xl shadow-slate-950/30"></section>
+
+      <section id="errorsPanel" class="mb-6 hidden scroll-mt-4 rounded-3xl border border-slate-800 bg-slate-900 p-5 shadow-xl shadow-slate-950/30"></section>
 
       <section id="quizNav" class="mb-5 hidden rounded-3xl border border-slate-800 bg-slate-900/80 p-4 shadow-xl shadow-slate-950/30">
         <div class="mb-3 flex items-center justify-between gap-3">

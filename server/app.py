@@ -116,10 +116,25 @@ class AnswerIn(BaseModel):
     questionId: str
     selectedKeys: list[str] = Field(min_length=1, max_length=10)
     answeredAt: str | None = None
+    # Opcional: opción elegida (en las de opción simple coincide con selectedKeys[0]).
+    # Clientes viejos que no la mandan siguen funcionando; la fuente de verdad es selectedKeys.
+    chosenKey: str | None = None
 
 
 def answer_out(row) -> dict:
-    return {"questionId": row["question_id"], "isCorrect": bool(row["is_correct"]), "answeredAt": row["answered_at"]}
+    """Respuesta guardada. `selected` (JSON con las opciones marcadas) ya existía en la tabla,
+    así que las respuestas viejas también devuelven lo que se marcó; no hace falta migrar."""
+    try:
+        selected = json.loads(row["selected"])
+    except (TypeError, json.JSONDecodeError):
+        selected = []
+    return {
+        "questionId": row["question_id"],
+        "isCorrect": bool(row["is_correct"]),
+        "answeredAt": row["answered_at"],
+        "selectedKeys": selected,
+        "chosenKey": selected[0] if selected else None,
+    }
 
 
 @app.post("/api/answers", status_code=201)

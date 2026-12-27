@@ -77,3 +77,11 @@ a `Opción 1`.
 - Muestra feedback inmediato.
 - Guarda el último resultado en `localStorage`.
 - Muestra justificación y fuente de lectura por respuesta.
+
+## Modos Examen y Práctica
+
+- **Examen**: el simulacro de siempre (config del banco, pesos por módulo).
+- **Práctica**: se elige tema (área del banco), cantidad (10 / 20 / todas) y origen (nuevas, falladas, puntos flojos, cualquiera). Las preguntas de una sola opción se corrigen al elegir, con la regla. Un banco con `"config": {"practice": true}` abre en este modo.
+- **Mis errores** (botón del header): preguntas cuya última respuesta fue incorrecta, por tema, con lo que se marcó, la correcta y la regla. "Copiar para el registro" copia filas `| Oración (CORRECTA) | Qué puse | Regla |`.
+- `GET /api/answers` devuelve también `selectedKeys` / `chosenKey` (se guardaban ya en la columna `selected`; no hizo falta migrar). `POST /api/answers` acepta `chosenKey` opcional.
+- Banco `ingles-practica`: se genera con `ingles/examen-app-banco/build_practica.py` a partir de un archivo por tema en `examen-app-banco/practica/`.

@@ -215,6 +215,28 @@ function typeLabel(question) {
   return "Opción simple";
 }
 
+// El tema puede delatar la respuesta: arranca oculto y el ojito lo muestra.
+// La preferencia queda guardada en el navegador y vale para todas las preguntas.
+const SHOW_TOPIC_KEY = "examenApp:showTopic";
+const EYE_PATH = '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>';
+
+function topicToggleHtml(topic) {
+  const shown = storageGet(SHOW_TOPIC_KEY) === "1";
+  const label = shown ? "Ocultar tema" : "Mostrar tema";
+  return `
+    <button type="button" class="topic-toggle flex shrink-0 items-center gap-2 self-start rounded-full border border-slate-700 px-3 py-1 text-left text-xs font-semibold text-slate-300 transition hover:border-cyan-300" data-topic="${escapeHtml(topic)}" aria-pressed="${shown}" aria-label="${label}" title="${label}">
+      <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${EYE_PATH}${shown ? "" : '<path d="M4 4l16 16"/>'}</svg>
+      <span>${shown ? escapeHtml(topic) : "Tema"}</span>
+    </button>
+  `;
+}
+
+// Reemplaza solo el botón: volver a dibujar la pregunta mezclaría las opciones y perdería la selección.
+function handleTopicToggle(button) {
+  storageSet(SHOW_TOPIC_KEY, storageGet(SHOW_TOPIC_KEY) === "1" ? null : "1");
+  button.outerHTML = topicToggleHtml(button.dataset.topic);
+}
+
 function renderQuestion(question, index) {
   const choices = shuffle(question.choices);
   const multiple = isMultiple(question);
@@ -245,7 +267,7 @@ function renderQuestion(question, index) {
           <h2 class="mt-2 text-lg font-bold leading-7 text-white">${escapeHtml(question.question)}</h2>
           ${question.code ? `<pre class="mt-3 overflow-x-auto rounded-2xl border border-slate-700 bg-slate-950 p-4 text-sm leading-6 text-slate-100"><code>${escapeHtml(question.code)}</code></pre>` : ""}
         </div>
-        <span class="rounded-full border border-slate-700 px-3 py-1 text-xs font-semibold text-slate-300">${escapeHtml(question.topic)}</span>
+        ${topicToggleHtml(question.topic)}
       </div>
       <div class="space-y-3">${choiceButtons}</div>
       <button type="button" class="check-multiple-btn mt-4 rounded-2xl bg-cyan-300 px-5 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-200" data-question-id="${question.id}">${multiple ? `Corregir selección (0/${correctKeys(question).length})` : "Corregir"}</button>
@@ -351,6 +373,10 @@ function navigateTo(index) {
 function renderCurrentQuestion() {
   const question = state.exam[state.currentIndex];
   els.quiz.innerHTML = renderQuestion(question, state.currentIndex);
+  els.quiz.querySelector(".question-card").addEventListener("click", (event) => {
+    const toggle = event.target.closest(".topic-toggle");
+    if (toggle) handleTopicToggle(toggle);
+  });
   els.quiz.querySelectorAll(".choice-btn").forEach((button) => {
     button.addEventListener("click", () => handleAnswer(button));
   });

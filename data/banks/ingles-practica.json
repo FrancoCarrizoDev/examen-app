@@ -1,14 +1,15 @@
 {
   "version": 1,
   "description": "Práctica de gramática por tema (preguntas escritas a partir de las guías de estudio).",
-  "totalQuestions": 282,
+  "totalQuestions": 322,
   "stats": {
     "byModule": {
       "U1": 33,
       "U2": 27,
       "U3": 68,
       "U4": 85,
-      "U5": 69
+      "U5": 69,
+      "EX": 40
     },
     "byArea": {
       "U1 · Tiempos verbales": 33,
@@ -19,7 +20,8 @@
       "U4-B · Cláusulas relativas": 29,
       "U4-C · Cláusulas, resultado y subjuntivo": 28,
       "U5-A · Pasiva y causativos": 33,
-      "U5-B · Reported speech y conectores": 36
+      "U5-B · Reported speech y conectores": 36,
+      "Estilo examen": 40
     }
   },
   "questions": [
@@ -9601,6 +9603,1390 @@
         "B"
       ],
       "area": "U5-B · Reported speech y conectores"
+    },
+    {
+      "id": "pex-001",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: condicionales",
+      "question": "Read the conditional sentence and decide what type it is: \"If I had more free time, I would learn to play the guitar.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Type 2"
+        },
+        {
+          "key": "B",
+          "text": "Type 0"
+        },
+        {
+          "key": "C",
+          "text": "Type 1"
+        },
+        {
+          "key": "D",
+          "text": "Type 3"
+        },
+        {
+          "key": "E",
+          "text": "Mixed type"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "If + pasado simple (had) + would + verbo base = tipo 2: algo imaginario en el presente. Ojo: acá 'had' es el verbo tener en pasado. En el tipo 3 sería 'had had' y 'would have learned'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-002",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: condicionales",
+      "question": "Read the conditional sentence and decide what type it is: \"If they had left earlier, they wouldn't have missed the bus.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Type 3"
+        },
+        {
+          "key": "B",
+          "text": "Type 0"
+        },
+        {
+          "key": "C",
+          "text": "Type 1"
+        },
+        {
+          "key": "D",
+          "text": "Type 2"
+        },
+        {
+          "key": "E",
+          "text": "Mixed type"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "If + past perfect (had left) + would have + participio (missed) = tipo 3: algo del pasado que ya no se puede cambiar. No es mixto porque las dos partes hablan del pasado.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-003",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: condicionales",
+      "question": "Which option describes the use of conditional sentences TYPE III?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Unreal situations in the past"
+        },
+        {
+          "key": "B",
+          "text": "Real and probable situations in the future"
+        },
+        {
+          "key": "C",
+          "text": "Unlikely situations in the present or future"
+        },
+        {
+          "key": "D",
+          "text": "General truths and scientific facts"
+        },
+        {
+          "key": "E",
+          "text": "Instructions and polite requests"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El tipo 3 imagina un pasado distinto del que ocurrió. Futuro probable = tipo 1, poco probable o imaginario en el presente = tipo 2, verdades generales = tipo 0.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-004",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: condicionales",
+      "question": "Read the mixed conditional and choose the option that explains it: \"If she had saved more money, she would own a house today.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "past condition – present result"
+        },
+        {
+          "key": "B",
+          "text": "present condition – past result"
+        },
+        {
+          "key": "C",
+          "text": "past condition – past result"
+        },
+        {
+          "key": "D",
+          "text": "present condition – present result"
+        },
+        {
+          "key": "E",
+          "text": "future condition – present result"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Had saved' (past perfect) es una condición del pasado; 'would own... today' es un resultado en el presente. La palabra 'today' lo confirma.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-005",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: voz pasiva",
+      "question": "Which of the following options is a sentence in passive voice?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The photos were taken by my uncle."
+        },
+        {
+          "key": "B",
+          "text": "My uncle has taken all the photos."
+        },
+        {
+          "key": "C",
+          "text": "My uncle was taking some photos."
+        },
+        {
+          "key": "D",
+          "text": "The photos are on the kitchen table."
+        },
+        {
+          "key": "E",
+          "text": "My uncle had taken the photos before."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Pasiva = be + participio, y el sujeto recibe la acción: were taken. En las de 'my uncle' él hace la acción (activa), y en 'are on the table' hay 'be' pero no hay participio.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-006",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: causativos",
+      "question": "Which grammatical structure is used in: \"We had the kitchen painted last summer\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A causative structure"
+        },
+        {
+          "key": "B",
+          "text": "The past perfect tense"
+        },
+        {
+          "key": "C",
+          "text": "A reported speech structure"
+        },
+        {
+          "key": "D",
+          "text": "A conditional sentence"
+        },
+        {
+          "key": "E",
+          "text": "The present perfect tense"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Have + cosa + participio = causativo: otra persona pintó la cocina. Sería past perfect si 'had' y el participio fueran juntos: 'we had painted the kitchen'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-007",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: voz pasiva",
+      "question": "Why is there no agent (by + person) in: \"The bridge was built in 1932\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Because the agent is not important here"
+        },
+        {
+          "key": "B",
+          "text": "Because the verb is irregular in the past"
+        },
+        {
+          "key": "C",
+          "text": "Because the sentence is in active voice"
+        },
+        {
+          "key": "D",
+          "text": "Because the subject is a person"
+        },
+        {
+          "key": "E",
+          "text": "Because the agent is the bridge"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "El agente es quien hace la acción. Se omite cuando no se conoce o no importa: acá interesa el puente y no quién lo construyó. El puente es el sujeto que recibe la acción, no el agente.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-008",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: modales",
+      "question": "What is the function of the modal verb in: \"The lights are on. They must be at home\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "deduction"
+        },
+        {
+          "key": "B",
+          "text": "obligation"
+        },
+        {
+          "key": "C",
+          "text": "permission"
+        },
+        {
+          "key": "D",
+          "text": "prohibition"
+        },
+        {
+          "key": "E",
+          "text": "advice"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "La pista son las luces: quien habla saca una conclusión ('deben estar en casa'). 'Must' también puede ser obligación ('You must stop'), pero acá nadie obliga a nadie.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-009",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: modales en pasado",
+      "question": "What is the function of the modal in: \"You should have called me before coming\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To criticise a past action"
+        },
+        {
+          "key": "B",
+          "text": "To express an obligation in the present"
+        },
+        {
+          "key": "C",
+          "text": "To make a deduction about the past"
+        },
+        {
+          "key": "D",
+          "text": "To give permission in the future"
+        },
+        {
+          "key": "E",
+          "text": "To describe an ability in the past"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Should have + participio = reproche: había que llamar y no llamó. La deducción sobre el pasado usa 'must have' y la habilidad usa 'could' o 'was able to'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-010",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: modales en pasado",
+      "question": "What does the speaker mean? \"He can't have stolen the money. He was with me all day.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The speaker is sure that he didn't do it."
+        },
+        {
+          "key": "B",
+          "text": "The speaker is sure that he did it."
+        },
+        {
+          "key": "C",
+          "text": "The speaker thinks that he possibly did it."
+        },
+        {
+          "key": "D",
+          "text": "The speaker is criticising him for doing it."
+        },
+        {
+          "key": "E",
+          "text": "The speaker is not allowing him to do it."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Can't have + participio = seguridad de que algo NO pasó, y 'he was with me all day' es la prueba. Seguro que sí = must have; quizás = might have; reproche = should have.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-011",
+      "type": "true-false",
+      "module": "EX",
+      "topic": "Teoría: causativos",
+      "question": "In the sentence \"She got her phone repaired,\" another person repaired the phone.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Get + cosa + participio es un causativo, igual que have + cosa + participio: ella encargó el arreglo y lo hizo otra persona.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-012",
+      "type": "true-false",
+      "module": "EX",
+      "topic": "Teoría: voz pasiva",
+      "question": "The sentence \"My laptop was stolen last night\" tells us who did the action.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Verdadero"
+        },
+        {
+          "key": "B",
+          "text": "Falso"
+        }
+      ],
+      "correctKey": "B",
+      "justification": "Es una pasiva sin agente: no aparece 'by + persona', así que no sabemos quién la robó. 'My laptop' es el sujeto, pero recibe la acción.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-013",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: reported speech",
+      "question": "When we report \"I live in Salta\" with \"She said...\", which tense do we typically use for the verb LIVE?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Past simple"
+        },
+        {
+          "key": "B",
+          "text": "Past perfect"
+        },
+        {
+          "key": "C",
+          "text": "Present perfect"
+        },
+        {
+          "key": "D",
+          "text": "Future simple"
+        },
+        {
+          "key": "E",
+          "text": "Present progressive"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "En reported speech el verbo va un paso hacia atrás: presente simple → pasado simple ('She said she lived in Salta'). El past perfect se usa cuando la frase original ya estaba en pasado.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-014",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Teoría: conectores",
+      "question": "What is the function of ALTHOUGH in: \"Although it was late, we kept working\"?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To express contrast"
+        },
+        {
+          "key": "B",
+          "text": "To give a reason"
+        },
+        {
+          "key": "C",
+          "text": "To show a result"
+        },
+        {
+          "key": "D",
+          "text": "To express a condition"
+        },
+        {
+          "key": "E",
+          "text": "To give an example"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Although = aunque: une dos ideas que chocan (era tarde / seguimos). Razón = because, resultado = so, condición = if, ejemplo = for example.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-015",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: modales en pasado",
+      "question": "Choose the right option for the blank. A: I can't find my wallet anywhere! B: You _____ it at the café, but I'm not sure.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "might have left"
+        },
+        {
+          "key": "B",
+          "text": "can't have left"
+        },
+        {
+          "key": "C",
+          "text": "should have left"
+        },
+        {
+          "key": "D",
+          "text": "might left"
+        },
+        {
+          "key": "E",
+          "text": "must leave"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'I'm not sure' pide posibilidad en el pasado: might have + participio. 'Can't have' sería seguridad de que no pasó, 'should have' un reproche, a 'might left' le falta 'have' y 'must leave' no habla del pasado.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-016",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: modales en pasado",
+      "question": "Choose the right option for the blank. A: Look! The streets are all wet this morning. B: Yes, it _____ during the night.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "must have rained"
+        },
+        {
+          "key": "B",
+          "text": "can't have rained"
+        },
+        {
+          "key": "C",
+          "text": "should have rained"
+        },
+        {
+          "key": "D",
+          "text": "must has rained"
+        },
+        {
+          "key": "E",
+          "text": "must rain"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Las calles mojadas son una prueba: conclusión casi segura sobre el pasado = must have + participio. Después de un modal va siempre 'have', nunca 'has', y 'must rain' no habla del pasado.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-017",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: condicionales",
+      "question": "Choose the right option for the blank. A: I failed my driving test again. B: If you _____ more, you would have passed.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had practised"
+        },
+        {
+          "key": "B",
+          "text": "would have practised"
+        },
+        {
+          "key": "C",
+          "text": "have practised"
+        },
+        {
+          "key": "D",
+          "text": "practise"
+        },
+        {
+          "key": "E",
+          "text": "would practise"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'Would have passed' indica tipo 3, así que la parte con if va en past perfect: had + participio. Nunca va 'would' en la parte del if.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-018",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: condicionales",
+      "question": "Choose the right option for the blank. A: My neighbours make a lot of noise at night. B: If I were you, I _____ to them.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "would talk"
+        },
+        {
+          "key": "B",
+          "text": "will talk"
+        },
+        {
+          "key": "C",
+          "text": "talked"
+        },
+        {
+          "key": "D",
+          "text": "would talked"
+        },
+        {
+          "key": "E",
+          "text": "had talked"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'If I were you' (yo en tu lugar) es tipo 2: would + verbo base. Después de 'would' el verbo no lleva -ed, y 'will' es del tipo 1.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-019",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: causativos",
+      "question": "Choose the right option for the blank. A: Your hair looks great! B: Thanks! I _____ at the new hairdresser's yesterday.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "had it cut"
+        },
+        {
+          "key": "B",
+          "text": "had it cutting"
+        },
+        {
+          "key": "C",
+          "text": "have it cut"
+        },
+        {
+          "key": "D",
+          "text": "had it to cut"
+        },
+        {
+          "key": "E",
+          "text": "was cut it"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Se lo cortó otra persona: have + cosa (it) + participio (cut). Como fue ayer, 'have' pasa a 'had'. Ni -ing ni 'to' en ese lugar.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-020",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: voz pasiva",
+      "question": "Choose the right option for the blank. A: Can we use the lift? B: No, it _____ at the moment.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "is being repaired"
+        },
+        {
+          "key": "B",
+          "text": "is repairing"
+        },
+        {
+          "key": "C",
+          "text": "was being repaired"
+        },
+        {
+          "key": "D",
+          "text": "has repaired"
+        },
+        {
+          "key": "E",
+          "text": "is been repaired"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "'At the moment' = ahora, y el ascensor recibe la acción: is being + participio. 'Is repairing' diría que el ascensor repara algo, 'was' es pasado y 'is been' no existe.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-021",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: voz pasiva",
+      "question": "Choose the right option for the blank. A: Have the packages arrived? B: Yes, they _____ this morning.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "were delivered"
+        },
+        {
+          "key": "B",
+          "text": "was delivered"
+        },
+        {
+          "key": "C",
+          "text": "were delivering"
+        },
+        {
+          "key": "D",
+          "text": "were deliver"
+        },
+        {
+          "key": "E",
+          "text": "are delivering"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Los paquetes reciben la acción: were + participio. 'They' es plural (were, no was). Con -ing serían los paquetes quienes entregan, y 'deliver' no es participio.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-022",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: reported speech",
+      "question": "Choose the right option for the blank. A: What did the doctor tell you? B: She told me _____ more water.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "to drink"
+        },
+        {
+          "key": "B",
+          "text": "drink"
+        },
+        {
+          "key": "C",
+          "text": "drinking"
+        },
+        {
+          "key": "D",
+          "text": "to drinking"
+        },
+        {
+          "key": "E",
+          "text": "drank"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Para contar una orden o un consejo: told + persona + to + verbo base. La frase original sería 'Drink more water'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-023",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: sugerencias",
+      "question": "Choose the right option for the blank. A: Shall we eat out tonight? B: I'd love to, but I'm saving money. A: OK. _____",
+      "choices": [
+        {
+          "key": "A",
+          "text": "How about cooking at home?"
+        },
+        {
+          "key": "B",
+          "text": "How about cook at home?"
+        },
+        {
+          "key": "C",
+          "text": "How about to cook at home?"
+        },
+        {
+          "key": "D",
+          "text": "Why don't we cooking at home?"
+        },
+        {
+          "key": "E",
+          "text": "Let's cooking at home!"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "How about + -ing. Con 'why don't we' y 'let's' va el verbo base: 'Why don't we cook...?', 'Let's cook...'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-024",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Diálogo: present perfect",
+      "question": "Choose the right option for the blank. A: _____ to Canada? B: Yes, twice. The last time was in 2019.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Have you ever been"
+        },
+        {
+          "key": "B",
+          "text": "Have you ever be"
+        },
+        {
+          "key": "C",
+          "text": "Are you ever been"
+        },
+        {
+          "key": "D",
+          "text": "Did you ever been"
+        },
+        {
+          "key": "E",
+          "text": "Has you ever been"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Experiencias de vida: have + you + ever + participio (been). 'Be' no es participio, 'has' es para he/she/it, y con 'did' el verbo va en forma base.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-025",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: voz pasiva",
+      "question": "Which FOUR of the following sentences are in passive voice?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "English is spoken here."
+        },
+        {
+          "key": "B",
+          "text": "The emails were sent this morning."
+        },
+        {
+          "key": "C",
+          "text": "The room has been cleaned."
+        },
+        {
+          "key": "D",
+          "text": "The tickets can be bought online."
+        },
+        {
+          "key": "E",
+          "text": "The staff have cleaned the room."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Buscá be + participio: is spoken, were sent, has been cleaned, can be bought. 'Have cleaned' es present perfect activo: falta 'been' y el personal hace la acción.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-026",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: causativos",
+      "question": "Which FOUR options include a causative structure?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "I had my eyes tested."
+        },
+        {
+          "key": "B",
+          "text": "They got the roof repaired."
+        },
+        {
+          "key": "C",
+          "text": "She has her nails done every week."
+        },
+        {
+          "key": "D",
+          "text": "We're having the house painted."
+        },
+        {
+          "key": "E",
+          "text": "He had repaired the roof."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Causativo = have/get + cosa + participio, con la cosa en el medio. En 'had repaired the roof' el participio va pegado a 'had': es past perfect y lo reparó él.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-027",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: condicionales",
+      "question": "Which FOUR conditional sentences are grammatically correct?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "If you mix red and blue, you get purple."
+        },
+        {
+          "key": "B",
+          "text": "If it rains, the match will be cancelled."
+        },
+        {
+          "key": "C",
+          "text": "If I knew her number, I would call her."
+        },
+        {
+          "key": "D",
+          "text": "If we had booked, we would have got a table."
+        },
+        {
+          "key": "E",
+          "text": "If I will see him, I will tell him."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Hay una de cada tipo: 'you mix / you get' (0), 'rains / will be' (1), 'knew / would call' (2) y 'had booked / would have got' (3). El error clásico es poner 'will' en la parte del if: lo correcto es 'If I see him, I will tell him'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-028",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: modales en pasado",
+      "question": "Which FOUR options speculate about what happened in the past?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She might have missed the train."
+        },
+        {
+          "key": "B",
+          "text": "They must have got lost."
+        },
+        {
+          "key": "C",
+          "text": "He can't have seen us."
+        },
+        {
+          "key": "D",
+          "text": "It could have been an accident."
+        },
+        {
+          "key": "E",
+          "text": "You should have said sorry."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Especular = suponer qué pasó: might have, must have, can't have y could have, según la seguridad. 'Should have' no supone nada: reprocha algo que no se hizo.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-029",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: verbos + -ing",
+      "question": "Which FOUR of the following verbs are followed by a gerund (-ING)?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "avoid"
+        },
+        {
+          "key": "B",
+          "text": "enjoy"
+        },
+        {
+          "key": "C",
+          "text": "finish"
+        },
+        {
+          "key": "D",
+          "text": "suggest"
+        },
+        {
+          "key": "E",
+          "text": "decide"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Avoid doing, enjoy doing, finish doing, suggest doing. 'Decide' lleva to + verbo base: decide to do.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-030",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: reported speech",
+      "question": "Which FOUR time expressions are typically used in reported speech instead of the original ones?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "the day before"
+        },
+        {
+          "key": "B",
+          "text": "the following week"
+        },
+        {
+          "key": "C",
+          "text": "that night"
+        },
+        {
+          "key": "D",
+          "text": "the previous month"
+        },
+        {
+          "key": "E",
+          "text": "tomorrow"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Yesterday → the day before, next week → the following week, tonight → that night, last month → the previous month. 'Tomorrow' es la palabra original: cambia a 'the day after' o 'the next day'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-031",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: relativos",
+      "question": "Which FOUR of the following options can be used as relative pronouns?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        },
+        {
+          "key": "E",
+          "text": "because"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Who = personas, which = cosas, whose = posesión, that = personas o cosas. 'Because' es un conector de causa, no reemplaza a ningún sustantivo.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-032",
+      "type": "multiple",
+      "module": "EX",
+      "topic": "Select 4: modales",
+      "question": "Which FOUR options express obligation or necessity?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "You must wear a helmet."
+        },
+        {
+          "key": "B",
+          "text": "I have to get up early."
+        },
+        {
+          "key": "C",
+          "text": "We need to buy the tickets."
+        },
+        {
+          "key": "D",
+          "text": "She had to work on Sunday."
+        },
+        {
+          "key": "E",
+          "text": "You could try the soup."
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Must, have to, need to y had to (obligación en el pasado) dicen que hay que hacerlo. 'You could try...' es una sugerencia.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "correctKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-033",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Whatever / whoever / wherever",
+      "question": "Choose the right option for the blank. \"_____ finishes first will get a prize.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Whoever"
+        },
+        {
+          "key": "B",
+          "text": "Whatever"
+        },
+        {
+          "key": "C",
+          "text": "Wherever"
+        },
+        {
+          "key": "D",
+          "text": "Whose"
+        },
+        {
+          "key": "E",
+          "text": "Whom"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Whoever = quien sea que. Hace falta una persona como sujeto de 'finishes'. Whatever = lo que sea, wherever = donde sea, whose = posesión, y 'whom' no puede ser sujeto.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-034",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Whatever / whoever / wherever",
+      "question": "Choose the right option for the blank. A: What shall I make for dinner? B: Make _____ you like. I eat everything!",
+      "choices": [
+        {
+          "key": "A",
+          "text": "whatever"
+        },
+        {
+          "key": "B",
+          "text": "whoever"
+        },
+        {
+          "key": "C",
+          "text": "wherever"
+        },
+        {
+          "key": "D",
+          "text": "who"
+        },
+        {
+          "key": "E",
+          "text": "whose"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Whatever = lo que quieras. La pregunta es 'what' (qué cosa), así que la respuesta es sobre una cosa, no sobre una persona (whoever) ni un lugar (wherever).",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-035",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Tag questions",
+      "question": "Choose the right option for the blank. \"Your sister lives in Rosario, _____?\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "doesn't she"
+        },
+        {
+          "key": "B",
+          "text": "does she"
+        },
+        {
+          "key": "C",
+          "text": "isn't she"
+        },
+        {
+          "key": "D",
+          "text": "don't she"
+        },
+        {
+          "key": "E",
+          "text": "hasn't she"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Oración afirmativa → tag negativa. 'Lives' es presente simple, así que el auxiliar es does: doesn't she. Se usaría 'isn't' solo si el verbo fuera 'is'.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-036",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Tag questions",
+      "question": "Choose the right option for the blank. \"You haven't seen my glasses, _____?\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "have you"
+        },
+        {
+          "key": "B",
+          "text": "haven't you"
+        },
+        {
+          "key": "C",
+          "text": "did you"
+        },
+        {
+          "key": "D",
+          "text": "do you"
+        },
+        {
+          "key": "E",
+          "text": "are you"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Oración negativa → tag positiva, repitiendo el mismo auxiliar: haven't → have you.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-037",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Preposiciones de lugar",
+      "question": "Choose the right option for the blank. \"The bank is _____ the pharmacy and the bakery.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "between"
+        },
+        {
+          "key": "B",
+          "text": "next"
+        },
+        {
+          "key": "C",
+          "text": "into"
+        },
+        {
+          "key": "D",
+          "text": "in front"
+        },
+        {
+          "key": "E",
+          "text": "on"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Between A and B = entre dos cosas: la pista es 'and'. 'Next' necesita 'to' e 'in front' necesita 'of'. 'Into' indica movimiento hacia adentro.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-038",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Preposiciones de lugar",
+      "question": "Choose the right option for the blank. \"I'll wait for you _____ the bus stop.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "at"
+        },
+        {
+          "key": "B",
+          "text": "into"
+        },
+        {
+          "key": "C",
+          "text": "between"
+        },
+        {
+          "key": "D",
+          "text": "on"
+        },
+        {
+          "key": "E",
+          "text": "to"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "At = en un punto de encuentro: at the bus stop, at the door. 'On' es sobre una superficie, 'into' y 'to' indican movimiento, y 'between' necesita dos cosas.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-039",
+      "type": "choice",
+      "module": "EX",
+      "topic": "There is / there are",
+      "question": "Choose the right option for the blank. \"_____ any milk in the fridge, so we need to buy some.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "There isn't"
+        },
+        {
+          "key": "B",
+          "text": "There aren't"
+        },
+        {
+          "key": "C",
+          "text": "It isn't"
+        },
+        {
+          "key": "D",
+          "text": "There is"
+        },
+        {
+          "key": "E",
+          "text": "They aren't"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Hay / no hay = there is / there are. 'Milk' es incontable, así que va en singular, y hay que comprar: no hay. 'Any' también acompaña a la negación.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
+    },
+    {
+      "id": "pex-040",
+      "type": "choice",
+      "module": "EX",
+      "topic": "Imperativo",
+      "question": "Choose the right option for the blank. \"_____ touch that plate! It's very hot.\"",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Don't"
+        },
+        {
+          "key": "B",
+          "text": "Doesn't"
+        },
+        {
+          "key": "C",
+          "text": "Not"
+        },
+        {
+          "key": "D",
+          "text": "No"
+        },
+        {
+          "key": "E",
+          "text": "Aren't"
+        }
+      ],
+      "correctKey": "A",
+      "justification": "Orden negativa = don't + verbo base, sin sujeto y siempre igual. 'Not' o 'no' solos no alcanzan para negar un verbo.",
+      "sourceFile": "Estilo examen (preguntas nuevas con el formato de los finales reales)",
+      "sourceLine": "",
+      "area": "Estilo examen"
     }
   ]
 }

@@ -7,7 +7,7 @@ Simulador de parciales multiple choice para varias materias. Se elige la materia
 La app tiene dos modos:
 
 - **Con servidor (Raspberry):** FastAPI + SQLite con los perfiles y los bancos. Cada perfil ve sus materias (y las que no tienen dueño). El último resultado y las preguntas ya vistas quedan en el `localStorage` del navegador, separados por perfil.
-- **Estático (GitHub Pages o `python3 -m http.server`):** sin perfiles; carga los JSON de `data/` y guarda todo en `localStorage`. El frontend detecta solo si hay servidor (`/api/health`).
+- **Estático (`python3 -m http.server`):** sin perfiles; carga los JSON de `data/` y guarda todo en `localStorage`. El frontend detecta solo si hay servidor (`/api/health`).
 
 ### Local con servidor
 

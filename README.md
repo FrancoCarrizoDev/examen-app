@@ -78,6 +78,10 @@ a `Opción 1`.
 - Guarda el último resultado en `localStorage`.
 - Muestra justificación y fuente de lectura por respuesta.
 
+## Tiempo por pregunta
+
+El selector ⏱️ del encabezado pone un límite de tiempo por pregunta (queda guardado en el navegador). Es solo visual: cuenta para atrás, se pone ámbar en el último cuarto y rojo al agotarse (y sigue contando cuánto te pasaste), sin corregir, avanzar ni bloquear. Cada pregunta tiene su propio reloj: se pausa al cambiar de pregunta y al corregir muestra cuánto tardaste.
+
 ## Modos Examen y Práctica
 
 - **Examen**: el simulacro de siempre (config del banco, pesos por módulo).

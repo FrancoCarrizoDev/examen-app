@@ -25,6 +25,9 @@ const state = {
   history: [],
   // "normal" (examen) o "practice" (práctica por tema / temas flojos / falladas).
   mode: "normal",
+  // Tiempo que llevás en cada pregunta de la tanda (questionId -> ms) y cuál está corriendo.
+  questionTimes: new Map(),
+  timing: null,
 };
 
 const els = {
@@ -237,6 +240,74 @@ function handleTopicToggle(button) {
   button.outerHTML = topicToggleHtml(button.dataset.topic);
 }
 
+// ---------- Tiempo por pregunta ----------
+// Solo visual: al agotarse no corrige, no avanza ni bloquea. Cada pregunta tiene su propio reloj,
+// que se pausa al cambiar de pregunta y queda congelado al corregirla.
+const TIME_LIMIT_KEY = "examenApp:timeLimit";
+
+function timeLimit() {
+  return Number(storageGet(TIME_LIMIT_KEY)) || 0;
+}
+
+function elapsedMs(questionId) {
+  const running = state.timing?.id === questionId ? Date.now() - state.timing.since : 0;
+  return (state.questionTimes.get(questionId) ?? 0) + running;
+}
+
+// Frena el reloj que estaba corriendo y arranca el de `questionId` (si todavía no la corregiste).
+function switchTimer(questionId = null) {
+  if (state.timing) state.questionTimes.set(state.timing.id, elapsedMs(state.timing.id));
+  state.timing = questionId && !state.answers.has(questionId) ? { id: questionId, since: Date.now() } : null;
+}
+
+function formatTime(seconds) {
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+}
+
+function renderTimer() {
+  const el = els.quiz.querySelector(".question-timer");
+  if (!el) return;
+  const limit = timeLimit();
+  el.classList.toggle("hidden", !limit);
+  if (!limit) return;
+  const questionId = el.dataset.questionId;
+  const spent = Math.floor(elapsedMs(questionId) / 1000);
+  const answered = state.answers.has(questionId);
+  const over = spent >= limit;
+  let text;
+  if (answered) text = `Tardaste ${formatTime(spent)}`;
+  else if (over) text = `Tiempo agotado +${formatTime(spent - limit)}`;
+  else text = formatTime(limit - spent);
+  el.querySelector("span").textContent = text;
+  // Ámbar en el último cuarto, rojo al pasarse.
+  const warn = !over && !answered && limit - spent <= limit / 4;
+  const tones = {
+    "border-slate-700 text-slate-300": !over && !warn,
+    "border-amber-400 bg-amber-950/40 text-amber-200": warn,
+    "border-red-500 bg-red-950/60 text-red-200": over,
+  };
+  for (const [classes, on] of Object.entries(tones)) {
+    classes.split(" ").forEach((name) => el.classList.toggle(name, on));
+  }
+}
+
+function timerHtml(questionId) {
+  return `
+    <p class="question-timer hidden shrink-0 rounded-full border px-3 py-1 text-xs font-bold tabular-nums" role="timer" data-question-id="${questionId}">⏱️ <span></span></p>
+  `;
+}
+
+function initTimer() {
+  const select = document.querySelector("#timeLimitSelect");
+  select.value = String(timeLimit());
+  select.addEventListener("change", () => {
+    storageSet(TIME_LIMIT_KEY, select.value === "0" ? null : select.value);
+    select.blur(); // que las flechas y A-E vuelvan a manejar la pregunta
+    renderTimer();
+  });
+  setInterval(renderTimer, 250);
+}
+
 function renderQuestion(question, index) {
   const choices = shuffle(question.choices);
   const multiple = isMultiple(question);
@@ -267,7 +338,10 @@ function renderQuestion(question, index) {
           <h2 class="mt-2 text-lg font-bold leading-7 text-white">${escapeHtml(question.question)}</h2>
           ${question.code ? `<pre class="mt-3 overflow-x-auto rounded-2xl border border-slate-700 bg-slate-950 p-4 text-sm leading-6 text-slate-100"><code>${escapeHtml(question.code)}</code></pre>` : ""}
         </div>
-        ${topicToggleHtml(question.topic)}
+        <div class="flex flex-wrap items-center gap-2 self-start">
+          ${timerHtml(question.id)}
+          ${topicToggleHtml(question.topic)}
+        </div>
       </div>
       <div class="space-y-3">${choiceButtons}</div>
       <button type="button" class="check-multiple-btn mt-4 rounded-2xl bg-cyan-300 px-5 py-3 text-sm font-black text-slate-950 transition hover:bg-cyan-200" data-question-id="${question.id}">${multiple ? `Corregir selección (0/${correctKeys(question).length})` : "Corregir"}</button>
@@ -391,6 +465,8 @@ function renderCurrentQuestion() {
     const card = els.quiz.querySelector(`.question-card[data-question-id="${question.id}"]`);
     applyGradedState(card, question, answer);
   }
+  switchTimer(question.id);
+  renderTimer();
   renderPracticeSummary();
 }
 
@@ -454,6 +530,8 @@ function gradeQuestion(questionId, selectedKeys) {
   const isCorrect = sameKeySet(selectedKeys, expectedKeys);
   const answer = { id: questionId, selectedKeys, isCorrect };
   state.answers.set(questionId, answer);
+  switchTimer();
+  renderTimer();
   markSeen(questionId);
   recordAnswer(question, selectedKeys, isCorrect);
 
@@ -906,6 +984,8 @@ function launchQuiz(questions) {
   els.errorsBtn.setAttribute("aria-expanded", "false");
   state.exam = questions.map((question) => ({ ...question, choices: shuffle(question.choices) }));
   state.currentIndex = 0;
+  state.timing = null;
+  state.questionTimes.clear();
   renderQuiz();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -1436,6 +1516,7 @@ function initTheme() {
 
 async function init() {
   initTheme();
+  initTimer();
   document.addEventListener("keydown", handleKeydown);
   document.addEventListener("keyup", handleKeyup);
   els.restartBtn.addEventListener("click", () => setMode(state.mode === "normal" ? "normal" : "practice", true));
